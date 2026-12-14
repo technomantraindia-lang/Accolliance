@@ -1,0 +1,232 @@
+# Technomantra Project Memory
+
+> This is a persistent locator map, not a claim that file contents are current. Read each target only once per task and rely on normal invalidation after edits.
+
+- Workspace: Accolliance
+- Technology: HTML/CSS/JavaScript
+- Active file at refresh: index.html
+- Local code graph: 86 files · 31 edges · 0 matched flows
+- Refreshed: 2026-12-14T04:23:26.704Z
+
+## Framework Intelligence (V4.7.8)
+- Profiles: html-static
+
+### Entry / bootstrap candidates
+- index.html
+
+### Styles
+- assets/css/main.css
+- assets/css/all.min.css
+- assets/css/animate.css
+- assets/css/bootstrap.min.css
+- assets/css/color.css
+- assets/css/dark-mode.css
+- assets/css/flaticon.css
+- assets/css/magnific-popup.css
+- assets/css/meanmenu.css
+- assets/css/nice-select.css
+- assets/css/rtl.css
+- assets/css/swiper-bundle.min.css
+
+## Recently edited files
+- about.html
+- assets/css/main.css
+- service-details.html
+- tax-review-qc.html
+- tax-planning-advisory.html
+- tax-compliance.html
+- bookkeeping-accounting.html
+- us-tax-preparation.html
+- how-we-work.html
+- news.html
+- service.html
+- faq.html
+- contact.html
+- index.html
+- .vscode/settings.json
+- index-2.html
+- index-5.html
+
+## High-value project files
+- index.html
+- about.html
+- assets/css/main.css
+- service-details.html
+- tax-review-qc.html
+- tax-planning-advisory.html
+- tax-compliance.html
+- bookkeeping-accounting.html
+- us-tax-preparation.html
+- how-we-work.html
+- news.html
+- service.html
+- faq.html
+- contact.html
+- .vscode/settings.json
+- index-2.html
+- index-5.html
+- assets/clientsmall logo/templet/documentation/index.html
+- hostinger-upload/index.html
+- scratch/backup_unzipped/index.html
+- scratch/package.json
+- _gen_pages.py
+- assets/clientsmall logo/templet/documentation/assets/js/onpage-menu.js
+- assets/js/viewport.jquery.js
+- hostinger-upload/assets/js/viewport.jquery.js
+- hostinger-upload/tax-review-qc.html
+- scratch/backup_unzipped/assets/js/viewport.jquery.js
+- scratch/backup_unzipped/tax-review-qc.html
+- scratch/build_core_pages.js
+- scratch/build_support_pages.js
+- scratch/docx_unzipped/word/styles.xml
+- scratch/fix_remaining_templates.js
+- scratch/template_helpers.js
+- assets/clientsmall logo/templet/documentation/assets/fonts/ElegantIcons.svg
+- assets/clientsmall logo/templet/documentation/assets/images/favicon.svg
+- assets/clientsmall logo/templet/documentation/assets/images/logo.svg
+- assets/clientsmall logo/templet/documentation/assets/js/main.js
+- assets/css/all.min.css
+- assets/css/animate.css
+- assets/css/bootstrap.min.css
+- assets/css/color.css
+- assets/css/dark-mode.css
+- assets/css/flaticon.css
+- assets/css/magnific-popup.css
+- assets/css/meanmenu.css
+- assets/css/nice-select.css
+- assets/css/rtl.css
+- assets/css/swiper-bundle.min.css
+- assets/img/call.svg
+- assets/img/favicon-2.svg
+- assets/img/favicon-3.svg
+- assets/img/favicon-4.svg
+- assets/img/favicon-5.svg
+- assets/img/favicon.svg
+- assets/img/home-1/icon/icon1.svg
+- assets/img/home-1/icon/icon2.svg
+- assets/img/home-1/icon/icon3.svg
+- assets/img/home-1/icon/icon4.svg
+- assets/img/home-1/star.svg
+- assets/img/home-1/star2.svg
+- assets/img/home-2/icon/icon1.svg
+- assets/img/home-2/icon/icon2.svg
+- assets/img/home-2/icon/icon3.svg
+- assets/img/home-2/icon/icon4.svg
+- assets/img/home-2/light.svg
+- assets/img/home-2/quote.svg
+- assets/img/home-3/icon/icon-1.svg
+- assets/img/home-3/icon/icon-2.svg
+- assets/img/home-3/icon/icon-3.svg
+- assets/img/home-3/icon/icon-4.svg
+- assets/img/home-3/icon/icon-5.svg
+- assets/img/home-3/icon/icon-6.svg
+- assets/img/home-3/icon/icon-7.svg
+- assets/img/home-3/icon/icon-8.svg
+- assets/img/home-4/star.svg
+- assets/img/home-5/about/icon1.svg
+- assets/img/home-5/about/icon2.svg
+- assets/img/home-5/icon/icon1.svg
+- assets/img/home-5/icon/icon2.svg
+- assets/img/home-5/icon/icon3.svg
+
+## Additional indexed files
+- assets/img/home-5/icon/icon4.svg
+- assets/img/home-5/icon/icon5.svg
+- assets/img/home-5/icon/icon6.svg
+- assets/img/home-5/icon/icon7.svg
+- assets/img/home-5/star.svg
+- assets/img/logo/black-logo-2.svg
+- assets/img/logo/black-logo-3.svg
+- assets/img/logo/black-logo-4.svg
+- assets/img/logo/black-logo-5.svg
+- assets/img/logo/black-logo.svg
+- assets/img/logo/white-logo-2.svg
+- assets/img/logo/white-logo-3.svg
+- assets/img/logo/white-logo-4.svg
+- assets/img/logo/white-logo-5.svg
+- assets/img/logo/white-logo-6.svg
+- assets/img/logo/white-logo-7.svg
+- assets/img/logo/white-logo.svg
+- assets/js/ajax-mail.js
+- assets/js/bootstrap.bundle.min.js
+- assets/js/chroma.min.js
+- assets/js/countdowncustom.js
+- assets/js/custom.js
+- assets/js/gsap.min.js
+- assets/js/jquery-3.7.1.min.js
+- assets/js/jquery.counterup.min.js
+- assets/js/jquery.magnific-popup.min.js
+- assets/js/jquery.meanmenu.min.js
+- assets/js/jquery.nice-select.min.js
+- assets/js/jquery.waypoints.js
+- assets/js/main.js
+- assets/js/parallaxie.js
+- assets/js/ScrollSmoother.min.js
+- assets/js/ScrollToPlugin.min.js
+- assets/js/ScrollTrigger.min.js
+- assets/js/split-type.min.js
+- assets/js/SplitText.min.js
+- assets/js/swiper-bundle.min.js
+- assets/js/TextPlugin.js
+- assets/js/wow.min.js
+- assets/scss/_about.scss
+- assets/scss/_animation.scss
+- assets/scss/_brand.scss
+- assets/scss/_buttons.scss
+- assets/scss/_contact.scss
+- assets/scss/_cta.scss
+- assets/scss/_faq.scss
+- assets/scss/_feature.scss
+- assets/scss/_footer.scss
+- assets/scss/_header.scss
+- assets/scss/_helping.scss
+- assets/scss/_hero.scss
+- assets/scss/_meanmenu.scss
+- assets/scss/_mixins.scss
+- assets/scss/_news.scss
+- assets/scss/_preloader.scss
+- assets/scss/_pricing.scss
+- assets/scss/_project.scss
+- assets/scss/_section.scss
+- assets/scss/_service.scss
+- assets/scss/_team.scss
+- assets/scss/_testimonial.scss
+- assets/scss/_typography.scss
+- assets/scss/_variables.scss
+- assets/scss/main.scss
+- hostinger-upload/404.html
+- hostinger-upload/about.html
+- hostinger-upload/assets/img/home-1/icon/icon1.svg
+- hostinger-upload/assets/img/home-1/icon/icon2.svg
+- hostinger-upload/assets/img/home-1/icon/icon3.svg
+- hostinger-upload/assets/img/home-1/icon/icon4.svg
+- hostinger-upload/assets/img/home-1/star.svg
+- hostinger-upload/assets/img/home-1/star2.svg
+- hostinger-upload/assets/img/home-2/icon/icon1.svg
+- hostinger-upload/assets/img/home-2/icon/icon2.svg
+- hostinger-upload/assets/img/home-2/icon/icon3.svg
+- hostinger-upload/assets/img/home-2/icon/icon4.svg
+- hostinger-upload/assets/img/home-2/light.svg
+- hostinger-upload/assets/img/home-2/quote.svg
+- hostinger-upload/assets/img/home-3/icon/icon-1.svg
+- hostinger-upload/assets/img/home-3/icon/icon-2.svg
+- hostinger-upload/assets/img/home-3/icon/icon-3.svg
+- hostinger-upload/assets/img/home-3/icon/icon-4.svg
+- hostinger-upload/assets/img/home-3/icon/icon-5.svg
+- hostinger-upload/assets/img/home-3/icon/icon-6.svg
+- hostinger-upload/assets/img/home-3/icon/icon-7.svg
+- hostinger-upload/assets/img/home-3/icon/icon-8.svg
+- hostinger-upload/assets/img/home-4/star.svg
+- hostinger-upload/assets/img/home-5/about/icon1.svg
+- hostinger-upload/assets/img/home-5/about/icon2.svg
+- hostinger-upload/assets/img/home-5/icon/icon1.svg
+- hostinger-upload/assets/img/home-5/icon/icon2.svg
+- hostinger-upload/assets/img/home-5/icon/icon3.svg
+- hostinger-upload/assets/img/home-5/icon/icon4.svg
+- hostinger-upload/assets/img/home-5/icon/icon5.svg
+- hostinger-upload/assets/img/home-5/icon/icon6.svg
+- hostinger-upload/assets/img/home-5/icon/icon7.svg
+- hostinger-upload/assets/img/home-5/star.svg
+- hostinger-upload/assets/img/logo/black-logo-2.svg
+- hostinger-upload/assets/img/logo/black-logo-3.svg
+- hostinger-upload/assets/img/logo/black-logo-4.svg
