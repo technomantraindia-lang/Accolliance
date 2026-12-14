@@ -1,0 +1,2053 @@
+# Baseline audit
+
+Git was absent. Initialized main and recorded the pre-change files in commit a345d13.
+
+The Hostinger home page returned HTTP 200. The source title was Accolliance — Precision You Can Rely On.
+
+117 HTML files and 1440 lines with exact placeholder href values were found in the tracked workspace. Paths refer to the baseline.
+
+The baseline contained 1 tracked paths matching license or copying filenames. Source credits in copied distributions remain in the Git baseline.
+
+## Plan
+
+1. Remove template UI and quarantine unfinished material. Keep the existing layout components for the public content.
+2. Wire navigation and form processing, then update and add the outreach copy and pages.
+3. Package the public files, test the site and document launch dependencies.
+
+## HTML pages
+
+- `404.html`
+- `about.html`
+- `assets/clientcontent/buyer-file/404.html`
+- `assets/clientcontent/buyer-file/about.html`
+- `assets/clientcontent/buyer-file/contact.html`
+- `assets/clientcontent/buyer-file/faq.html`
+- `assets/clientcontent/buyer-file/index-2.html`
+- `assets/clientcontent/buyer-file/index-3.html`
+- `assets/clientcontent/buyer-file/index-4.html`
+- `assets/clientcontent/buyer-file/index-5.html`
+- `assets/clientcontent/buyer-file/index.html`
+- `assets/clientcontent/buyer-file/news-details.html`
+- `assets/clientcontent/buyer-file/news-grid.html`
+- `assets/clientcontent/buyer-file/news.html`
+- `assets/clientcontent/buyer-file/pricing.html`
+- `assets/clientcontent/buyer-file/project-details.html`
+- `assets/clientcontent/buyer-file/project.html`
+- `assets/clientcontent/buyer-file/service-details.html`
+- `assets/clientcontent/buyer-file/service.html`
+- `assets/clientcontent/buyer-file/team-details.html`
+- `assets/clientcontent/buyer-file/team.html`
+- `assets/clientsmall logo/templet/buyer-file/404.html`
+- `assets/clientsmall logo/templet/buyer-file/about.html`
+- `assets/clientsmall logo/templet/buyer-file/contact.html`
+- `assets/clientsmall logo/templet/buyer-file/faq.html`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html`
+- `assets/clientsmall logo/templet/buyer-file/index.html`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html`
+- `assets/clientsmall logo/templet/buyer-file/news.html`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html`
+- `assets/clientsmall logo/templet/buyer-file/project.html`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html`
+- `assets/clientsmall logo/templet/buyer-file/service.html`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html`
+- `assets/clientsmall logo/templet/buyer-file/team.html`
+- `assets/clientsmall logo/templet/documentation/index.html`
+- `bookkeeping-accounting.html`
+- `contact.html`
+- `faq.html`
+- `hostinger-upload/404.html`
+- `hostinger-upload/about.html`
+- `hostinger-upload/bookkeeping-accounting.html`
+- `hostinger-upload/cfo-controller-services.html`
+- `hostinger-upload/contact.html`
+- `hostinger-upload/dedicated-staff.html`
+- `hostinger-upload/faq.html`
+- `hostinger-upload/how-we-work.html`
+- `hostinger-upload/index-2.html`
+- `hostinger-upload/index-3.html`
+- `hostinger-upload/index-4.html`
+- `hostinger-upload/index-5.html`
+- `hostinger-upload/index.html`
+- `hostinger-upload/news-details.html`
+- `hostinger-upload/news-grid.html`
+- `hostinger-upload/news.html`
+- `hostinger-upload/payroll-processing.html`
+- `hostinger-upload/pricing.html`
+- `hostinger-upload/project-details.html`
+- `hostinger-upload/project.html`
+- `hostinger-upload/service-details.html`
+- `hostinger-upload/service.html`
+- `hostinger-upload/tax-compliance.html`
+- `hostinger-upload/tax-planning-advisory.html`
+- `hostinger-upload/tax-review-qc.html`
+- `hostinger-upload/team-details.html`
+- `hostinger-upload/team.html`
+- `hostinger-upload/us-tax-preparation.html`
+- `how-we-work.html`
+- `index-2.html`
+- `index-3.html`
+- `index-4.html`
+- `index-5.html`
+- `index.html`
+- `news-details.html`
+- `news-grid.html`
+- `news.html`
+- `pricing.html`
+- `project-details.html`
+- `project.html`
+- `scratch/backup_unzipped/404.html`
+- `scratch/backup_unzipped/about.html`
+- `scratch/backup_unzipped/bookkeeping-accounting.html`
+- `scratch/backup_unzipped/contact.html`
+- `scratch/backup_unzipped/faq.html`
+- `scratch/backup_unzipped/how-we-work.html`
+- `scratch/backup_unzipped/index-2.html`
+- `scratch/backup_unzipped/index-3.html`
+- `scratch/backup_unzipped/index-4.html`
+- `scratch/backup_unzipped/index-5.html`
+- `scratch/backup_unzipped/index.html`
+- `scratch/backup_unzipped/news-details.html`
+- `scratch/backup_unzipped/news-grid.html`
+- `scratch/backup_unzipped/news.html`
+- `scratch/backup_unzipped/pricing.html`
+- `scratch/backup_unzipped/project-details.html`
+- `scratch/backup_unzipped/project.html`
+- `scratch/backup_unzipped/service-details.html`
+- `scratch/backup_unzipped/service.html`
+- `scratch/backup_unzipped/tax-compliance.html`
+- `scratch/backup_unzipped/tax-planning-advisory.html`
+- `scratch/backup_unzipped/tax-review-qc.html`
+- `scratch/backup_unzipped/team-details.html`
+- `scratch/backup_unzipped/team.html`
+- `scratch/backup_unzipped/us-tax-preparation.html`
+- `service-details.html`
+- `service.html`
+- `tax-compliance.html`
+- `tax-planning-advisory.html`
+- `tax-review-qc.html`
+- `team-details.html`
+- `team.html`
+- `us-tax-preparation.html`
+
+## Asset folders
+
+- `assets`
+- `assets/clientcontent`
+- `assets/clientcontent/buyer-file`
+- `assets/clientcontent/buyer-file/assets`
+- `assets/clientcontent/buyer-file/assets/css`
+- `assets/clientcontent/buyer-file/assets/img`
+- `assets/clientcontent/buyer-file/assets/img/header`
+- `assets/clientcontent/buyer-file/assets/img/home-1`
+- `assets/clientcontent/buyer-file/assets/img/home-1/about`
+- `assets/clientcontent/buyer-file/assets/img/home-1/brand`
+- `assets/clientcontent/buyer-file/assets/img/home-1/hero`
+- `assets/clientcontent/buyer-file/assets/img/home-1/icon`
+- `assets/clientcontent/buyer-file/assets/img/home-1/news`
+- `assets/clientcontent/buyer-file/assets/img/home-1/project`
+- `assets/clientcontent/buyer-file/assets/img/home-1/testimonial`
+- `assets/clientcontent/buyer-file/assets/img/home-2`
+- `assets/clientcontent/buyer-file/assets/img/home-2/hero`
+- `assets/clientcontent/buyer-file/assets/img/home-2/icon`
+- `assets/clientcontent/buyer-file/assets/img/home-2/news`
+- `assets/clientcontent/buyer-file/assets/img/home-2/project`
+- `assets/clientcontent/buyer-file/assets/img/home-3`
+- `assets/clientcontent/buyer-file/assets/img/home-3/hero`
+- `assets/clientcontent/buyer-file/assets/img/home-3/icon`
+- `assets/clientcontent/buyer-file/assets/img/home-3/project`
+- `assets/clientcontent/buyer-file/assets/img/home-3/team`
+- `assets/clientcontent/buyer-file/assets/img/home-4`
+- `assets/clientcontent/buyer-file/assets/img/home-4/award`
+- `assets/clientcontent/buyer-file/assets/img/home-4/news`
+- `assets/clientcontent/buyer-file/assets/img/home-4/project`
+- `assets/clientcontent/buyer-file/assets/img/home-5`
+- `assets/clientcontent/buyer-file/assets/img/home-5/about`
+- `assets/clientcontent/buyer-file/assets/img/home-5/brand`
+- `assets/clientcontent/buyer-file/assets/img/home-5/icon`
+- `assets/clientcontent/buyer-file/assets/img/home-5/news`
+- `assets/clientcontent/buyer-file/assets/img/home-5/project`
+- `assets/clientcontent/buyer-file/assets/img/home-5/service`
+- `assets/clientcontent/buyer-file/assets/img/inner-page`
+- `assets/clientcontent/buyer-file/assets/img/logo`
+- `assets/clientcontent/buyer-file/assets/js`
+- `assets/clientcontent/buyer-file/assets/scss`
+- `assets/clientcontent/buyer-file/assets/webfonts`
+- `assets/clientcontent/doc_temp`
+- `assets/clientcontent/doc_temp/_rels`
+- `assets/clientcontent/doc_temp/docProps`
+- `assets/clientcontent/doc_temp/word`
+- `assets/clientcontent/doc_temp/word/_rels`
+- `assets/clientfile`
+- `assets/clientsmall logo`
+- `assets/clientsmall logo/templet`
+- `assets/clientsmall logo/templet/buyer-file`
+- `assets/clientsmall logo/templet/buyer-file/assets`
+- `assets/clientsmall logo/templet/buyer-file/assets/css`
+- `assets/clientsmall logo/templet/buyer-file/assets/img`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/header`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-1`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-1/about`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-1/brand`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-1/hero`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-1/icon`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-1/news`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-1/project`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-1/testimonial`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-2`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-2/hero`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-2/icon`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-2/news`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-2/project`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-3`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-3/hero`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-3/icon`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-3/project`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-3/team`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-4`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-4/award`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-4/news`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-4/project`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-5`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-5/about`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-5/brand`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-5/icon`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-5/news`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-5/project`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/home-5/service`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/inner-page`
+- `assets/clientsmall logo/templet/buyer-file/assets/img/logo`
+- `assets/clientsmall logo/templet/buyer-file/assets/js`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/webfonts`
+- `assets/clientsmall logo/templet/documentation`
+- `assets/clientsmall logo/templet/documentation/assets`
+- `assets/clientsmall logo/templet/documentation/assets/css`
+- `assets/clientsmall logo/templet/documentation/assets/css/vendor`
+- `assets/clientsmall logo/templet/documentation/assets/fonts`
+- `assets/clientsmall logo/templet/documentation/assets/images`
+- `assets/clientsmall logo/templet/documentation/assets/images/icon`
+- `assets/clientsmall logo/templet/documentation/assets/images/icon/New folder`
+- `assets/clientsmall logo/templet/documentation/assets/images/include`
+- `assets/clientsmall logo/templet/documentation/assets/js`
+- `assets/clientsmall logo/templet/documentation/assets/js/vendor`
+- `assets/css`
+- `assets/images`
+- `assets/images/Trends. Tips. Advice`
+- `assets/img`
+- `assets/img/header`
+- `assets/img/home-1`
+- `assets/img/home-1/about`
+- `assets/img/home-1/brand`
+- `assets/img/home-1/hero`
+- `assets/img/home-1/icon`
+- `assets/img/home-1/news`
+- `assets/img/home-1/project`
+- `assets/img/home-1/testimonial`
+- `assets/img/home-2`
+- `assets/img/home-2/hero`
+- `assets/img/home-2/icon`
+- `assets/img/home-2/news`
+- `assets/img/home-2/project`
+- `assets/img/home-3`
+- `assets/img/home-3/hero`
+- `assets/img/home-3/icon`
+- `assets/img/home-3/project`
+- `assets/img/home-3/team`
+- `assets/img/home-4`
+- `assets/img/home-4/award`
+- `assets/img/home-4/news`
+- `assets/img/home-4/project`
+- `assets/img/home-5`
+- `assets/img/home-5/about`
+- `assets/img/home-5/brand`
+- `assets/img/home-5/icon`
+- `assets/img/home-5/news`
+- `assets/img/home-5/project`
+- `assets/img/home-5/service`
+- `assets/img/inner-page`
+- `assets/img/logo`
+- `assets/js`
+- `assets/scss`
+- `assets/webfonts`
+- `hostinger-upload/assets`
+- `hostinger-upload/assets/css`
+- `hostinger-upload/assets/images`
+- `hostinger-upload/assets/images/Trends. Tips. Advice`
+- `hostinger-upload/assets/img`
+- `hostinger-upload/assets/img/header`
+- `hostinger-upload/assets/img/home-1`
+- `hostinger-upload/assets/img/home-1/about`
+- `hostinger-upload/assets/img/home-1/brand`
+- `hostinger-upload/assets/img/home-1/hero`
+- `hostinger-upload/assets/img/home-1/icon`
+- `hostinger-upload/assets/img/home-1/news`
+- `hostinger-upload/assets/img/home-1/project`
+- `hostinger-upload/assets/img/home-1/testimonial`
+- `hostinger-upload/assets/img/home-2`
+- `hostinger-upload/assets/img/home-2/hero`
+- `hostinger-upload/assets/img/home-2/icon`
+- `hostinger-upload/assets/img/home-2/news`
+- `hostinger-upload/assets/img/home-2/project`
+- `hostinger-upload/assets/img/home-3`
+- `hostinger-upload/assets/img/home-3/hero`
+- `hostinger-upload/assets/img/home-3/icon`
+- `hostinger-upload/assets/img/home-3/project`
+- `hostinger-upload/assets/img/home-3/team`
+- `hostinger-upload/assets/img/home-4`
+- `hostinger-upload/assets/img/home-4/award`
+- `hostinger-upload/assets/img/home-4/news`
+- `hostinger-upload/assets/img/home-4/project`
+- `hostinger-upload/assets/img/home-5`
+- `hostinger-upload/assets/img/home-5/about`
+- `hostinger-upload/assets/img/home-5/brand`
+- `hostinger-upload/assets/img/home-5/icon`
+- `hostinger-upload/assets/img/home-5/news`
+- `hostinger-upload/assets/img/home-5/project`
+- `hostinger-upload/assets/img/home-5/service`
+- `hostinger-upload/assets/img/inner-page`
+- `hostinger-upload/assets/img/logo`
+- `hostinger-upload/assets/js`
+- `hostinger-upload/assets/scss`
+- `hostinger-upload/assets/webfonts`
+- `scratch/backup_unzipped/assets`
+- `scratch/backup_unzipped/assets/css`
+- `scratch/backup_unzipped/assets/images`
+- `scratch/backup_unzipped/assets/images/Trends. Tips. Advice`
+- `scratch/backup_unzipped/assets/img`
+- `scratch/backup_unzipped/assets/img/header`
+- `scratch/backup_unzipped/assets/img/home-1`
+- `scratch/backup_unzipped/assets/img/home-1/about`
+- `scratch/backup_unzipped/assets/img/home-1/brand`
+- `scratch/backup_unzipped/assets/img/home-1/hero`
+- `scratch/backup_unzipped/assets/img/home-1/icon`
+- `scratch/backup_unzipped/assets/img/home-1/news`
+- `scratch/backup_unzipped/assets/img/home-1/project`
+- `scratch/backup_unzipped/assets/img/home-1/testimonial`
+- `scratch/backup_unzipped/assets/img/home-2`
+- `scratch/backup_unzipped/assets/img/home-2/hero`
+- `scratch/backup_unzipped/assets/img/home-2/icon`
+- `scratch/backup_unzipped/assets/img/home-2/news`
+- `scratch/backup_unzipped/assets/img/home-2/project`
+- `scratch/backup_unzipped/assets/img/home-3`
+- `scratch/backup_unzipped/assets/img/home-3/hero`
+- `scratch/backup_unzipped/assets/img/home-3/icon`
+- `scratch/backup_unzipped/assets/img/home-3/project`
+- `scratch/backup_unzipped/assets/img/home-3/team`
+- `scratch/backup_unzipped/assets/img/home-4`
+- `scratch/backup_unzipped/assets/img/home-4/award`
+- `scratch/backup_unzipped/assets/img/home-4/news`
+- `scratch/backup_unzipped/assets/img/home-4/project`
+- `scratch/backup_unzipped/assets/img/home-5`
+- `scratch/backup_unzipped/assets/img/home-5/about`
+- `scratch/backup_unzipped/assets/img/home-5/brand`
+- `scratch/backup_unzipped/assets/img/home-5/icon`
+- `scratch/backup_unzipped/assets/img/home-5/news`
+- `scratch/backup_unzipped/assets/img/home-5/project`
+- `scratch/backup_unzipped/assets/img/home-5/service`
+- `scratch/backup_unzipped/assets/img/inner-page`
+- `scratch/backup_unzipped/assets/img/logo`
+- `scratch/backup_unzipped/assets/js`
+- `scratch/backup_unzipped/assets/scss`
+- `scratch/backup_unzipped/assets/webfonts`
+
+## Shared CSS, SCSS and JavaScript
+
+- `assets/clientcontent/buyer-file/assets/css/all.min.css`
+- `assets/clientcontent/buyer-file/assets/css/animate.css`
+- `assets/clientcontent/buyer-file/assets/css/bootstrap.min.css`
+- `assets/clientcontent/buyer-file/assets/css/color.css`
+- `assets/clientcontent/buyer-file/assets/css/dark-mode.css`
+- `assets/clientcontent/buyer-file/assets/css/flaticon.css`
+- `assets/clientcontent/buyer-file/assets/css/magnific-popup.css`
+- `assets/clientcontent/buyer-file/assets/css/main.css`
+- `assets/clientcontent/buyer-file/assets/css/main.css.map`
+- `assets/clientcontent/buyer-file/assets/css/meanmenu.css`
+- `assets/clientcontent/buyer-file/assets/css/nice-select.css`
+- `assets/clientcontent/buyer-file/assets/css/rtl.css`
+- `assets/clientcontent/buyer-file/assets/css/swiper-bundle.min.css`
+- `assets/clientcontent/buyer-file/assets/js/ScrollSmoother.min.js`
+- `assets/clientcontent/buyer-file/assets/js/ScrollToPlugin.min.js`
+- `assets/clientcontent/buyer-file/assets/js/ScrollTrigger.min.js`
+- `assets/clientcontent/buyer-file/assets/js/SplitText.min.js`
+- `assets/clientcontent/buyer-file/assets/js/TextPlugin.js`
+- `assets/clientcontent/buyer-file/assets/js/ajax-mail.js`
+- `assets/clientcontent/buyer-file/assets/js/bootstrap.bundle.min.js`
+- `assets/clientcontent/buyer-file/assets/js/chroma.min.js`
+- `assets/clientcontent/buyer-file/assets/js/countdowncustom.js`
+- `assets/clientcontent/buyer-file/assets/js/custom.js`
+- `assets/clientcontent/buyer-file/assets/js/gsap.min.js`
+- `assets/clientcontent/buyer-file/assets/js/jquery-3.7.1.min.js`
+- `assets/clientcontent/buyer-file/assets/js/jquery.counterup.min.js`
+- `assets/clientcontent/buyer-file/assets/js/jquery.magnific-popup.min.js`
+- `assets/clientcontent/buyer-file/assets/js/jquery.meanmenu.min.js`
+- `assets/clientcontent/buyer-file/assets/js/jquery.nice-select.min.js`
+- `assets/clientcontent/buyer-file/assets/js/jquery.waypoints.js`
+- `assets/clientcontent/buyer-file/assets/js/main.js`
+- `assets/clientcontent/buyer-file/assets/js/parallaxie.js`
+- `assets/clientcontent/buyer-file/assets/js/split-type.min.js`
+- `assets/clientcontent/buyer-file/assets/js/swiper-bundle.min.js`
+- `assets/clientcontent/buyer-file/assets/js/viewport.jquery.js`
+- `assets/clientcontent/buyer-file/assets/js/wow.min.js`
+- `assets/clientcontent/buyer-file/assets/scss/_about.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_animation.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_brand.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_buttons.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_contact.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_cta.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_faq.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_feature.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_footer.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_header.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_helping.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_hero.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_meanmenu.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_mixins.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_news.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_preloader.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_pricing.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_project.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_section.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_service.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_team.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_testimonial.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_typography.scss`
+- `assets/clientcontent/buyer-file/assets/scss/_variables.scss`
+- `assets/clientcontent/buyer-file/assets/scss/main.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/all.min.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/animate.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/bootstrap.min.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/color.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/dark-mode.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/flaticon.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/magnific-popup.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/main.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/main.css.map`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/meanmenu.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/nice-select.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/rtl.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/css/swiper-bundle.min.css`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/ScrollSmoother.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/ScrollToPlugin.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/ScrollTrigger.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/SplitText.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/TextPlugin.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/ajax-mail.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/bootstrap.bundle.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/chroma.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/countdowncustom.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/custom.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/gsap.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/jquery-3.7.1.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/jquery.counterup.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/jquery.magnific-popup.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/jquery.meanmenu.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/jquery.nice-select.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/jquery.waypoints.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/main.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/parallaxie.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/split-type.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/swiper-bundle.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/viewport.jquery.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/js/wow.min.js`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_about.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_animation.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_brand.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_buttons.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_contact.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_cta.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_faq.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_feature.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_footer.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_header.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_helping.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_hero.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_meanmenu.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_mixins.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_news.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_preloader.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_pricing.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_project.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_section.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_service.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_team.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_testimonial.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_typography.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/_variables.scss`
+- `assets/clientsmall logo/templet/buyer-file/assets/scss/main.scss`
+- `assets/clientsmall logo/templet/documentation/assets/css/elegantFont.css`
+- `assets/clientsmall logo/templet/documentation/assets/css/fontawesome-all.min.css`
+- `assets/clientsmall logo/templet/documentation/assets/css/responsive.css`
+- `assets/clientsmall logo/templet/documentation/assets/css/style.css`
+- `assets/clientsmall logo/templet/documentation/assets/js/main.js`
+- `assets/clientsmall logo/templet/documentation/assets/js/onpage-menu.js`
+- `assets/css/all.min.css`
+- `assets/css/animate.css`
+- `assets/css/bootstrap.min.css`
+- `assets/css/color.css`
+- `assets/css/dark-mode.css`
+- `assets/css/flaticon.css`
+- `assets/css/magnific-popup.css`
+- `assets/css/main.css`
+- `assets/css/main.css.map`
+- `assets/css/meanmenu.css`
+- `assets/css/nice-select.css`
+- `assets/css/rtl.css`
+- `assets/css/swiper-bundle.min.css`
+- `assets/js/ScrollSmoother.min.js`
+- `assets/js/ScrollToPlugin.min.js`
+- `assets/js/ScrollTrigger.min.js`
+- `assets/js/SplitText.min.js`
+- `assets/js/TextPlugin.js`
+- `assets/js/ajax-mail.js`
+- `assets/js/bootstrap.bundle.min.js`
+- `assets/js/chroma.min.js`
+- `assets/js/countdowncustom.js`
+- `assets/js/custom.js`
+- `assets/js/gsap.min.js`
+- `assets/js/jquery-3.7.1.min.js`
+- `assets/js/jquery.counterup.min.js`
+- `assets/js/jquery.magnific-popup.min.js`
+- `assets/js/jquery.meanmenu.min.js`
+- `assets/js/jquery.nice-select.min.js`
+- `assets/js/jquery.waypoints.js`
+- `assets/js/main.js`
+- `assets/js/parallaxie.js`
+- `assets/js/split-type.min.js`
+- `assets/js/swiper-bundle.min.js`
+- `assets/js/viewport.jquery.js`
+- `assets/js/wow.min.js`
+- `assets/scss/_about.scss`
+- `assets/scss/_animation.scss`
+- `assets/scss/_brand.scss`
+- `assets/scss/_buttons.scss`
+- `assets/scss/_contact.scss`
+- `assets/scss/_cta.scss`
+- `assets/scss/_faq.scss`
+- `assets/scss/_feature.scss`
+- `assets/scss/_footer.scss`
+- `assets/scss/_header.scss`
+- `assets/scss/_helping.scss`
+- `assets/scss/_hero.scss`
+- `assets/scss/_meanmenu.scss`
+- `assets/scss/_mixins.scss`
+- `assets/scss/_news.scss`
+- `assets/scss/_preloader.scss`
+- `assets/scss/_pricing.scss`
+- `assets/scss/_project.scss`
+- `assets/scss/_section.scss`
+- `assets/scss/_service.scss`
+- `assets/scss/_team.scss`
+- `assets/scss/_testimonial.scss`
+- `assets/scss/_typography.scss`
+- `assets/scss/_variables.scss`
+- `assets/scss/main.scss`
+- `hostinger-upload/assets/css/accolliance-custom.css`
+- `hostinger-upload/assets/css/all.min.css`
+- `hostinger-upload/assets/css/animate.css`
+- `hostinger-upload/assets/css/bootstrap.min.css`
+- `hostinger-upload/assets/css/color.css`
+- `hostinger-upload/assets/css/dark-mode.css`
+- `hostinger-upload/assets/css/flaticon.css`
+- `hostinger-upload/assets/css/magnific-popup.css`
+- `hostinger-upload/assets/css/main.css`
+- `hostinger-upload/assets/css/main.css.map`
+- `hostinger-upload/assets/css/meanmenu.css`
+- `hostinger-upload/assets/css/nice-select.css`
+- `hostinger-upload/assets/css/rtl.css`
+- `hostinger-upload/assets/css/swiper-bundle.min.css`
+- `hostinger-upload/assets/js/ScrollSmoother.min.js`
+- `hostinger-upload/assets/js/ScrollToPlugin.min.js`
+- `hostinger-upload/assets/js/ScrollTrigger.min.js`
+- `hostinger-upload/assets/js/SplitText.min.js`
+- `hostinger-upload/assets/js/TextPlugin.js`
+- `hostinger-upload/assets/js/ajax-mail.js`
+- `hostinger-upload/assets/js/bootstrap.bundle.min.js`
+- `hostinger-upload/assets/js/chroma.min.js`
+- `hostinger-upload/assets/js/countdowncustom.js`
+- `hostinger-upload/assets/js/custom.js`
+- `hostinger-upload/assets/js/gsap.min.js`
+- `hostinger-upload/assets/js/jquery-3.7.1.min.js`
+- `hostinger-upload/assets/js/jquery.counterup.min.js`
+- `hostinger-upload/assets/js/jquery.magnific-popup.min.js`
+- `hostinger-upload/assets/js/jquery.meanmenu.min.js`
+- `hostinger-upload/assets/js/jquery.nice-select.min.js`
+- `hostinger-upload/assets/js/jquery.waypoints.js`
+- `hostinger-upload/assets/js/main.js`
+- `hostinger-upload/assets/js/parallaxie.js`
+- `hostinger-upload/assets/js/split-type.min.js`
+- `hostinger-upload/assets/js/swiper-bundle.min.js`
+- `hostinger-upload/assets/js/viewport.jquery.js`
+- `hostinger-upload/assets/js/wow.min.js`
+- `hostinger-upload/assets/scss/_about.scss`
+- `hostinger-upload/assets/scss/_animation.scss`
+- `hostinger-upload/assets/scss/_brand.scss`
+- `hostinger-upload/assets/scss/_buttons.scss`
+- `hostinger-upload/assets/scss/_contact.scss`
+- `hostinger-upload/assets/scss/_cta.scss`
+- `hostinger-upload/assets/scss/_faq.scss`
+- `hostinger-upload/assets/scss/_feature.scss`
+- `hostinger-upload/assets/scss/_footer.scss`
+- `hostinger-upload/assets/scss/_header.scss`
+- `hostinger-upload/assets/scss/_helping.scss`
+- `hostinger-upload/assets/scss/_hero.scss`
+- `hostinger-upload/assets/scss/_meanmenu.scss`
+- `hostinger-upload/assets/scss/_mixins.scss`
+- `hostinger-upload/assets/scss/_news.scss`
+- `hostinger-upload/assets/scss/_preloader.scss`
+- `hostinger-upload/assets/scss/_pricing.scss`
+- `hostinger-upload/assets/scss/_project.scss`
+- `hostinger-upload/assets/scss/_section.scss`
+- `hostinger-upload/assets/scss/_service.scss`
+- `hostinger-upload/assets/scss/_team.scss`
+- `hostinger-upload/assets/scss/_testimonial.scss`
+- `hostinger-upload/assets/scss/_typography.scss`
+- `hostinger-upload/assets/scss/_variables.scss`
+- `hostinger-upload/assets/scss/main.scss`
+
+## Placeholder href locations
+
+- `404.html:134`
+- `404.html:150`
+- `404.html:176`
+- `404.html:177`
+- `404.html:178`
+- `404.html:179`
+- `404.html:222`
+- `404.html:227`
+- `404.html:426`
+- `about.html:96`
+- `about.html:154`
+- `about.html:159`
+- `about.html:454`
+- `about.html:464`
+- `about.html:476`
+- `about.html:486`
+- `about.html:498`
+- `about.html:508`
+- `about.html:520`
+- `about.html:530`
+- `about.html:826`
+- `assets/clientcontent/buyer-file/404.html:142`
+- `assets/clientcontent/buyer-file/404.html:158`
+- `assets/clientcontent/buyer-file/404.html:184`
+- `assets/clientcontent/buyer-file/404.html:185`
+- `assets/clientcontent/buyer-file/404.html:186`
+- `assets/clientcontent/buyer-file/404.html:187`
+- `assets/clientcontent/buyer-file/404.html:431`
+- `assets/clientcontent/buyer-file/404.html:437`
+- `assets/clientcontent/buyer-file/404.html:694`
+- `assets/clientcontent/buyer-file/404.html:695`
+- `assets/clientcontent/buyer-file/404.html:696`
+- `assets/clientcontent/buyer-file/404.html:697`
+- `assets/clientcontent/buyer-file/about.html:141`
+- `assets/clientcontent/buyer-file/about.html:157`
+- `assets/clientcontent/buyer-file/about.html:183`
+- `assets/clientcontent/buyer-file/about.html:184`
+- `assets/clientcontent/buyer-file/about.html:185`
+- `assets/clientcontent/buyer-file/about.html:186`
+- `assets/clientcontent/buyer-file/about.html:430`
+- `assets/clientcontent/buyer-file/about.html:436`
+- `assets/clientcontent/buyer-file/about.html:735`
+- `assets/clientcontent/buyer-file/about.html:736`
+- `assets/clientcontent/buyer-file/about.html:737`
+- `assets/clientcontent/buyer-file/about.html:738`
+- `assets/clientcontent/buyer-file/about.html:748`
+- `assets/clientcontent/buyer-file/about.html:760`
+- `assets/clientcontent/buyer-file/about.html:761`
+- `assets/clientcontent/buyer-file/about.html:762`
+- `assets/clientcontent/buyer-file/about.html:763`
+- `assets/clientcontent/buyer-file/about.html:773`
+- `assets/clientcontent/buyer-file/about.html:785`
+- `assets/clientcontent/buyer-file/about.html:786`
+- `assets/clientcontent/buyer-file/about.html:787`
+- `assets/clientcontent/buyer-file/about.html:788`
+- `assets/clientcontent/buyer-file/about.html:798`
+- `assets/clientcontent/buyer-file/about.html:810`
+- `assets/clientcontent/buyer-file/about.html:811`
+- `assets/clientcontent/buyer-file/about.html:812`
+- `assets/clientcontent/buyer-file/about.html:813`
+- `assets/clientcontent/buyer-file/about.html:823`
+- `assets/clientcontent/buyer-file/about.html:1303`
+- `assets/clientcontent/buyer-file/about.html:1304`
+- `assets/clientcontent/buyer-file/about.html:1305`
+- `assets/clientcontent/buyer-file/about.html:1306`
+- `assets/clientcontent/buyer-file/contact.html:141`
+- `assets/clientcontent/buyer-file/contact.html:157`
+- `assets/clientcontent/buyer-file/contact.html:183`
+- `assets/clientcontent/buyer-file/contact.html:184`
+- `assets/clientcontent/buyer-file/contact.html:185`
+- `assets/clientcontent/buyer-file/contact.html:186`
+- `assets/clientcontent/buyer-file/contact.html:430`
+- `assets/clientcontent/buyer-file/contact.html:436`
+- `assets/clientcontent/buyer-file/contact.html:781`
+- `assets/clientcontent/buyer-file/contact.html:782`
+- `assets/clientcontent/buyer-file/contact.html:783`
+- `assets/clientcontent/buyer-file/contact.html:784`
+- `assets/clientcontent/buyer-file/faq.html:141`
+- `assets/clientcontent/buyer-file/faq.html:157`
+- `assets/clientcontent/buyer-file/faq.html:183`
+- `assets/clientcontent/buyer-file/faq.html:184`
+- `assets/clientcontent/buyer-file/faq.html:185`
+- `assets/clientcontent/buyer-file/faq.html:186`
+- `assets/clientcontent/buyer-file/faq.html:430`
+- `assets/clientcontent/buyer-file/faq.html:436`
+- `assets/clientcontent/buyer-file/faq.html:748`
+- `assets/clientcontent/buyer-file/faq.html:749`
+- `assets/clientcontent/buyer-file/faq.html:750`
+- `assets/clientcontent/buyer-file/faq.html:751`
+- `assets/clientcontent/buyer-file/index-2.html:141`
+- `assets/clientcontent/buyer-file/index-2.html:157`
+- `assets/clientcontent/buyer-file/index-2.html:175`
+- `assets/clientcontent/buyer-file/index-2.html:176`
+- `assets/clientcontent/buyer-file/index-2.html:177`
+- `assets/clientcontent/buyer-file/index-2.html:178`
+- `assets/clientcontent/buyer-file/index-2.html:396`
+- `assets/clientcontent/buyer-file/index-2.html:1282`
+- `assets/clientcontent/buyer-file/index-2.html:1283`
+- `assets/clientcontent/buyer-file/index-2.html:1284`
+- `assets/clientcontent/buyer-file/index-2.html:1285`
+- `assets/clientcontent/buyer-file/index-3.html:142`
+- `assets/clientcontent/buyer-file/index-3.html:158`
+- `assets/clientcontent/buyer-file/index-3.html:176`
+- `assets/clientcontent/buyer-file/index-3.html:177`
+- `assets/clientcontent/buyer-file/index-3.html:178`
+- `assets/clientcontent/buyer-file/index-3.html:179`
+- `assets/clientcontent/buyer-file/index-3.html:389`
+- `assets/clientcontent/buyer-file/index-3.html:390`
+- `assets/clientcontent/buyer-file/index-3.html:391`
+- `assets/clientcontent/buyer-file/index-3.html:392`
+- `assets/clientcontent/buyer-file/index-3.html:1118`
+- `assets/clientcontent/buyer-file/index-3.html:1119`
+- `assets/clientcontent/buyer-file/index-3.html:1120`
+- `assets/clientcontent/buyer-file/index-3.html:1121`
+- `assets/clientcontent/buyer-file/index-3.html:1131`
+- `assets/clientcontent/buyer-file/index-3.html:1143`
+- `assets/clientcontent/buyer-file/index-3.html:1144`
+- `assets/clientcontent/buyer-file/index-3.html:1145`
+- `assets/clientcontent/buyer-file/index-3.html:1146`
+- `assets/clientcontent/buyer-file/index-3.html:1156`
+- `assets/clientcontent/buyer-file/index-3.html:1168`
+- `assets/clientcontent/buyer-file/index-3.html:1169`
+- `assets/clientcontent/buyer-file/index-3.html:1170`
+- `assets/clientcontent/buyer-file/index-3.html:1171`
+- `assets/clientcontent/buyer-file/index-3.html:1181`
+- `assets/clientcontent/buyer-file/index-3.html:1193`
+- `assets/clientcontent/buyer-file/index-3.html:1194`
+- `assets/clientcontent/buyer-file/index-3.html:1195`
+- `assets/clientcontent/buyer-file/index-3.html:1196`
+- `assets/clientcontent/buyer-file/index-3.html:1206`
+- `assets/clientcontent/buyer-file/index-4.html:142`
+- `assets/clientcontent/buyer-file/index-4.html:158`
+- `assets/clientcontent/buyer-file/index-4.html:176`
+- `assets/clientcontent/buyer-file/index-4.html:177`
+- `assets/clientcontent/buyer-file/index-4.html:178`
+- `assets/clientcontent/buyer-file/index-4.html:179`
+- `assets/clientcontent/buyer-file/index-4.html:419`
+- `assets/clientcontent/buyer-file/index-4.html:420`
+- `assets/clientcontent/buyer-file/index-4.html:421`
+- `assets/clientcontent/buyer-file/index-4.html:422`
+- `assets/clientcontent/buyer-file/index-4.html:1299`
+- `assets/clientcontent/buyer-file/index-4.html:1300`
+- `assets/clientcontent/buyer-file/index-4.html:1301`
+- `assets/clientcontent/buyer-file/index-4.html:1302`
+- `assets/clientcontent/buyer-file/index-5.html:142`
+- `assets/clientcontent/buyer-file/index-5.html:158`
+- `assets/clientcontent/buyer-file/index-5.html:176`
+- `assets/clientcontent/buyer-file/index-5.html:177`
+- `assets/clientcontent/buyer-file/index-5.html:178`
+- `assets/clientcontent/buyer-file/index-5.html:179`
+- `assets/clientcontent/buyer-file/index-5.html:431`
+- `assets/clientcontent/buyer-file/index-5.html:432`
+- `assets/clientcontent/buyer-file/index-5.html:433`
+- `assets/clientcontent/buyer-file/index-5.html:434`
+- `assets/clientcontent/buyer-file/index-5.html:1393`
+- `assets/clientcontent/buyer-file/index-5.html:1394`
+- `assets/clientcontent/buyer-file/index-5.html:1395`
+- `assets/clientcontent/buyer-file/index-5.html:1396`
+- `assets/clientcontent/buyer-file/index.html:143`
+- `assets/clientcontent/buyer-file/index.html:159`
+- `assets/clientcontent/buyer-file/index.html:185`
+- `assets/clientcontent/buyer-file/index.html:186`
+- `assets/clientcontent/buyer-file/index.html:187`
+- `assets/clientcontent/buyer-file/index.html:188`
+- `assets/clientcontent/buyer-file/index.html:431`
+- `assets/clientcontent/buyer-file/index.html:436`
+- `assets/clientcontent/buyer-file/index.html:1690`
+- `assets/clientcontent/buyer-file/index.html:1691`
+- `assets/clientcontent/buyer-file/index.html:1692`
+- `assets/clientcontent/buyer-file/index.html:1693`
+- `assets/clientcontent/buyer-file/news-details.html:142`
+- `assets/clientcontent/buyer-file/news-details.html:158`
+- `assets/clientcontent/buyer-file/news-details.html:184`
+- `assets/clientcontent/buyer-file/news-details.html:185`
+- `assets/clientcontent/buyer-file/news-details.html:186`
+- `assets/clientcontent/buyer-file/news-details.html:187`
+- `assets/clientcontent/buyer-file/news-details.html:431`
+- `assets/clientcontent/buyer-file/news-details.html:437`
+- `assets/clientcontent/buyer-file/news-details.html:583`
+- `assets/clientcontent/buyer-file/news-details.html:584`
+- `assets/clientcontent/buyer-file/news-details.html:585`
+- `assets/clientcontent/buyer-file/news-details.html:943`
+- `assets/clientcontent/buyer-file/news-details.html:944`
+- `assets/clientcontent/buyer-file/news-details.html:945`
+- `assets/clientcontent/buyer-file/news-details.html:946`
+- `assets/clientcontent/buyer-file/news-grid.html:142`
+- `assets/clientcontent/buyer-file/news-grid.html:158`
+- `assets/clientcontent/buyer-file/news-grid.html:184`
+- `assets/clientcontent/buyer-file/news-grid.html:185`
+- `assets/clientcontent/buyer-file/news-grid.html:186`
+- `assets/clientcontent/buyer-file/news-grid.html:187`
+- `assets/clientcontent/buyer-file/news-grid.html:431`
+- `assets/clientcontent/buyer-file/news-grid.html:437`
+- `assets/clientcontent/buyer-file/news-grid.html:727`
+- `assets/clientcontent/buyer-file/news-grid.html:728`
+- `assets/clientcontent/buyer-file/news-grid.html:729`
+- `assets/clientcontent/buyer-file/news-grid.html:730`
+- `assets/clientcontent/buyer-file/news-grid.html:731`
+- `assets/clientcontent/buyer-file/news-grid.html:890`
+- `assets/clientcontent/buyer-file/news-grid.html:891`
+- `assets/clientcontent/buyer-file/news-grid.html:892`
+- `assets/clientcontent/buyer-file/news-grid.html:893`
+- `assets/clientcontent/buyer-file/news.html:142`
+- `assets/clientcontent/buyer-file/news.html:158`
+- `assets/clientcontent/buyer-file/news.html:184`
+- `assets/clientcontent/buyer-file/news.html:185`
+- `assets/clientcontent/buyer-file/news.html:186`
+- `assets/clientcontent/buyer-file/news.html:187`
+- `assets/clientcontent/buyer-file/news.html:431`
+- `assets/clientcontent/buyer-file/news.html:437`
+- `assets/clientcontent/buyer-file/news.html:627`
+- `assets/clientcontent/buyer-file/news.html:628`
+- `assets/clientcontent/buyer-file/news.html:629`
+- `assets/clientcontent/buyer-file/news.html:630`
+- `assets/clientcontent/buyer-file/news.html:631`
+- `assets/clientcontent/buyer-file/news.html:895`
+- `assets/clientcontent/buyer-file/news.html:896`
+- `assets/clientcontent/buyer-file/news.html:897`
+- `assets/clientcontent/buyer-file/news.html:898`
+- `assets/clientcontent/buyer-file/pricing.html:142`
+- `assets/clientcontent/buyer-file/pricing.html:158`
+- `assets/clientcontent/buyer-file/pricing.html:184`
+- `assets/clientcontent/buyer-file/pricing.html:185`
+- `assets/clientcontent/buyer-file/pricing.html:186`
+- `assets/clientcontent/buyer-file/pricing.html:187`
+- `assets/clientcontent/buyer-file/pricing.html:431`
+- `assets/clientcontent/buyer-file/pricing.html:437`
+- `assets/clientcontent/buyer-file/pricing.html:839`
+- `assets/clientcontent/buyer-file/pricing.html:840`
+- `assets/clientcontent/buyer-file/pricing.html:841`
+- `assets/clientcontent/buyer-file/pricing.html:842`
+- `assets/clientcontent/buyer-file/project-details.html:142`
+- `assets/clientcontent/buyer-file/project-details.html:158`
+- `assets/clientcontent/buyer-file/project-details.html:184`
+- `assets/clientcontent/buyer-file/project-details.html:185`
+- `assets/clientcontent/buyer-file/project-details.html:186`
+- `assets/clientcontent/buyer-file/project-details.html:187`
+- `assets/clientcontent/buyer-file/project-details.html:431`
+- `assets/clientcontent/buyer-file/project-details.html:437`
+- `assets/clientcontent/buyer-file/project-details.html:814`
+- `assets/clientcontent/buyer-file/project-details.html:815`
+- `assets/clientcontent/buyer-file/project-details.html:816`
+- `assets/clientcontent/buyer-file/project-details.html:817`
+- `assets/clientcontent/buyer-file/project.html:141`
+- `assets/clientcontent/buyer-file/project.html:157`
+- `assets/clientcontent/buyer-file/project.html:183`
+- `assets/clientcontent/buyer-file/project.html:184`
+- `assets/clientcontent/buyer-file/project.html:185`
+- `assets/clientcontent/buyer-file/project.html:186`
+- `assets/clientcontent/buyer-file/project.html:430`
+- `assets/clientcontent/buyer-file/project.html:436`
+- `assets/clientcontent/buyer-file/project.html:606`
+- `assets/clientcontent/buyer-file/project.html:607`
+- `assets/clientcontent/buyer-file/project.html:608`
+- `assets/clientcontent/buyer-file/project.html:609`
+- `assets/clientcontent/buyer-file/project.html:610`
+- `assets/clientcontent/buyer-file/project.html:769`
+- `assets/clientcontent/buyer-file/project.html:770`
+- `assets/clientcontent/buyer-file/project.html:771`
+- `assets/clientcontent/buyer-file/project.html:772`
+- `assets/clientcontent/buyer-file/service-details.html:142`
+- `assets/clientcontent/buyer-file/service-details.html:158`
+- `assets/clientcontent/buyer-file/service-details.html:184`
+- `assets/clientcontent/buyer-file/service-details.html:185`
+- `assets/clientcontent/buyer-file/service-details.html:186`
+- `assets/clientcontent/buyer-file/service-details.html:187`
+- `assets/clientcontent/buyer-file/service-details.html:431`
+- `assets/clientcontent/buyer-file/service-details.html:437`
+- `assets/clientcontent/buyer-file/service-details.html:895`
+- `assets/clientcontent/buyer-file/service-details.html:896`
+- `assets/clientcontent/buyer-file/service-details.html:897`
+- `assets/clientcontent/buyer-file/service-details.html:898`
+- `assets/clientcontent/buyer-file/service.html:142`
+- `assets/clientcontent/buyer-file/service.html:158`
+- `assets/clientcontent/buyer-file/service.html:184`
+- `assets/clientcontent/buyer-file/service.html:185`
+- `assets/clientcontent/buyer-file/service.html:186`
+- `assets/clientcontent/buyer-file/service.html:187`
+- `assets/clientcontent/buyer-file/service.html:431`
+- `assets/clientcontent/buyer-file/service.html:437`
+- `assets/clientcontent/buyer-file/service.html:1153`
+- `assets/clientcontent/buyer-file/service.html:1154`
+- `assets/clientcontent/buyer-file/service.html:1155`
+- `assets/clientcontent/buyer-file/service.html:1156`
+- `assets/clientcontent/buyer-file/team-details.html:142`
+- `assets/clientcontent/buyer-file/team-details.html:158`
+- `assets/clientcontent/buyer-file/team-details.html:184`
+- `assets/clientcontent/buyer-file/team-details.html:185`
+- `assets/clientcontent/buyer-file/team-details.html:186`
+- `assets/clientcontent/buyer-file/team-details.html:187`
+- `assets/clientcontent/buyer-file/team-details.html:431`
+- `assets/clientcontent/buyer-file/team-details.html:437`
+- `assets/clientcontent/buyer-file/team-details.html:541`
+- `assets/clientcontent/buyer-file/team-details.html:542`
+- `assets/clientcontent/buyer-file/team-details.html:543`
+- `assets/clientcontent/buyer-file/team-details.html:544`
+- `assets/clientcontent/buyer-file/team-details.html:857`
+- `assets/clientcontent/buyer-file/team-details.html:858`
+- `assets/clientcontent/buyer-file/team-details.html:859`
+- `assets/clientcontent/buyer-file/team-details.html:860`
+- `assets/clientcontent/buyer-file/team.html:142`
+- `assets/clientcontent/buyer-file/team.html:158`
+- `assets/clientcontent/buyer-file/team.html:184`
+- `assets/clientcontent/buyer-file/team.html:185`
+- `assets/clientcontent/buyer-file/team.html:186`
+- `assets/clientcontent/buyer-file/team.html:187`
+- `assets/clientcontent/buyer-file/team.html:431`
+- `assets/clientcontent/buyer-file/team.html:437`
+- `assets/clientcontent/buyer-file/team.html:514`
+- `assets/clientcontent/buyer-file/team.html:515`
+- `assets/clientcontent/buyer-file/team.html:516`
+- `assets/clientcontent/buyer-file/team.html:517`
+- `assets/clientcontent/buyer-file/team.html:527`
+- `assets/clientcontent/buyer-file/team.html:539`
+- `assets/clientcontent/buyer-file/team.html:540`
+- `assets/clientcontent/buyer-file/team.html:541`
+- `assets/clientcontent/buyer-file/team.html:542`
+- `assets/clientcontent/buyer-file/team.html:552`
+- `assets/clientcontent/buyer-file/team.html:564`
+- `assets/clientcontent/buyer-file/team.html:565`
+- `assets/clientcontent/buyer-file/team.html:566`
+- `assets/clientcontent/buyer-file/team.html:567`
+- `assets/clientcontent/buyer-file/team.html:577`
+- `assets/clientcontent/buyer-file/team.html:589`
+- `assets/clientcontent/buyer-file/team.html:590`
+- `assets/clientcontent/buyer-file/team.html:591`
+- `assets/clientcontent/buyer-file/team.html:592`
+- `assets/clientcontent/buyer-file/team.html:602`
+- `assets/clientcontent/buyer-file/team.html:614`
+- `assets/clientcontent/buyer-file/team.html:615`
+- `assets/clientcontent/buyer-file/team.html:616`
+- `assets/clientcontent/buyer-file/team.html:617`
+- `assets/clientcontent/buyer-file/team.html:627`
+- `assets/clientcontent/buyer-file/team.html:639`
+- `assets/clientcontent/buyer-file/team.html:640`
+- `assets/clientcontent/buyer-file/team.html:641`
+- `assets/clientcontent/buyer-file/team.html:642`
+- `assets/clientcontent/buyer-file/team.html:652`
+- `assets/clientcontent/buyer-file/team.html:661`
+- `assets/clientcontent/buyer-file/team.html:662`
+- `assets/clientcontent/buyer-file/team.html:663`
+- `assets/clientcontent/buyer-file/team.html:664`
+- `assets/clientcontent/buyer-file/team.html:665`
+- `assets/clientcontent/buyer-file/team.html:824`
+- `assets/clientcontent/buyer-file/team.html:825`
+- `assets/clientcontent/buyer-file/team.html:826`
+- `assets/clientcontent/buyer-file/team.html:827`
+- `assets/clientsmall logo/templet/buyer-file/404.html:142`
+- `assets/clientsmall logo/templet/buyer-file/404.html:158`
+- `assets/clientsmall logo/templet/buyer-file/404.html:184`
+- `assets/clientsmall logo/templet/buyer-file/404.html:185`
+- `assets/clientsmall logo/templet/buyer-file/404.html:186`
+- `assets/clientsmall logo/templet/buyer-file/404.html:187`
+- `assets/clientsmall logo/templet/buyer-file/404.html:431`
+- `assets/clientsmall logo/templet/buyer-file/404.html:437`
+- `assets/clientsmall logo/templet/buyer-file/404.html:694`
+- `assets/clientsmall logo/templet/buyer-file/404.html:695`
+- `assets/clientsmall logo/templet/buyer-file/404.html:696`
+- `assets/clientsmall logo/templet/buyer-file/404.html:697`
+- `assets/clientsmall logo/templet/buyer-file/about.html:141`
+- `assets/clientsmall logo/templet/buyer-file/about.html:157`
+- `assets/clientsmall logo/templet/buyer-file/about.html:183`
+- `assets/clientsmall logo/templet/buyer-file/about.html:184`
+- `assets/clientsmall logo/templet/buyer-file/about.html:185`
+- `assets/clientsmall logo/templet/buyer-file/about.html:186`
+- `assets/clientsmall logo/templet/buyer-file/about.html:430`
+- `assets/clientsmall logo/templet/buyer-file/about.html:436`
+- `assets/clientsmall logo/templet/buyer-file/about.html:735`
+- `assets/clientsmall logo/templet/buyer-file/about.html:736`
+- `assets/clientsmall logo/templet/buyer-file/about.html:737`
+- `assets/clientsmall logo/templet/buyer-file/about.html:738`
+- `assets/clientsmall logo/templet/buyer-file/about.html:748`
+- `assets/clientsmall logo/templet/buyer-file/about.html:760`
+- `assets/clientsmall logo/templet/buyer-file/about.html:761`
+- `assets/clientsmall logo/templet/buyer-file/about.html:762`
+- `assets/clientsmall logo/templet/buyer-file/about.html:763`
+- `assets/clientsmall logo/templet/buyer-file/about.html:773`
+- `assets/clientsmall logo/templet/buyer-file/about.html:785`
+- `assets/clientsmall logo/templet/buyer-file/about.html:786`
+- `assets/clientsmall logo/templet/buyer-file/about.html:787`
+- `assets/clientsmall logo/templet/buyer-file/about.html:788`
+- `assets/clientsmall logo/templet/buyer-file/about.html:798`
+- `assets/clientsmall logo/templet/buyer-file/about.html:810`
+- `assets/clientsmall logo/templet/buyer-file/about.html:811`
+- `assets/clientsmall logo/templet/buyer-file/about.html:812`
+- `assets/clientsmall logo/templet/buyer-file/about.html:813`
+- `assets/clientsmall logo/templet/buyer-file/about.html:823`
+- `assets/clientsmall logo/templet/buyer-file/about.html:1303`
+- `assets/clientsmall logo/templet/buyer-file/about.html:1304`
+- `assets/clientsmall logo/templet/buyer-file/about.html:1305`
+- `assets/clientsmall logo/templet/buyer-file/about.html:1306`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:141`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:157`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:183`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:184`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:185`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:186`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:430`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:436`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:781`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:782`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:783`
+- `assets/clientsmall logo/templet/buyer-file/contact.html:784`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:141`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:157`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:183`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:184`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:185`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:186`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:430`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:436`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:748`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:749`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:750`
+- `assets/clientsmall logo/templet/buyer-file/faq.html:751`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:141`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:157`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:175`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:176`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:177`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:178`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:396`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:1282`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:1283`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:1284`
+- `assets/clientsmall logo/templet/buyer-file/index-2.html:1285`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:142`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:158`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:176`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:177`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:178`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:179`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:389`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:390`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:391`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:392`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1118`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1119`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1120`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1121`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1131`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1143`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1144`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1145`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1146`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1156`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1168`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1169`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1170`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1171`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1181`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1193`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1194`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1195`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1196`
+- `assets/clientsmall logo/templet/buyer-file/index-3.html:1206`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:142`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:158`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:176`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:177`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:178`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:179`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:419`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:420`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:421`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:422`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:1299`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:1300`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:1301`
+- `assets/clientsmall logo/templet/buyer-file/index-4.html:1302`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:142`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:158`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:176`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:177`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:178`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:179`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:431`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:432`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:433`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:434`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:1393`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:1394`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:1395`
+- `assets/clientsmall logo/templet/buyer-file/index-5.html:1396`
+- `assets/clientsmall logo/templet/buyer-file/index.html:143`
+- `assets/clientsmall logo/templet/buyer-file/index.html:159`
+- `assets/clientsmall logo/templet/buyer-file/index.html:185`
+- `assets/clientsmall logo/templet/buyer-file/index.html:186`
+- `assets/clientsmall logo/templet/buyer-file/index.html:187`
+- `assets/clientsmall logo/templet/buyer-file/index.html:188`
+- `assets/clientsmall logo/templet/buyer-file/index.html:431`
+- `assets/clientsmall logo/templet/buyer-file/index.html:436`
+- `assets/clientsmall logo/templet/buyer-file/index.html:1690`
+- `assets/clientsmall logo/templet/buyer-file/index.html:1691`
+- `assets/clientsmall logo/templet/buyer-file/index.html:1692`
+- `assets/clientsmall logo/templet/buyer-file/index.html:1693`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:142`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:158`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:184`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:185`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:186`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:187`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:431`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:437`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:583`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:584`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:585`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:943`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:944`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:945`
+- `assets/clientsmall logo/templet/buyer-file/news-details.html:946`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:142`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:158`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:184`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:185`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:186`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:187`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:431`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:437`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:727`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:728`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:729`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:730`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:731`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:890`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:891`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:892`
+- `assets/clientsmall logo/templet/buyer-file/news-grid.html:893`
+- `assets/clientsmall logo/templet/buyer-file/news.html:142`
+- `assets/clientsmall logo/templet/buyer-file/news.html:158`
+- `assets/clientsmall logo/templet/buyer-file/news.html:184`
+- `assets/clientsmall logo/templet/buyer-file/news.html:185`
+- `assets/clientsmall logo/templet/buyer-file/news.html:186`
+- `assets/clientsmall logo/templet/buyer-file/news.html:187`
+- `assets/clientsmall logo/templet/buyer-file/news.html:431`
+- `assets/clientsmall logo/templet/buyer-file/news.html:437`
+- `assets/clientsmall logo/templet/buyer-file/news.html:627`
+- `assets/clientsmall logo/templet/buyer-file/news.html:628`
+- `assets/clientsmall logo/templet/buyer-file/news.html:629`
+- `assets/clientsmall logo/templet/buyer-file/news.html:630`
+- `assets/clientsmall logo/templet/buyer-file/news.html:631`
+- `assets/clientsmall logo/templet/buyer-file/news.html:895`
+- `assets/clientsmall logo/templet/buyer-file/news.html:896`
+- `assets/clientsmall logo/templet/buyer-file/news.html:897`
+- `assets/clientsmall logo/templet/buyer-file/news.html:898`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:142`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:158`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:184`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:185`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:186`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:187`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:431`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:437`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:839`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:840`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:841`
+- `assets/clientsmall logo/templet/buyer-file/pricing.html:842`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:142`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:158`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:184`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:185`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:186`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:187`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:431`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:437`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:814`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:815`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:816`
+- `assets/clientsmall logo/templet/buyer-file/project-details.html:817`
+- `assets/clientsmall logo/templet/buyer-file/project.html:141`
+- `assets/clientsmall logo/templet/buyer-file/project.html:157`
+- `assets/clientsmall logo/templet/buyer-file/project.html:183`
+- `assets/clientsmall logo/templet/buyer-file/project.html:184`
+- `assets/clientsmall logo/templet/buyer-file/project.html:185`
+- `assets/clientsmall logo/templet/buyer-file/project.html:186`
+- `assets/clientsmall logo/templet/buyer-file/project.html:430`
+- `assets/clientsmall logo/templet/buyer-file/project.html:436`
+- `assets/clientsmall logo/templet/buyer-file/project.html:606`
+- `assets/clientsmall logo/templet/buyer-file/project.html:607`
+- `assets/clientsmall logo/templet/buyer-file/project.html:608`
+- `assets/clientsmall logo/templet/buyer-file/project.html:609`
+- `assets/clientsmall logo/templet/buyer-file/project.html:610`
+- `assets/clientsmall logo/templet/buyer-file/project.html:769`
+- `assets/clientsmall logo/templet/buyer-file/project.html:770`
+- `assets/clientsmall logo/templet/buyer-file/project.html:771`
+- `assets/clientsmall logo/templet/buyer-file/project.html:772`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:142`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:158`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:184`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:185`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:186`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:187`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:431`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:437`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:895`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:896`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:897`
+- `assets/clientsmall logo/templet/buyer-file/service-details.html:898`
+- `assets/clientsmall logo/templet/buyer-file/service.html:142`
+- `assets/clientsmall logo/templet/buyer-file/service.html:158`
+- `assets/clientsmall logo/templet/buyer-file/service.html:184`
+- `assets/clientsmall logo/templet/buyer-file/service.html:185`
+- `assets/clientsmall logo/templet/buyer-file/service.html:186`
+- `assets/clientsmall logo/templet/buyer-file/service.html:187`
+- `assets/clientsmall logo/templet/buyer-file/service.html:431`
+- `assets/clientsmall logo/templet/buyer-file/service.html:437`
+- `assets/clientsmall logo/templet/buyer-file/service.html:1153`
+- `assets/clientsmall logo/templet/buyer-file/service.html:1154`
+- `assets/clientsmall logo/templet/buyer-file/service.html:1155`
+- `assets/clientsmall logo/templet/buyer-file/service.html:1156`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:142`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:158`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:184`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:185`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:186`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:187`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:431`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:437`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:541`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:542`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:543`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:544`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:857`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:858`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:859`
+- `assets/clientsmall logo/templet/buyer-file/team-details.html:860`
+- `assets/clientsmall logo/templet/buyer-file/team.html:142`
+- `assets/clientsmall logo/templet/buyer-file/team.html:158`
+- `assets/clientsmall logo/templet/buyer-file/team.html:184`
+- `assets/clientsmall logo/templet/buyer-file/team.html:185`
+- `assets/clientsmall logo/templet/buyer-file/team.html:186`
+- `assets/clientsmall logo/templet/buyer-file/team.html:187`
+- `assets/clientsmall logo/templet/buyer-file/team.html:431`
+- `assets/clientsmall logo/templet/buyer-file/team.html:437`
+- `assets/clientsmall logo/templet/buyer-file/team.html:514`
+- `assets/clientsmall logo/templet/buyer-file/team.html:515`
+- `assets/clientsmall logo/templet/buyer-file/team.html:516`
+- `assets/clientsmall logo/templet/buyer-file/team.html:517`
+- `assets/clientsmall logo/templet/buyer-file/team.html:527`
+- `assets/clientsmall logo/templet/buyer-file/team.html:539`
+- `assets/clientsmall logo/templet/buyer-file/team.html:540`
+- `assets/clientsmall logo/templet/buyer-file/team.html:541`
+- `assets/clientsmall logo/templet/buyer-file/team.html:542`
+- `assets/clientsmall logo/templet/buyer-file/team.html:552`
+- `assets/clientsmall logo/templet/buyer-file/team.html:564`
+- `assets/clientsmall logo/templet/buyer-file/team.html:565`
+- `assets/clientsmall logo/templet/buyer-file/team.html:566`
+- `assets/clientsmall logo/templet/buyer-file/team.html:567`
+- `assets/clientsmall logo/templet/buyer-file/team.html:577`
+- `assets/clientsmall logo/templet/buyer-file/team.html:589`
+- `assets/clientsmall logo/templet/buyer-file/team.html:590`
+- `assets/clientsmall logo/templet/buyer-file/team.html:591`
+- `assets/clientsmall logo/templet/buyer-file/team.html:592`
+- `assets/clientsmall logo/templet/buyer-file/team.html:602`
+- `assets/clientsmall logo/templet/buyer-file/team.html:614`
+- `assets/clientsmall logo/templet/buyer-file/team.html:615`
+- `assets/clientsmall logo/templet/buyer-file/team.html:616`
+- `assets/clientsmall logo/templet/buyer-file/team.html:617`
+- `assets/clientsmall logo/templet/buyer-file/team.html:627`
+- `assets/clientsmall logo/templet/buyer-file/team.html:639`
+- `assets/clientsmall logo/templet/buyer-file/team.html:640`
+- `assets/clientsmall logo/templet/buyer-file/team.html:641`
+- `assets/clientsmall logo/templet/buyer-file/team.html:642`
+- `assets/clientsmall logo/templet/buyer-file/team.html:652`
+- `assets/clientsmall logo/templet/buyer-file/team.html:661`
+- `assets/clientsmall logo/templet/buyer-file/team.html:662`
+- `assets/clientsmall logo/templet/buyer-file/team.html:663`
+- `assets/clientsmall logo/templet/buyer-file/team.html:664`
+- `assets/clientsmall logo/templet/buyer-file/team.html:665`
+- `assets/clientsmall logo/templet/buyer-file/team.html:824`
+- `assets/clientsmall logo/templet/buyer-file/team.html:825`
+- `assets/clientsmall logo/templet/buyer-file/team.html:826`
+- `assets/clientsmall logo/templet/buyer-file/team.html:827`
+- `assets/clientsmall logo/templet/documentation/index.html:45`
+- `assets/clientsmall logo/templet/documentation/index.html:60`
+- `bookkeeping-accounting.html:75`
+- `bookkeeping-accounting.html:133`
+- `bookkeeping-accounting.html:138`
+- `bookkeeping-accounting.html:398`
+- `contact.html:133`
+- `contact.html:207`
+- `contact.html:212`
+- `contact.html:500`
+- `faq.html:133`
+- `faq.html:149`
+- `faq.html:215`
+- `faq.html:220`
+- `faq.html:530`
+- `hostinger-upload/404.html:134`
+- `hostinger-upload/404.html:150`
+- `hostinger-upload/404.html:176`
+- `hostinger-upload/404.html:177`
+- `hostinger-upload/404.html:178`
+- `hostinger-upload/404.html:179`
+- `hostinger-upload/404.html:222`
+- `hostinger-upload/404.html:227`
+- `hostinger-upload/404.html:426`
+- `hostinger-upload/about.html:96`
+- `hostinger-upload/about.html:154`
+- `hostinger-upload/about.html:159`
+- `hostinger-upload/about.html:454`
+- `hostinger-upload/about.html:464`
+- `hostinger-upload/about.html:476`
+- `hostinger-upload/about.html:486`
+- `hostinger-upload/about.html:498`
+- `hostinger-upload/about.html:508`
+- `hostinger-upload/about.html:520`
+- `hostinger-upload/about.html:530`
+- `hostinger-upload/about.html:826`
+- `hostinger-upload/bookkeeping-accounting.html:75`
+- `hostinger-upload/bookkeeping-accounting.html:133`
+- `hostinger-upload/bookkeeping-accounting.html:138`
+- `hostinger-upload/bookkeeping-accounting.html:398`
+- `hostinger-upload/cfo-controller-services.html:58`
+- `hostinger-upload/contact.html:133`
+- `hostinger-upload/contact.html:207`
+- `hostinger-upload/contact.html:212`
+- `hostinger-upload/contact.html:500`
+- `hostinger-upload/dedicated-staff.html:58`
+- `hostinger-upload/faq.html:133`
+- `hostinger-upload/faq.html:149`
+- `hostinger-upload/faq.html:215`
+- `hostinger-upload/faq.html:220`
+- `hostinger-upload/faq.html:530`
+- `hostinger-upload/how-we-work.html:88`
+- `hostinger-upload/how-we-work.html:93`
+- `hostinger-upload/how-we-work.html:221`
+- `hostinger-upload/index-2.html:133`
+- `hostinger-upload/index-2.html:149`
+- `hostinger-upload/index-2.html:167`
+- `hostinger-upload/index-2.html:168`
+- `hostinger-upload/index-2.html:169`
+- `hostinger-upload/index-2.html:170`
+- `hostinger-upload/index-2.html:213`
+- `hostinger-upload/index-2.html:218`
+- `hostinger-upload/index-2.html:1163`
+- `hostinger-upload/index-3.html:134`
+- `hostinger-upload/index-3.html:150`
+- `hostinger-upload/index-3.html:168`
+- `hostinger-upload/index-3.html:169`
+- `hostinger-upload/index-3.html:170`
+- `hostinger-upload/index-3.html:171`
+- `hostinger-upload/index-3.html:214`
+- `hostinger-upload/index-3.html:219`
+- `hostinger-upload/index-3.html:954`
+- `hostinger-upload/index-3.html:955`
+- `hostinger-upload/index-3.html:956`
+- `hostinger-upload/index-3.html:957`
+- `hostinger-upload/index-3.html:967`
+- `hostinger-upload/index-3.html:979`
+- `hostinger-upload/index-3.html:980`
+- `hostinger-upload/index-3.html:981`
+- `hostinger-upload/index-3.html:982`
+- `hostinger-upload/index-3.html:992`
+- `hostinger-upload/index-3.html:1004`
+- `hostinger-upload/index-3.html:1005`
+- `hostinger-upload/index-3.html:1006`
+- `hostinger-upload/index-3.html:1007`
+- `hostinger-upload/index-3.html:1017`
+- `hostinger-upload/index-3.html:1029`
+- `hostinger-upload/index-3.html:1030`
+- `hostinger-upload/index-3.html:1031`
+- `hostinger-upload/index-3.html:1032`
+- `hostinger-upload/index-3.html:1042`
+- `hostinger-upload/index-3.html:1262`
+- `hostinger-upload/index-4.html:134`
+- `hostinger-upload/index-4.html:150`
+- `hostinger-upload/index-4.html:168`
+- `hostinger-upload/index-4.html:169`
+- `hostinger-upload/index-4.html:170`
+- `hostinger-upload/index-4.html:171`
+- `hostinger-upload/index-4.html:214`
+- `hostinger-upload/index-4.html:219`
+- `hostinger-upload/index-4.html:259`
+- `hostinger-upload/index-4.html:260`
+- `hostinger-upload/index-4.html:261`
+- `hostinger-upload/index-4.html:262`
+- `hostinger-upload/index-4.html:1192`
+- `hostinger-upload/index-5.html:134`
+- `hostinger-upload/index-5.html:150`
+- `hostinger-upload/index-5.html:168`
+- `hostinger-upload/index-5.html:169`
+- `hostinger-upload/index-5.html:170`
+- `hostinger-upload/index-5.html:171`
+- `hostinger-upload/index-5.html:214`
+- `hostinger-upload/index-5.html:219`
+- `hostinger-upload/index-5.html:267`
+- `hostinger-upload/index-5.html:268`
+- `hostinger-upload/index-5.html:269`
+- `hostinger-upload/index-5.html:270`
+- `hostinger-upload/index-5.html:1191`
+- `hostinger-upload/index.html:136`
+- `hostinger-upload/index.html:152`
+- `hostinger-upload/index.html:178`
+- `hostinger-upload/index.html:179`
+- `hostinger-upload/index.html:180`
+- `hostinger-upload/index.html:181`
+- `hostinger-upload/index.html:225`
+- `hostinger-upload/index.html:230`
+- `hostinger-upload/index.html:1532`
+- `hostinger-upload/news-details.html:134`
+- `hostinger-upload/news-details.html:150`
+- `hostinger-upload/news-details.html:176`
+- `hostinger-upload/news-details.html:177`
+- `hostinger-upload/news-details.html:178`
+- `hostinger-upload/news-details.html:179`
+- `hostinger-upload/news-details.html:222`
+- `hostinger-upload/news-details.html:227`
+- `hostinger-upload/news-details.html:372`
+- `hostinger-upload/news-details.html:373`
+- `hostinger-upload/news-details.html:374`
+- `hostinger-upload/news-details.html:675`
+- `hostinger-upload/news-grid.html:134`
+- `hostinger-upload/news-grid.html:150`
+- `hostinger-upload/news-grid.html:176`
+- `hostinger-upload/news-grid.html:177`
+- `hostinger-upload/news-grid.html:178`
+- `hostinger-upload/news-grid.html:179`
+- `hostinger-upload/news-grid.html:222`
+- `hostinger-upload/news-grid.html:227`
+- `hostinger-upload/news-grid.html:516`
+- `hostinger-upload/news-grid.html:517`
+- `hostinger-upload/news-grid.html:518`
+- `hostinger-upload/news-grid.html:519`
+- `hostinger-upload/news-grid.html:520`
+- `hostinger-upload/news-grid.html:622`
+- `hostinger-upload/news.html:106`
+- `hostinger-upload/news.html:111`
+- `hostinger-upload/news.html:281`
+- `hostinger-upload/news.html:282`
+- `hostinger-upload/news.html:283`
+- `hostinger-upload/news.html:284`
+- `hostinger-upload/news.html:285`
+- `hostinger-upload/news.html:492`
+- `hostinger-upload/payroll-processing.html:58`
+- `hostinger-upload/pricing.html:134`
+- `hostinger-upload/pricing.html:150`
+- `hostinger-upload/pricing.html:176`
+- `hostinger-upload/pricing.html:177`
+- `hostinger-upload/pricing.html:178`
+- `hostinger-upload/pricing.html:179`
+- `hostinger-upload/pricing.html:222`
+- `hostinger-upload/pricing.html:227`
+- `hostinger-upload/pricing.html:571`
+- `hostinger-upload/project-details.html:134`
+- `hostinger-upload/project-details.html:150`
+- `hostinger-upload/project-details.html:176`
+- `hostinger-upload/project-details.html:177`
+- `hostinger-upload/project-details.html:178`
+- `hostinger-upload/project-details.html:179`
+- `hostinger-upload/project-details.html:222`
+- `hostinger-upload/project-details.html:227`
+- `hostinger-upload/project-details.html:546`
+- `hostinger-upload/project.html:133`
+- `hostinger-upload/project.html:149`
+- `hostinger-upload/project.html:175`
+- `hostinger-upload/project.html:176`
+- `hostinger-upload/project.html:177`
+- `hostinger-upload/project.html:178`
+- `hostinger-upload/project.html:221`
+- `hostinger-upload/project.html:226`
+- `hostinger-upload/project.html:395`
+- `hostinger-upload/project.html:396`
+- `hostinger-upload/project.html:397`
+- `hostinger-upload/project.html:398`
+- `hostinger-upload/project.html:399`
+- `hostinger-upload/project.html:501`
+- `hostinger-upload/service-details.html:134`
+- `hostinger-upload/service-details.html:168`
+- `hostinger-upload/service-details.html:169`
+- `hostinger-upload/service-details.html:170`
+- `hostinger-upload/service-details.html:171`
+- `hostinger-upload/service-details.html:209`
+- `hostinger-upload/service-details.html:212`
+- `hostinger-upload/service-details.html:390`
+- `hostinger-upload/service.html:133`
+- `hostinger-upload/service.html:207`
+- `hostinger-upload/service.html:212`
+- `hostinger-upload/service.html:553`
+- `hostinger-upload/tax-compliance.html:78`
+- `hostinger-upload/tax-compliance.html:136`
+- `hostinger-upload/tax-compliance.html:141`
+- `hostinger-upload/tax-compliance.html:397`
+- `hostinger-upload/tax-planning-advisory.html:75`
+- `hostinger-upload/tax-planning-advisory.html:133`
+- `hostinger-upload/tax-planning-advisory.html:138`
+- `hostinger-upload/tax-planning-advisory.html:391`
+- `hostinger-upload/tax-review-qc.html:75`
+- `hostinger-upload/tax-review-qc.html:133`
+- `hostinger-upload/tax-review-qc.html:138`
+- `hostinger-upload/tax-review-qc.html:379`
+- `hostinger-upload/team-details.html:134`
+- `hostinger-upload/team-details.html:150`
+- `hostinger-upload/team-details.html:176`
+- `hostinger-upload/team-details.html:177`
+- `hostinger-upload/team-details.html:178`
+- `hostinger-upload/team-details.html:179`
+- `hostinger-upload/team-details.html:222`
+- `hostinger-upload/team-details.html:227`
+- `hostinger-upload/team-details.html:330`
+- `hostinger-upload/team-details.html:331`
+- `hostinger-upload/team-details.html:332`
+- `hostinger-upload/team-details.html:333`
+- `hostinger-upload/team-details.html:589`
+- `hostinger-upload/team.html:134`
+- `hostinger-upload/team.html:150`
+- `hostinger-upload/team.html:176`
+- `hostinger-upload/team.html:177`
+- `hostinger-upload/team.html:178`
+- `hostinger-upload/team.html:179`
+- `hostinger-upload/team.html:222`
+- `hostinger-upload/team.html:227`
+- `hostinger-upload/team.html:303`
+- `hostinger-upload/team.html:304`
+- `hostinger-upload/team.html:305`
+- `hostinger-upload/team.html:306`
+- `hostinger-upload/team.html:316`
+- `hostinger-upload/team.html:328`
+- `hostinger-upload/team.html:329`
+- `hostinger-upload/team.html:330`
+- `hostinger-upload/team.html:331`
+- `hostinger-upload/team.html:341`
+- `hostinger-upload/team.html:353`
+- `hostinger-upload/team.html:354`
+- `hostinger-upload/team.html:355`
+- `hostinger-upload/team.html:356`
+- `hostinger-upload/team.html:366`
+- `hostinger-upload/team.html:378`
+- `hostinger-upload/team.html:379`
+- `hostinger-upload/team.html:380`
+- `hostinger-upload/team.html:381`
+- `hostinger-upload/team.html:391`
+- `hostinger-upload/team.html:403`
+- `hostinger-upload/team.html:404`
+- `hostinger-upload/team.html:405`
+- `hostinger-upload/team.html:406`
+- `hostinger-upload/team.html:416`
+- `hostinger-upload/team.html:428`
+- `hostinger-upload/team.html:429`
+- `hostinger-upload/team.html:430`
+- `hostinger-upload/team.html:431`
+- `hostinger-upload/team.html:441`
+- `hostinger-upload/team.html:450`
+- `hostinger-upload/team.html:451`
+- `hostinger-upload/team.html:452`
+- `hostinger-upload/team.html:453`
+- `hostinger-upload/team.html:454`
+- `hostinger-upload/team.html:556`
+- `hostinger-upload/us-tax-preparation.html:75`
+- `hostinger-upload/us-tax-preparation.html:133`
+- `hostinger-upload/us-tax-preparation.html:138`
+- `hostinger-upload/us-tax-preparation.html:309`
+- `how-we-work.html:88`
+- `how-we-work.html:93`
+- `how-we-work.html:221`
+- `index-2.html:133`
+- `index-2.html:149`
+- `index-2.html:167`
+- `index-2.html:168`
+- `index-2.html:169`
+- `index-2.html:170`
+- `index-2.html:213`
+- `index-2.html:218`
+- `index-2.html:1163`
+- `index-3.html:134`
+- `index-3.html:150`
+- `index-3.html:168`
+- `index-3.html:169`
+- `index-3.html:170`
+- `index-3.html:171`
+- `index-3.html:214`
+- `index-3.html:219`
+- `index-3.html:954`
+- `index-3.html:955`
+- `index-3.html:956`
+- `index-3.html:957`
+- `index-3.html:967`
+- `index-3.html:979`
+- `index-3.html:980`
+- `index-3.html:981`
+- `index-3.html:982`
+- `index-3.html:992`
+- `index-3.html:1004`
+- `index-3.html:1005`
+- `index-3.html:1006`
+- `index-3.html:1007`
+- `index-3.html:1017`
+- `index-3.html:1029`
+- `index-3.html:1030`
+- `index-3.html:1031`
+- `index-3.html:1032`
+- `index-3.html:1042`
+- `index-3.html:1262`
+- `index-4.html:134`
+- `index-4.html:150`
+- `index-4.html:168`
+- `index-4.html:169`
+- `index-4.html:170`
+- `index-4.html:171`
+- `index-4.html:214`
+- `index-4.html:219`
+- `index-4.html:259`
+- `index-4.html:260`
+- `index-4.html:261`
+- `index-4.html:262`
+- `index-4.html:1192`
+- `index-5.html:134`
+- `index-5.html:150`
+- `index-5.html:168`
+- `index-5.html:169`
+- `index-5.html:170`
+- `index-5.html:171`
+- `index-5.html:214`
+- `index-5.html:219`
+- `index-5.html:267`
+- `index-5.html:268`
+- `index-5.html:269`
+- `index-5.html:270`
+- `index-5.html:1191`
+- `index.html:136`
+- `index.html:152`
+- `index.html:178`
+- `index.html:179`
+- `index.html:180`
+- `index.html:181`
+- `index.html:225`
+- `index.html:230`
+- `index.html:1532`
+- `news-details.html:134`
+- `news-details.html:150`
+- `news-details.html:176`
+- `news-details.html:177`
+- `news-details.html:178`
+- `news-details.html:179`
+- `news-details.html:222`
+- `news-details.html:227`
+- `news-details.html:372`
+- `news-details.html:373`
+- `news-details.html:374`
+- `news-details.html:675`
+- `news-grid.html:134`
+- `news-grid.html:150`
+- `news-grid.html:176`
+- `news-grid.html:177`
+- `news-grid.html:178`
+- `news-grid.html:179`
+- `news-grid.html:222`
+- `news-grid.html:227`
+- `news-grid.html:516`
+- `news-grid.html:517`
+- `news-grid.html:518`
+- `news-grid.html:519`
+- `news-grid.html:520`
+- `news-grid.html:622`
+- `news.html:106`
+- `news.html:111`
+- `news.html:281`
+- `news.html:282`
+- `news.html:283`
+- `news.html:284`
+- `news.html:285`
+- `news.html:492`
+- `pricing.html:134`
+- `pricing.html:150`
+- `pricing.html:176`
+- `pricing.html:177`
+- `pricing.html:178`
+- `pricing.html:179`
+- `pricing.html:222`
+- `pricing.html:227`
+- `pricing.html:571`
+- `project-details.html:134`
+- `project-details.html:150`
+- `project-details.html:176`
+- `project-details.html:177`
+- `project-details.html:178`
+- `project-details.html:179`
+- `project-details.html:222`
+- `project-details.html:227`
+- `project-details.html:546`
+- `project.html:133`
+- `project.html:149`
+- `project.html:175`
+- `project.html:176`
+- `project.html:177`
+- `project.html:178`
+- `project.html:221`
+- `project.html:226`
+- `project.html:395`
+- `project.html:396`
+- `project.html:397`
+- `project.html:398`
+- `project.html:399`
+- `project.html:501`
+- `scratch/backup_unzipped/404.html:134`
+- `scratch/backup_unzipped/404.html:150`
+- `scratch/backup_unzipped/404.html:176`
+- `scratch/backup_unzipped/404.html:177`
+- `scratch/backup_unzipped/404.html:178`
+- `scratch/backup_unzipped/404.html:179`
+- `scratch/backup_unzipped/404.html:222`
+- `scratch/backup_unzipped/404.html:227`
+- `scratch/backup_unzipped/404.html:427`
+- `scratch/backup_unzipped/about.html:96`
+- `scratch/backup_unzipped/about.html:154`
+- `scratch/backup_unzipped/about.html:159`
+- `scratch/backup_unzipped/about.html:454`
+- `scratch/backup_unzipped/about.html:464`
+- `scratch/backup_unzipped/about.html:476`
+- `scratch/backup_unzipped/about.html:486`
+- `scratch/backup_unzipped/about.html:498`
+- `scratch/backup_unzipped/about.html:508`
+- `scratch/backup_unzipped/about.html:520`
+- `scratch/backup_unzipped/about.html:530`
+- `scratch/backup_unzipped/about.html:827`
+- `scratch/backup_unzipped/bookkeeping-accounting.html:75`
+- `scratch/backup_unzipped/bookkeeping-accounting.html:133`
+- `scratch/backup_unzipped/bookkeeping-accounting.html:138`
+- `scratch/backup_unzipped/bookkeeping-accounting.html:399`
+- `scratch/backup_unzipped/contact.html:133`
+- `scratch/backup_unzipped/contact.html:207`
+- `scratch/backup_unzipped/contact.html:212`
+- `scratch/backup_unzipped/contact.html:501`
+- `scratch/backup_unzipped/faq.html:133`
+- `scratch/backup_unzipped/faq.html:149`
+- `scratch/backup_unzipped/faq.html:215`
+- `scratch/backup_unzipped/faq.html:220`
+- `scratch/backup_unzipped/faq.html:531`
+- `scratch/backup_unzipped/how-we-work.html:88`
+- `scratch/backup_unzipped/how-we-work.html:93`
+- `scratch/backup_unzipped/how-we-work.html:222`
+- `scratch/backup_unzipped/index-2.html:133`
+- `scratch/backup_unzipped/index-2.html:149`
+- `scratch/backup_unzipped/index-2.html:167`
+- `scratch/backup_unzipped/index-2.html:168`
+- `scratch/backup_unzipped/index-2.html:169`
+- `scratch/backup_unzipped/index-2.html:170`
+- `scratch/backup_unzipped/index-2.html:213`
+- `scratch/backup_unzipped/index-2.html:218`
+- `scratch/backup_unzipped/index-2.html:1164`
+- `scratch/backup_unzipped/index-3.html:134`
+- `scratch/backup_unzipped/index-3.html:150`
+- `scratch/backup_unzipped/index-3.html:168`
+- `scratch/backup_unzipped/index-3.html:169`
+- `scratch/backup_unzipped/index-3.html:170`
+- `scratch/backup_unzipped/index-3.html:171`
+- `scratch/backup_unzipped/index-3.html:214`
+- `scratch/backup_unzipped/index-3.html:219`
+- `scratch/backup_unzipped/index-3.html:954`
+- `scratch/backup_unzipped/index-3.html:955`
+- `scratch/backup_unzipped/index-3.html:956`
+- `scratch/backup_unzipped/index-3.html:957`
+- `scratch/backup_unzipped/index-3.html:967`
+- `scratch/backup_unzipped/index-3.html:979`
+- `scratch/backup_unzipped/index-3.html:980`
+- `scratch/backup_unzipped/index-3.html:981`
+- `scratch/backup_unzipped/index-3.html:982`
+- `scratch/backup_unzipped/index-3.html:992`
+- `scratch/backup_unzipped/index-3.html:1004`
+- `scratch/backup_unzipped/index-3.html:1005`
+- `scratch/backup_unzipped/index-3.html:1006`
+- `scratch/backup_unzipped/index-3.html:1007`
+- `scratch/backup_unzipped/index-3.html:1017`
+- `scratch/backup_unzipped/index-3.html:1029`
+- `scratch/backup_unzipped/index-3.html:1030`
+- `scratch/backup_unzipped/index-3.html:1031`
+- `scratch/backup_unzipped/index-3.html:1032`
+- `scratch/backup_unzipped/index-3.html:1042`
+- `scratch/backup_unzipped/index-3.html:1263`
+- `scratch/backup_unzipped/index-4.html:134`
+- `scratch/backup_unzipped/index-4.html:150`
+- `scratch/backup_unzipped/index-4.html:168`
+- `scratch/backup_unzipped/index-4.html:169`
+- `scratch/backup_unzipped/index-4.html:170`
+- `scratch/backup_unzipped/index-4.html:171`
+- `scratch/backup_unzipped/index-4.html:214`
+- `scratch/backup_unzipped/index-4.html:219`
+- `scratch/backup_unzipped/index-4.html:259`
+- `scratch/backup_unzipped/index-4.html:260`
+- `scratch/backup_unzipped/index-4.html:261`
+- `scratch/backup_unzipped/index-4.html:262`
+- `scratch/backup_unzipped/index-4.html:1193`
+- `scratch/backup_unzipped/index-5.html:134`
+- `scratch/backup_unzipped/index-5.html:150`
+- `scratch/backup_unzipped/index-5.html:168`
+- `scratch/backup_unzipped/index-5.html:169`
+- `scratch/backup_unzipped/index-5.html:170`
+- `scratch/backup_unzipped/index-5.html:171`
+- `scratch/backup_unzipped/index-5.html:214`
+- `scratch/backup_unzipped/index-5.html:219`
+- `scratch/backup_unzipped/index-5.html:267`
+- `scratch/backup_unzipped/index-5.html:268`
+- `scratch/backup_unzipped/index-5.html:269`
+- `scratch/backup_unzipped/index-5.html:270`
+- `scratch/backup_unzipped/index-5.html:1192`
+- `scratch/backup_unzipped/index.html:136`
+- `scratch/backup_unzipped/index.html:152`
+- `scratch/backup_unzipped/index.html:178`
+- `scratch/backup_unzipped/index.html:179`
+- `scratch/backup_unzipped/index.html:180`
+- `scratch/backup_unzipped/index.html:181`
+- `scratch/backup_unzipped/index.html:225`
+- `scratch/backup_unzipped/index.html:230`
+- `scratch/backup_unzipped/index.html:1521`
+- `scratch/backup_unzipped/news-details.html:134`
+- `scratch/backup_unzipped/news-details.html:150`
+- `scratch/backup_unzipped/news-details.html:176`
+- `scratch/backup_unzipped/news-details.html:177`
+- `scratch/backup_unzipped/news-details.html:178`
+- `scratch/backup_unzipped/news-details.html:179`
+- `scratch/backup_unzipped/news-details.html:222`
+- `scratch/backup_unzipped/news-details.html:227`
+- `scratch/backup_unzipped/news-details.html:372`
+- `scratch/backup_unzipped/news-details.html:373`
+- `scratch/backup_unzipped/news-details.html:374`
+- `scratch/backup_unzipped/news-details.html:676`
+- `scratch/backup_unzipped/news-grid.html:134`
+- `scratch/backup_unzipped/news-grid.html:150`
+- `scratch/backup_unzipped/news-grid.html:176`
+- `scratch/backup_unzipped/news-grid.html:177`
+- `scratch/backup_unzipped/news-grid.html:178`
+- `scratch/backup_unzipped/news-grid.html:179`
+- `scratch/backup_unzipped/news-grid.html:222`
+- `scratch/backup_unzipped/news-grid.html:227`
+- `scratch/backup_unzipped/news-grid.html:516`
+- `scratch/backup_unzipped/news-grid.html:517`
+- `scratch/backup_unzipped/news-grid.html:518`
+- `scratch/backup_unzipped/news-grid.html:519`
+- `scratch/backup_unzipped/news-grid.html:520`
+- `scratch/backup_unzipped/news-grid.html:623`
+- `scratch/backup_unzipped/news.html:106`
+- `scratch/backup_unzipped/news.html:111`
+- `scratch/backup_unzipped/news.html:281`
+- `scratch/backup_unzipped/news.html:282`
+- `scratch/backup_unzipped/news.html:283`
+- `scratch/backup_unzipped/news.html:284`
+- `scratch/backup_unzipped/news.html:285`
+- `scratch/backup_unzipped/news.html:493`
+- `scratch/backup_unzipped/pricing.html:134`
+- `scratch/backup_unzipped/pricing.html:150`
+- `scratch/backup_unzipped/pricing.html:176`
+- `scratch/backup_unzipped/pricing.html:177`
+- `scratch/backup_unzipped/pricing.html:178`
+- `scratch/backup_unzipped/pricing.html:179`
+- `scratch/backup_unzipped/pricing.html:222`
+- `scratch/backup_unzipped/pricing.html:227`
+- `scratch/backup_unzipped/pricing.html:572`
+- `scratch/backup_unzipped/project-details.html:134`
+- `scratch/backup_unzipped/project-details.html:150`
+- `scratch/backup_unzipped/project-details.html:176`
+- `scratch/backup_unzipped/project-details.html:177`
+- `scratch/backup_unzipped/project-details.html:178`
+- `scratch/backup_unzipped/project-details.html:179`
+- `scratch/backup_unzipped/project-details.html:222`
+- `scratch/backup_unzipped/project-details.html:227`
+- `scratch/backup_unzipped/project-details.html:547`
+- `scratch/backup_unzipped/project.html:133`
+- `scratch/backup_unzipped/project.html:149`
+- `scratch/backup_unzipped/project.html:175`
+- `scratch/backup_unzipped/project.html:176`
+- `scratch/backup_unzipped/project.html:177`
+- `scratch/backup_unzipped/project.html:178`
+- `scratch/backup_unzipped/project.html:221`
+- `scratch/backup_unzipped/project.html:226`
+- `scratch/backup_unzipped/project.html:395`
+- `scratch/backup_unzipped/project.html:396`
+- `scratch/backup_unzipped/project.html:397`
+- `scratch/backup_unzipped/project.html:398`
+- `scratch/backup_unzipped/project.html:399`
+- `scratch/backup_unzipped/project.html:502`
+- `scratch/backup_unzipped/service-details.html:134`
+- `scratch/backup_unzipped/service-details.html:168`
+- `scratch/backup_unzipped/service-details.html:169`
+- `scratch/backup_unzipped/service-details.html:170`
+- `scratch/backup_unzipped/service-details.html:171`
+- `scratch/backup_unzipped/service-details.html:209`
+- `scratch/backup_unzipped/service-details.html:212`
+- `scratch/backup_unzipped/service-details.html:390`
+- `scratch/backup_unzipped/service.html:133`
+- `scratch/backup_unzipped/service.html:207`
+- `scratch/backup_unzipped/service.html:212`
+- `scratch/backup_unzipped/service.html:554`
+- `scratch/backup_unzipped/tax-compliance.html:78`
+- `scratch/backup_unzipped/tax-compliance.html:136`
+- `scratch/backup_unzipped/tax-compliance.html:141`
+- `scratch/backup_unzipped/tax-compliance.html:398`
+- `scratch/backup_unzipped/tax-planning-advisory.html:75`
+- `scratch/backup_unzipped/tax-planning-advisory.html:133`
+- `scratch/backup_unzipped/tax-planning-advisory.html:138`
+- `scratch/backup_unzipped/tax-planning-advisory.html:392`
+- `scratch/backup_unzipped/tax-review-qc.html:75`
+- `scratch/backup_unzipped/tax-review-qc.html:133`
+- `scratch/backup_unzipped/tax-review-qc.html:138`
+- `scratch/backup_unzipped/tax-review-qc.html:380`
+- `scratch/backup_unzipped/team-details.html:134`
+- `scratch/backup_unzipped/team-details.html:150`
+- `scratch/backup_unzipped/team-details.html:176`
+- `scratch/backup_unzipped/team-details.html:177`
+- `scratch/backup_unzipped/team-details.html:178`
+- `scratch/backup_unzipped/team-details.html:179`
+- `scratch/backup_unzipped/team-details.html:222`
+- `scratch/backup_unzipped/team-details.html:227`
+- `scratch/backup_unzipped/team-details.html:330`
+- `scratch/backup_unzipped/team-details.html:331`
+- `scratch/backup_unzipped/team-details.html:332`
+- `scratch/backup_unzipped/team-details.html:333`
+- `scratch/backup_unzipped/team-details.html:590`
+- `scratch/backup_unzipped/team.html:134`
+- `scratch/backup_unzipped/team.html:150`
+- `scratch/backup_unzipped/team.html:176`
+- `scratch/backup_unzipped/team.html:177`
+- `scratch/backup_unzipped/team.html:178`
+- `scratch/backup_unzipped/team.html:179`
+- `scratch/backup_unzipped/team.html:222`
+- `scratch/backup_unzipped/team.html:227`
+- `scratch/backup_unzipped/team.html:303`
+- `scratch/backup_unzipped/team.html:304`
+- `scratch/backup_unzipped/team.html:305`
+- `scratch/backup_unzipped/team.html:306`
+- `scratch/backup_unzipped/team.html:316`
+- `scratch/backup_unzipped/team.html:328`
+- `scratch/backup_unzipped/team.html:329`
+- `scratch/backup_unzipped/team.html:330`
+- `scratch/backup_unzipped/team.html:331`
+- `scratch/backup_unzipped/team.html:341`
+- `scratch/backup_unzipped/team.html:353`
+- `scratch/backup_unzipped/team.html:354`
+- `scratch/backup_unzipped/team.html:355`
+- `scratch/backup_unzipped/team.html:356`
+- `scratch/backup_unzipped/team.html:366`
+- `scratch/backup_unzipped/team.html:378`
+- `scratch/backup_unzipped/team.html:379`
+- `scratch/backup_unzipped/team.html:380`
+- `scratch/backup_unzipped/team.html:381`
+- `scratch/backup_unzipped/team.html:391`
+- `scratch/backup_unzipped/team.html:403`
+- `scratch/backup_unzipped/team.html:404`
+- `scratch/backup_unzipped/team.html:405`
+- `scratch/backup_unzipped/team.html:406`
+- `scratch/backup_unzipped/team.html:416`
+- `scratch/backup_unzipped/team.html:428`
+- `scratch/backup_unzipped/team.html:429`
+- `scratch/backup_unzipped/team.html:430`
+- `scratch/backup_unzipped/team.html:431`
+- `scratch/backup_unzipped/team.html:441`
+- `scratch/backup_unzipped/team.html:450`
+- `scratch/backup_unzipped/team.html:451`
+- `scratch/backup_unzipped/team.html:452`
+- `scratch/backup_unzipped/team.html:453`
+- `scratch/backup_unzipped/team.html:454`
+- `scratch/backup_unzipped/team.html:557`
+- `scratch/backup_unzipped/us-tax-preparation.html:75`
+- `scratch/backup_unzipped/us-tax-preparation.html:133`
+- `scratch/backup_unzipped/us-tax-preparation.html:138`
+- `scratch/backup_unzipped/us-tax-preparation.html:310`
+- `service-details.html:134`
+- `service-details.html:168`
+- `service-details.html:169`
+- `service-details.html:170`
+- `service-details.html:171`
+- `service-details.html:209`
+- `service-details.html:212`
+- `service-details.html:390`
+- `service.html:133`
+- `service.html:207`
+- `service.html:212`
+- `service.html:553`
+- `tax-compliance.html:78`
+- `tax-compliance.html:136`
+- `tax-compliance.html:141`
+- `tax-compliance.html:397`
+- `tax-planning-advisory.html:75`
+- `tax-planning-advisory.html:133`
+- `tax-planning-advisory.html:138`
+- `tax-planning-advisory.html:391`
+- `tax-review-qc.html:75`
+- `tax-review-qc.html:133`
+- `tax-review-qc.html:138`
+- `tax-review-qc.html:379`
+- `team-details.html:134`
+- `team-details.html:150`
+- `team-details.html:176`
+- `team-details.html:177`
+- `team-details.html:178`
+- `team-details.html:179`
+- `team-details.html:222`
+- `team-details.html:227`
+- `team-details.html:330`
+- `team-details.html:331`
+- `team-details.html:332`
+- `team-details.html:333`
+- `team-details.html:589`
+- `team.html:134`
+- `team.html:150`
+- `team.html:176`
+- `team.html:177`
+- `team.html:178`
+- `team.html:179`
+- `team.html:222`
+- `team.html:227`
+- `team.html:303`
+- `team.html:304`
+- `team.html:305`
+- `team.html:306`
+- `team.html:316`
+- `team.html:328`
+- `team.html:329`
+- `team.html:330`
+- `team.html:331`
+- `team.html:341`
+- `team.html:353`
+- `team.html:354`
+- `team.html:355`
+- `team.html:356`
+- `team.html:366`
+- `team.html:378`
+- `team.html:379`
+- `team.html:380`
+- `team.html:381`
+- `team.html:391`
+- `team.html:403`
+- `team.html:404`
+- `team.html:405`
+- `team.html:406`
+- `team.html:416`
+- `team.html:428`
+- `team.html:429`
+- `team.html:430`
+- `team.html:431`
+- `team.html:441`
+- `team.html:450`
+- `team.html:451`
+- `team.html:452`
+- `team.html:453`
+- `team.html:454`
+- `team.html:556`
+- `us-tax-preparation.html:75`
+- `us-tax-preparation.html:133`
+- `us-tax-preparation.html:138`
+- `us-tax-preparation.html:309`
