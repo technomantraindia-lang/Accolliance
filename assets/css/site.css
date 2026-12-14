@@ -225,3 +225,78 @@
   background: #fff0f1;
   color: #7d1823;
 }
+
+.hero-section.hero-1,
+.breadcrumb-wrapper.bg-cover,
+.cta-newsletter-section.bg-cover {
+  background-color: #042440;
+  background-image: radial-gradient(ellipse at 75% 15%, #0c4878, transparent 64%),
+    linear-gradient(135deg, #083458, #042440);
+}
+
+.site-abstract {
+  display: block;
+  width: 100%;
+  min-height: clamp(180px, 36vw, 460px);
+  border-radius: 16px;
+  background:
+    repeating-linear-gradient(135deg, transparent 0 34px, #ffffff14 35px 36px),
+    radial-gradient(ellipse at 80% 25%, #28a09c, transparent 65%),
+    linear-gradient(145deg, #0c4878, #042440);
+}
+
+.about-inner-image .site-abstract {
+  min-height: clamp(150px, 25vw, 320px);
+}
+
+.about-wrapper .about-image:has(.site-abstract),
+.faq-image-1.site-workflow-art {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.site-workflow-art {
+  display: grid;
+  align-items: end;
+  overflow: hidden;
+  min-height: 240px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #0c4878, #042440);
+}
+
+.site-workflow-art img,
+.site-workflow-art > img:first-child {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  transform: none !important;
+}
+
+.site-text-link {
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.site-accordion details {
+  margin-bottom: .75rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #dce7ef;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--header);
+}
+
+.site-accordion summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.site-accordion p {
+  margin: .65rem 0 0;
+}
+
+.hero-1 .hero-content .hero-info .info-content p {
+  color: #fff;
+}
