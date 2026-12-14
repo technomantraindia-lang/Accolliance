@@ -1,7 +1,37 @@
 DirectoryIndex index.html
+Options -Indexes -MultiViews
+ErrorDocument 404 /404.html
 
-<IfModule mod_headers.c>
-    Header set Cache-Control "no-cache, no-store, must-revalidate"
-    Header set Pragma "no-cache"
-    Header set Expires "0"
+<IfModule mod_setenvif.c>
+    SetEnvIfNoCase Host "^(www\.)?accolliance\.com(:[0-9]+)?$" accolliance_production=1
 </IfModule>
+<IfModule mod_headers.c>
+    Header always set X-Robots-Tag "noindex, nofollow" env=!accolliance_production
+    <FilesMatch "^(?:404|thank-you)\.html$">
+        Header always set X-Robots-Tag "noindex, follow"
+    </FilesMatch>
+</IfModule>
+
+RewriteEngine On
+RewriteRule "(^|/)\.(?!well-known(?:/|$))" - [F,END]
+RewriteRule "^(?:_drafts|scratch|tools|vendor|hostinger-upload|accolliance-private|assets/(?:scss|clientcontent|clientfile|clientsmall[ ]logo))(?:/|$)" - [F,END,NC]
+RewriteRule "^(?:SITE-[^/]+|LAUNCH|composer)\.(?:md|json|lock)$|^[^/]+\.(?:docx|zip|code-workspace|py)$" - [F,END,NC]
+
+RewriteCond %{THE_REQUEST} "\s/+index(?:\.html)?[/?\s]" [NC]
+RewriteRule "^index(?:\.html)?/?$" / [R=301,END,NC]
+RewriteRule "^index-[2-5](?:\.html)?/?$" / [R=301,END,NC]
+RewriteRule "^payroll-processing(?:\.html)?/?$" /payroll [R=301,END,NC]
+RewriteRule "^cfo-controller-services(?:\.html)?/?$" /cfo-services [R=301,END,NC]
+RewriteRule "^service-details(?:\.html)?/?$" /payroll [R=301,END,NC]
+RewriteRule "^team(?:-details)?(?:\.html)?/?$" /about [R=301,END,NC]
+RewriteCond %{THE_REQUEST} "\s/+[a-z0-9-]+\.html[?\s]" [NC]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule "^([a-z0-9-]+)\.html$" /$1 [R=301,END]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule "^([a-z0-9-]+)/$" /$1 [R=301,END]
+RewriteRule "^404$" - [R=404,END]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule "^([a-z0-9-]+)$" $1.html [END]

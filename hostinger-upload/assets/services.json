@@ -1,0 +1,11 @@
+[
+  {"slug":"us-tax-preparation","name":"US Tax Return Preparation","summary":"Federal and state returns with organized workpapers for your firm’s review.","icon":"file-invoice"},
+  {"slug":"tax-review-qc","name":"Tax Review & Quality Control","summary":"Return and workpaper checks with a clear list of issues for your reviewer.","icon":"list-check"},
+  {"slug":"bookkeeping-accounting","name":"Bookkeeping & Accounting","summary":"Transaction coding, reconciliations, and month-end reporting.","icon":"book"},
+  {"slug":"tax-compliance","name":"Tax Compliance Support","summary":"Filing calendars, estimated payments, and deadline tracking.","icon":"calendar-check"},
+  {"slug":"sales-tax","name":"Sales Tax","summary":"Sales and use tax data, reconciliations, and return preparation support.","icon":"receipt"},
+  {"slug":"payroll","name":"Payroll","summary":"Payroll processing support, reconciliations, and reporting for your review.","icon":"money-check"},
+  {"slug":"cfo-services","name":"CFO & Controller Services","summary":"Management reporting, cash flow schedules, and close support.","icon":"chart-line"},
+  {"slug":"tax-planning-advisory","name":"Tax Planning & Advisory","summary":"Projections, research, and scenario modeling for your advisory team.","icon":"clipboard-list"},
+  {"slug":"dedicated-staff","name":"Dedicated Staff","summary":"Accounting and tax staff who work in your systems and follow your procedures.","icon":"users"}
+]
