@@ -1,0 +1,209 @@
+/* Accolliance Custom Styles — Preserves existing design system (#083458 navy, #28A09C teal, Inter / Public Sans) */
+
+/* Top utility bar (F2) */
+.accolliance-topbar {
+  background: #083458;
+  color: #ffffff;
+  font-size: 13px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.accolliance-topbar a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.accolliance-topbar a:hover {
+  opacity: 0.85;
+}
+
+.accolliance-topbar .topbar-btn {
+  background: #28A09C;
+  color: #ffffff;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.accolliance-topbar .topbar-btn:hover {
+  background: #218884;
+  opacity: 1;
+}
+
+/* Software Strip Badges (A5) */
+.software-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #083458;
+  font-weight: 600;
+  font-size: 13.5px;
+  letter-spacing: 0.2px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.software-badge:hover {
+  border-color: #28A09C;
+  transform: translateY(-1px);
+}
+
+/* Hero Secondary Outline Button (A1) & Review Badge (F1) */
+.theme-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 26px;
+  border-radius: 999px;
+  border: 2px solid #083458;
+  color: #083458;
+  background: transparent;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.theme-btn-outline:hover {
+  background: #083458;
+  color: #ffffff;
+}
+
+.hero-verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #083458;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(8, 52, 88, 0.18);
+}
+
+.hero-verified-badge i {
+  color: #28A09C;
+}
+
+/* Proof Row (A3 / A4) */
+.proof-row-strip {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.proof-stat-item {
+  padding: 12px 16px;
+}
+
+.proof-stat-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: #083458;
+  line-height: 1.2;
+}
+
+.proof-stat-label {
+  font-size: 13.5px;
+  color: #475569;
+  margin-top: 4px;
+}
+
+/* Team Initials Avatars (A13 / F15) */
+.team-avatar-placeholder {
+  width: 96px;
+  height: 96px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #083458 0%, #28A09C 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.team-avatar-sm {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background: #eef6f6;
+  border: 1px solid rgba(40, 160, 156, 0.35);
+  color: #083458;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Progressive Reveal: Always visible without JS, animates only when .js is present */
+.wow {
+  visibility: visible !important;
+}
+
+html.js .reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+html.js .reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js .reveal-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Active Menu Highlight */
+.main-menu nav>ul>li.active>a {
+  color: #28A09C !important;
+  font-weight: 600;
+}
+
+/* Pricing & Tables */
+.pricing-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 28px;
+  height: 100%;
+}
+
+.pricing-card.featured {
+  border: 2px solid #28A09C;
+  box-shadow: 0 12px 32px rgba(8, 52, 88, 0.08);
+}
+
+/* Honeypot field (hidden from humans) */
+.hp-field {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+}

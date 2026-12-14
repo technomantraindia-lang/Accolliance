@@ -1,4 +1,26 @@
 DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Redirect removed news/blog template URLs to /resources (R14)
+    RewriteRule ^news(-details|-grid)?(\.html)?$ /resources [R=301,L,NC]
+
+    # Redirect /index or /index.html to /
+    RewriteCond %{THE_REQUEST} \s/+index(\.html)?[\s?] [NC]
+    RewriteRule ^ / [R=301,L]
+
+    # 301 redirect *.html to clean URL (except when internally rewritten)
+    RewriteCond %{THE_REQUEST} \s/+([^\s?]+)\.html[\s?] [NC]
+    RewriteRule ^ /%1 [R=301,L]
+
+    # Internally serve /slug from slug.html if file exists
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME}\.html -f
+    RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>
 
 <IfModule mod_headers.c>
     Header set Cache-Control "no-cache, no-store, must-revalidate"

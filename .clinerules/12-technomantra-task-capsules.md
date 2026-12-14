@@ -18,7 +18,7 @@ The extension refreshes this file automatically. Prefer its concise state over o
 - Workspace ID: tm-ws-3e54804c53a34eaa06999b3a
 - Window ID: tm-win-f30fbfd410ac43215019af52
 - Project: Accolliance
-- Framework: html-static
+- Framework: 
 - Developer mode: smart
 - Model mode: paid/manual
 - Active file: index.html

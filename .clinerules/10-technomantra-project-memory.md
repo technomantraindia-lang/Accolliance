@@ -5,8 +5,8 @@
 - Workspace: Accolliance
 - Technology: HTML/CSS/JavaScript
 - Active file at refresh: index.html
-- Local code graph: 86 files · 31 edges · 0 matched flows
-- Refreshed: 2026-12-14T04:23:26.704Z
+- Local code graph: 83 files · 30 edges · 0 matched flows
+- Refreshed: 2026-12-14T08:22:56.253Z
 
 ## Framework Intelligence (V4.7.8)
 - Profiles: html-static
@@ -16,61 +16,51 @@
 
 ### Styles
 - assets/css/main.css
-- assets/css/all.min.css
-- assets/css/animate.css
-- assets/css/bootstrap.min.css
-- assets/css/color.css
-- assets/css/dark-mode.css
-- assets/css/flaticon.css
-- assets/css/magnific-popup.css
-- assets/css/meanmenu.css
-- assets/css/nice-select.css
-- assets/css/rtl.css
-- assets/css/swiper-bundle.min.css
+- assets/scss/_about.scss
+- assets/scss/_animation.scss
+- assets/scss/_brand.scss
+- assets/scss/_buttons.scss
+- assets/scss/_contact.scss
+- assets/scss/_cta.scss
+- assets/scss/_faq.scss
+- assets/scss/_feature.scss
+- assets/scss/_footer.scss
+- assets/scss/_header.scss
+- assets/scss/_helping.scss
 
 ## Recently edited files
 - about.html
 - assets/css/main.css
-- service-details.html
 - tax-review-qc.html
 - tax-planning-advisory.html
 - tax-compliance.html
 - bookkeeping-accounting.html
 - us-tax-preparation.html
 - how-we-work.html
-- news.html
 - service.html
 - faq.html
 - contact.html
 - index.html
 - .vscode/settings.json
-- index-2.html
-- index-5.html
 
 ## High-value project files
 - index.html
 - about.html
 - assets/css/main.css
-- service-details.html
 - tax-review-qc.html
 - tax-planning-advisory.html
 - tax-compliance.html
 - bookkeeping-accounting.html
 - us-tax-preparation.html
 - how-we-work.html
-- news.html
 - service.html
 - faq.html
 - contact.html
 - .vscode/settings.json
-- index-2.html
-- index-5.html
-- assets/clientsmall logo/templet/documentation/index.html
 - hostinger-upload/index.html
 - scratch/backup_unzipped/index.html
 - scratch/package.json
 - _gen_pages.py
-- assets/clientsmall logo/templet/documentation/assets/js/onpage-menu.js
 - assets/js/viewport.jquery.js
 - hostinger-upload/assets/js/viewport.jquery.js
 - hostinger-upload/tax-review-qc.html
@@ -81,21 +71,6 @@
 - scratch/docx_unzipped/word/styles.xml
 - scratch/fix_remaining_templates.js
 - scratch/template_helpers.js
-- assets/clientsmall logo/templet/documentation/assets/fonts/ElegantIcons.svg
-- assets/clientsmall logo/templet/documentation/assets/images/favicon.svg
-- assets/clientsmall logo/templet/documentation/assets/images/logo.svg
-- assets/clientsmall logo/templet/documentation/assets/js/main.js
-- assets/css/all.min.css
-- assets/css/animate.css
-- assets/css/bootstrap.min.css
-- assets/css/color.css
-- assets/css/dark-mode.css
-- assets/css/flaticon.css
-- assets/css/magnific-popup.css
-- assets/css/meanmenu.css
-- assets/css/nice-select.css
-- assets/css/rtl.css
-- assets/css/swiper-bundle.min.css
 - assets/img/call.svg
 - assets/img/favicon-2.svg
 - assets/img/favicon-3.svg
@@ -128,8 +103,6 @@
 - assets/img/home-5/icon/icon1.svg
 - assets/img/home-5/icon/icon2.svg
 - assets/img/home-5/icon/icon3.svg
-
-## Additional indexed files
 - assets/img/home-5/icon/icon4.svg
 - assets/img/home-5/icon/icon5.svg
 - assets/img/home-5/icon/icon6.svg
@@ -151,7 +124,8 @@
 - assets/js/bootstrap.bundle.min.js
 - assets/js/chroma.min.js
 - assets/js/countdowncustom.js
-- assets/js/custom.js
+
+## Additional indexed files
 - assets/js/gsap.min.js
 - assets/js/jquery-3.7.1.min.js
 - assets/js/jquery.counterup.min.js
@@ -194,8 +168,31 @@
 - assets/scss/_typography.scss
 - assets/scss/_variables.scss
 - assets/scss/main.scss
+- careers.html
+- case-studies.html
+- cfo-controller-services.html
+- dedicated-staff.html
 - hostinger-upload/404.html
 - hostinger-upload/about.html
+- hostinger-upload/assets/css/accolliance-custom.css
+- hostinger-upload/assets/css/all.min.css
+- hostinger-upload/assets/css/animate.css
+- hostinger-upload/assets/css/bootstrap.min.css
+- hostinger-upload/assets/css/color.css
+- hostinger-upload/assets/css/dark-mode.css
+- hostinger-upload/assets/css/flaticon.css
+- hostinger-upload/assets/css/magnific-popup.css
+- hostinger-upload/assets/css/main.css
+- hostinger-upload/assets/css/meanmenu.css
+- hostinger-upload/assets/css/nice-select.css
+- hostinger-upload/assets/css/rtl.css
+- hostinger-upload/assets/css/swiper-bundle.min.css
+- hostinger-upload/assets/img/call.svg
+- hostinger-upload/assets/img/favicon-2.svg
+- hostinger-upload/assets/img/favicon-3.svg
+- hostinger-upload/assets/img/favicon-4.svg
+- hostinger-upload/assets/img/favicon-5.svg
+- hostinger-upload/assets/img/favicon.svg
 - hostinger-upload/assets/img/home-1/icon/icon1.svg
 - hostinger-upload/assets/img/home-1/icon/icon2.svg
 - hostinger-upload/assets/img/home-1/icon/icon3.svg
@@ -229,4 +226,3 @@
 - hostinger-upload/assets/img/home-5/star.svg
 - hostinger-upload/assets/img/logo/black-logo-2.svg
 - hostinger-upload/assets/img/logo/black-logo-3.svg
-- hostinger-upload/assets/img/logo/black-logo-4.svg
