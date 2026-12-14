@@ -1,4 +1,0 @@
-User-agent: *
-Disallow: /contact-submit.php
-Disallow: /vendor/
-Sitemap: https://accolliance.com/sitemap.xml
