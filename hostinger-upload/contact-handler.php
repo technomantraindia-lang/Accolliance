@@ -76,8 +76,8 @@ if (!$email) {
 if ($firm === '' || mb_strlen($firm) > 160) {
     $errors[] = 'Please enter your firm name.';
 }
-if (!$smsPrivacyAck && !$consent) {
-    $errors[] = 'Please acknowledge the SMS & Privacy notice before submitting.';
+if (!$consent && !$smsPrivacyAck) {
+    $errors[] = 'Please agree to the Privacy Policy before submitting.';
 }
 if (!$humanCheck) {
     $errors[] = 'Please confirm that you are not a robot.';
