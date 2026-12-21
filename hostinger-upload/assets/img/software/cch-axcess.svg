@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90" width="220" height="90">
+  <g transform="translate(110,33)">
+    <path d="M-16,-18 L-6,-18 L12,0 L-6,18 L-16,18 L2,0 Z" fill="#84BD00"/>
+    <path d="M16,-18 L6,-18 L-12,0 L6,18 L16,18 L-2,0 Z" fill="#0076A8" opacity="0.92"/>
+    <circle cx="0" cy="0" r="4" fill="#009CA6"/>
+  </g>
+  <text x="110" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#475569" letter-spacing="0.2">CCH Axcess</text>
+</svg>

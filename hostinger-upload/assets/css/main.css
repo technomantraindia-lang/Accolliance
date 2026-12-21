@@ -14250,13 +14250,26 @@ span {
   color: #087f8c !important;
 }
 
-.footer-section .footer-logo span {
-  display: none !important;
+.footer-section .footer-logo .logo-white-patch {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 10px 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.footer-section .footer-logo .logo-white-patch img {
+  height: 95px !important;
+  width: auto !important;
+  object-fit: contain;
 }
 
 .footer-section .footer-logo img {
-  height: 82px !important;
+  height: 95px !important;
   width: auto !important;
+  object-fit: contain;
 }
 
 /* Security & Compliance Section Enhancements */

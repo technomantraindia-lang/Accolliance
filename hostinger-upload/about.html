@@ -10,16 +10,6 @@
         <meta name="description" content="About Accolliance — Precision You Can Rely On">
         <!-- ======== Page title ============ -->
         <title>About Us — Accolliance</title>
-        <link rel="canonical" href="https://accolliance.com/about">
-        <meta property="og:type" content="website">
-        <meta property="og:title" content="About Us — Accolliance">
-        <meta property="og:description" content="About Accolliance — Precision You Can Rely On">
-        <meta property="og:url" content="https://accolliance.com/about">
-        <!-- TODO-CLIENT: Replace with 1200x630 Open Graph preview image -->
-        <meta property="og:image" content="https://accolliance.com/assets/img/og-image-placeholder.png">
-        <meta name="twitter:card" content="summary_large_image">
-        <meta name="twitter:title" content="About Us — Accolliance">
-        <meta name="twitter:description" content="About Accolliance — Precision You Can Rely On">
         <!--<< Favicon >>-->
         <link rel="shortcut icon" href="assets/clientfile/Accolliance_Logo_Final.png">
         <!--<< Bootstrap min.css >>-->
@@ -27,24 +17,17 @@
         <!--<< All Min Css >>-->
         <link rel="stylesheet" href="assets/css/all.min.css">
         <!--<< Animate.css >>-->
+        <link rel="stylesheet" href="assets/css/animate.css">
         <!--<< Magnific Popup.css >>-->
+        <link rel="stylesheet" href="assets/css/magnific-popup.css">
         <!--<< MeanMenu.css >>-->
         <link rel="stylesheet" href="assets/css/meanmenu.css">
         <!--<< Swiper Bundle.css >>-->
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
         <!--<< Nice Select.css >>-->
         <link rel="stylesheet" href="assets/css/nice-select.css">
         <!--<< Main.css >>-->
         <link rel="stylesheet" href="assets/css/main.css">
-            <!-- Accolliance Custom CSS -->
-        <link rel="stylesheet" href="assets/css/accolliance-custom.css">
-        <!-- Google Analytics 4 (GA4) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-XXXXXXXXXX');
-        </script>
     </head>
     <body>
 
@@ -52,10 +35,11 @@
                 </div>
             </div>
 
-                        <!-- Back To Top Start -->
-            <button id="back-top" class="back-to-top" aria-label="Back to top">
+            <!-- Back To Top Start -->
+            <button id="back-top" class="back-to-top">
                 <i class="fa-regular fa-arrow-up"></i>
             </button>
+
 
             <!-- Offcanvas Area Start -->
             <div class="fix-area">
@@ -64,16 +48,16 @@
                         <div class="offcanvas__content">
                             <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
                                 <div class="offcanvas__logo">
-                                    <a href="/">
-                                        <img src="assets/clientfile/Accolliance_Logo_Final.png" alt="Accolliance - Precision You Can Rely On" style="height: 68px; width: auto; object-fit: contain;">
+                                    <a href="index.html">
+                                        <span class="logo-white-patch"><img src="assets/clientfile/Accolliance_Logo_Final.png" alt="Accolliance Logo" style="height: 65px; width: auto; object-fit: contain;"></span>
                                     </a>
                                 </div>
                                 <div class="offcanvas__close">
-                                    <button aria-label="Close menu"><i class="fas fa-times"></i></button>
+                                    <button><i class="fas fa-times"></i></button>
                                 </div>
                             </div>
                             <p class="text d-none d-xl-block">
-                                Accolliance is the dependable back office partner providing dedicated US tax preparation, bookkeeping, payroll, and controller support to US CPA firms.
+                                Accolliance was started because we saw firms drowning in low-value preparation work while their partners wanted to focus on advisory. We built a reliable extension of CPA firms that communicates simply and helps practices grow without the stress of seasonal hiring.
                             </p>
                             <div class="mobile-menu fix mb-3"></div>
                             <div class="offcanvas__contact">
@@ -81,34 +65,23 @@
                                 <ul>
                                     <li class="d-flex align-items-center">
                                         <div class="offcanvas__contact-icon"><i class="fal fa-map-marker-alt"></i></div>
-                                        <div class="offcanvas__contact-text"><span>[[TODO: full office address]], Ahmedabad, Gujarat, India</span></div>
+                                        <div class="offcanvas__contact-text"><a href="#">B-612, 6th Floor, Addor Aspire - 2, Opp. Old Passport Office, University Road, Ahmedabad - 380015</a></div>
                                     </li>
                                     <li class="d-flex align-items-center">
                                         <div class="offcanvas__contact-icon mr-15"><i class="fal fa-envelope"></i></div>
                                         <div class="offcanvas__contact-text"><a href="mailto:info@accolliance.com">info@accolliance.com</a></div>
                                     </li>
                                     <li class="d-flex align-items-center">
-                                        <div class="offcanvas__contact-icon mr-15"><i class="fal fa-clock"></i></div>
-                                        <div class="offcanvas__contact-text"><span>Mon&ndash;Fri, 9:00am&ndash;6:00pm IST</span></div>
-                                    </li>
-                                    <li class="d-flex align-items-center">
                                         <div class="offcanvas__contact-icon mr-15"><i class="far fa-phone"></i></div>
-                                        <div class="offcanvas__contact-text">
-                                            <a href="tel:+919687111175" class="d-block">IN: +91 96871 11175</a>
-                                            <span class="d-block">US: [[TODO: US number]]</span>
-                                        </div>
+                                        <div class="offcanvas__contact-text"><a href="tel:+91 96871 11175">+91 96871 11175</a></div>
                                     </li>
                                 </ul>
-                                <a href="/contact#book" data-track="book-call" class="theme-btn mt-4">
+                                <a href="contact.html" class="theme-btn mt-4">
                                     <div class="btn_inner">
-                                        <div class="btn_icon"><span><i class="fa-solid fa-calendar-check"></i><i class="fa-solid fa-calendar-check"></i></span></div>
-                                        <div class="btn_text"><span>Book a Call</span></div>
+                                        <div class="btn_icon"><span><i class="fa-solid fa-arrow-up-right"></i><i class="fa-solid fa-arrow-up-right"></i></span></div>
+                                        <div class="btn_text"><span>Contact Us</span></div>
                                     </div>
                                 </a>
-                                <div class="social-icon d-flex align-items-center mt-3">
-                                    <!-- TODO-CLIENT: Replace with official Accolliance LinkedIn company URL -->
-                                    <a href="[[TODO: LinkedIn URL]]" target="_blank" rel="noopener" aria-label="Accolliance LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -116,8 +89,6 @@
             </div>
             <div class="offcanvas__overlay"></div>
 
-
-            <!-- Header Section Start -->
             <header id="header-sticky" class="header-1">
                 <div class="container">
                     <div class="mega-menu-wrapper">
@@ -129,8 +100,8 @@
                                     <div class="main-menu">
                                         <nav id="mobile-menu">
                                             <ul>
-                                                <li class="active"><a href="index.html">Home</a></li>
-                                                <li><a href="about.html">About Us</a></li>
+                                                <li><a href="index.html">Home</a></li>
+                                                <li class="active"><a href="about.html">About Us</a></li>
                                                 
                                                 <!-- Services Dropdown -->
                                                 <li class="has-dropdown">
@@ -139,12 +110,12 @@
                                                         <i class="fa-solid fa-chevron-down"></i>
                                                     </a>
                                                     <ul class="submenu">
-                                                        <li><a href="us-tax-preparation.html">US Tax Preparation</a></li>
-                                                        <li><a href="tax-review-qc.html">Tax Review & Quality Control</a></li>
-                                                        <li><a href="bookkeeping-accounting.html">Bookkeeping & Accounting</a></li>
-                                                        <li><a href="tax-compliance.html">Tax Compliance Support</a></li>
-                                                        <li><a href="tax-planning-advisory.html">Tax Planning & Advisory</a></li>
-                                                    </ul>
+                                                <li><a href="us-tax-preparation.html">Tax Preparation</a></li>
+                                                <li><a href="tax-review-qc.html">Tax Review &amp; Quality Control</a></li>
+                                                <li><a href="bookkeeping-accounting.html">Bookkeeping &amp; Accounting</a></li>
+                                                <li><a href="payroll-processing.html">Payroll</a></li>
+                                                <li><a href="sales-tax-compliance.html">Sales Tax</a></li>
+                                            </ul>
                                                 </li>
 
                                                 <li><a href="how-we-work.html">How We Work</a></li>
@@ -191,11 +162,11 @@
                         <div class="container">
                             <div class="page-heading">
                                 <div class="breadcrumb-sub-title">
-                                    <h1 class="text-white wow fadeInUp" data-wow-delay=".3s">About us</h1>
+                                    <h1 class="text-white ">About us</h1>
                                 </div>
-                                <ul class="breadcrumb-items wow fadeInUp" data-wow-delay=".5s">
+                                <ul class="breadcrumb-items ">
                                     <li>
-                                        <a href="/">
+                                        <a href="index.html">
                                             <i class="fa-solid fa-house"></i> Home
                                         </a>
                                     </li>
@@ -211,8 +182,8 @@
                         <div class="container">
                             <div class="section-title-area align-items-end">
                                 <div class="section-title">
-                                    <h6 class="sub-title wow fadeInUp">
-                                        <img src="assets/img/home-1/star.svg" alt="img" loading="lazy"> ABOUT ACCOLLIANCE
+                                    <h6 class="sub-title ">
+                                        <img src="assets/img/home-1/star.svg" alt=""> ABOUT ACCOLLIANCE
                                     </h6>
                                     <h2 class="text-anim">
                                         Precision You Can Rely On — <br> Committed Beyond <br> Compliance.
@@ -226,42 +197,10 @@
                             </div>
                             <div class="about-inner-image">
                                 <div class="fix">
-                                    <img src="assets/img/inner-page/about-info.png" alt="Accolliance accounting workspace" loading="lazy">
+                                    <img src="assets/images/about-office-desk-wide.png" alt="Modern accounting office worktable with laptops and folders">
                                 </div>
                             </div>
-                            <!-- CANONICAL STATS (F8): Identical to Home; confirm all values with client -->
-                            <div class="about-counter-wrapper">
-                                <div class="row g-4">
-                                    <div class="col-xl-3 col-md-6">
-                                        <div class="about-counter-item">
-                                           <h6>Years in Business</h6>
-                                           <h2>[[TODO: confirm]]</h2>
-                                           <p>Dedicated offshore tax and accounting support from Ahmedabad, India.</p>
-                                        </div>
-                                    </div>
-                                    <div class="col-xl-3 col-md-6">
-                                        <div class="about-counter-item">
-                                           <h6>Team Size (CAs + EAs)</h6>
-                                           <h2>[[TODO: confirm]]</h2>
-                                           <p>Qualified CA (ICAI) and Enrolled Agent (EA) professionals on staff.</p>
-                                        </div>
-                                    </div>
-                                    <div class="col-xl-3 col-md-6">
-                                        <div class="about-counter-item">
-                                           <h6>Returns Last Season</h6>
-                                           <h2>[[TODO: confirm]]</h2>
-                                           <p>US individual, corporate, partnership, and trust returns prepared.</p>
-                                        </div>
-                                    </div>
-                                    <div class="col-xl-3 col-md-6">
-                                        <div class="about-counter-item">
-                                           <h6>CPA Firms Served</h6>
-                                           <h2>50+ <small class="fs-6 text-muted">[[TODO: confirm]]</small></h2>
-                                           <p>US CPA &amp; accounting firms trust Accolliance as their back-office partner.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+
                         </div>
                     </section>
 
@@ -269,14 +208,14 @@
                     <section class="mission-values-section section-padding fix">
                         <div class="container">
                             <div class="section-title text-center mb-5">
-                                <h6 class="sub-title wow fadeInUp">
-                                    <img src="assets/img/home-1/star.svg" alt="img" loading="lazy"> OUR MISSION, VISION &amp; VALUES
+                                <h6 class="sub-title ">
+                                    <img src="assets/img/home-1/star.svg" alt=""> OUR MISSION, VISION &amp; VALUES
                                 </h6>
-                                <h2 class="wow fadeInUp" data-wow-delay=".1s">What guides the way <span>we work.</span></h2>
-                                <p class="mission-values-intro wow fadeInUp" data-wow-delay=".2s">Reliable accounting capacity, thoughtful partnership, and practical support for firms ready to grow.</p>
+                                <h2 class="">What guides the way <span>we work.</span></h2>
+                                <p class="mission-values-intro ">Reliable accounting capacity, thoughtful partnership, and practical support for firms ready to grow.</p>
                             </div>
                             <div class="row g-4 align-items-stretch">
-                                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                                <div class="col-lg-4 col-md-6 ">
                                     <article class="mission-value-card">
                                         <div class="mission-value-icon" aria-hidden="true"><i class="fa-solid fa-bullseye"></i></div>
                                         <span class="mission-value-kicker">Our Mission</span>
@@ -284,15 +223,15 @@
                                         <p>We help growing firms access accurate accounting support with the responsiveness of an in-house team.</p>
                                     </article>
                                 </div>
-                                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                                <div class="col-lg-4 col-md-6 ">
                                     <article class="mission-value-card mission-value-card-featured">
                                         <div class="mission-value-icon" aria-hidden="true"><i class="fa-solid fa-eye"></i></div>
                                         <span class="mission-value-kicker">Our Vision</span>
                                         <h3>Be the trusted partner behind better client work.</h3>
-                                        <p>We want every CPA firm to have dependable support that creates room for advisory, growth, and stronger relationships.</p>
+                                        <p>We want every CPA firm to have reliable support that creates room for advisory, growth, and stronger relationships.</p>
                                     </article>
                                 </div>
-                                <div class="col-lg-4 col-md-12 wow fadeInUp" data-wow-delay=".4s">
+                                <div class="col-lg-4 col-md-12 ">
                                     <article class="mission-value-card">
                                         <div class="mission-value-icon" aria-hidden="true"><i class="fa-solid fa-handshake"></i></div>
                                         <span class="mission-value-kicker">Our Values</span>
@@ -307,7 +246,7 @@
                                 </div>
                             </div>
                             <div class="text-center mt-5">
-                                <a href="/contact" class="theme-btn wow fadeInUp" data-wow-delay=".5s">
+                                <a href="contact.html" class="theme-btn ">
                                     <div class="btn_inner">
                                         <div class="btn_icon"><span><i class="fa-solid fa-arrow-up-right"></i><i class="fa-solid fa-arrow-up-right"></i></span></div>
                                         <div class="btn_text"><span>Schedule Consultation</span></div>
@@ -317,193 +256,73 @@
                         </div>
                     </section>
 
-                    <!-- Marquee Section Start -->
-                    <div class="marquee-section2">
-                        <div class="marquee style-2 mb-0">
-                            <div class="marquee-group">
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Growth
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Success
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Leadership
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Trust
-                                </div>
-                            </div>
-                            <div class="marquee-group">
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Growth
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Success
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Leadership
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Trust
-                                </div>
-                            </div>
-                            <div class="marquee-group">
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Growth
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Success
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Leadership
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Trust
-                                </div>
-                            </div>
-                            <div class="marquee-group">
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Growth
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Success
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Leadership
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Trust
-                                </div>
-                            </div>
-                            <div class="marquee-group">
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Growth
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Success
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Leadership
-                                </div>
-                                <div class="text">
-                                    <img src="assets/img/home-1/star2.svg" alt="img" loading="lazy">
-                                    Trust
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
                     <!-- Team Section Start -->
                     <section class="team-section-3 fix section-bg section-padding tp-panel-pin-area2">
                         <div class="container">
                             <div class="row g-4">
                                 <div class="col-lg-4">
                                     <div class="section-title tp-panel-pin2">
-                                        <h6 class="sub-title wow fadeInUp">
-                                            <img src="assets/img/home-1/star.svg" alt="img" loading="lazy"> OUR EXPERT TEAM
+                                        <h6 class="sub-title ">
+                                            <img src="assets/img/home-1/star.svg" alt=""> OUR EXPERT TEAM
                                         </h6>
                                         <h2 class="text-anim">
                                            Our Dedicated Team Of Experts.
                                         </h2>
-                                        <a href="/contact" class="mt-4 theme-btn wow fadeInUp" data-wow-delay=".5s">
-                                            <div class="btn_inner">
-                                                <div class="btn_icon">
-                                                    <span>
-                                                        <i class="fa-solid fa-arrow-up-right"></i>
-                                                        <i class="fa-solid fa-arrow-up-right"></i>
-                                                    </span>
-                                                </div>
-                                                <div class="btn_text">
-                                                    <span>Work With Us</span>
-                                                </div>
-                                            </div>
-                                        </a>
+                                        
                                     </div>
                                 </div>
                                 <div class="col-lg-8">
                                     <div class="row g-4">
-                                        <!-- A13: Founder Card -->
+                                        <div class="col-xl-6 col-lg-6 col-md-6 ">
+                                            <div class="team-box-item-3 style-2">
+                                                <div class="thumb">
+                                                    <img src="assets/images/kamal-advani-founder.png" alt="Kamal Advani, Founder of Accolliance">
+                                                    <img src="assets/images/kamal-advani-founder.png" alt="Kamal Advani, Founder of Accolliance">
+                                                    <div class="social-icon d-flex align-items-center">
+                                                        <a href="https://www.linkedin.com/in/kamal-advani-ea-849a7444/" target="_blank" rel="noopener noreferrer" aria-label="Kamal Advani on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                                    </div>
+                                                </div>
+                                                <div class="content">
+                                                    <h3>
+                                                        <a href="https://www.linkedin.com/in/kamal-advani-ea-849a7444/" target="_blank" rel="noopener noreferrer">Kamal Advani</a>
+                                                    </h3>
+                                                    <p>
+                                                        Founder | CA (ICAI), Enrolled Agent (EA)
+                                                    </p>
+                                                    <a href="https://www.linkedin.com/in/kamal-advani-ea-849a7444/" target="_blank" rel="noopener noreferrer" class="icon" aria-label="Kamal Advani on LinkedIn">
+                                                        <i class="fa-brands fa-linkedin-in"></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-xl-6 col-lg-6 col-md-6 ">
+                                            <div class="team-box-item-3 style-2">
+                                                <div class="thumb">
+                                                    <img src="assets/images/team-ca-workspace.png" alt="Accounting workstation with binders and notebook">
+                                                    <img src="assets/images/team-ca-workspace.png" alt="Accounting workstation with binders and notebook">
+                                                    <div class="social-icon d-flex align-items-center">
+                                                        
+                                                    </div>
+                                                </div>
+                                                <div class="content">
+                                                    <h3>
+                                                        <a href="contact.html">Our Senior CAs</a>
+                                                    </h3>
+                                                    <p>
+                                                        US Tax &amp; Accounting Experts (ICAI)
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
                                         <div class="col-12">
-                                            <div class="p-4 rounded-3 border bg-white shadow-sm d-flex flex-column flex-md-row align-items-start gap-4">
-                                                <div class="team-avatar-placeholder flex-shrink-0" aria-label="Kamal Advani photo placeholder">
-                                                    <span>KA</span>
-                                                    <!-- TODO-CLIENT: Replace with real photo of Kamal Advani -->
-                                                </div>
-                                                <div>
-                                                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
-                                                        <div>
-                                                            <h3 class="h4 mb-1">Kamal Advani</h3>
-                                                            <p class="mb-0 fw-semibold" style="color:#28A09C;">Founder &amp; Managing Director | CA (ICAI), Enrolled Agent (EA)</p>
-                                                        </div>
-                                                        <a href="[[TODO: Founder LinkedIn URL]]" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary" aria-label="Kamal Advani LinkedIn">
-                                                            <i class="fa-brands fa-linkedin-in me-1"></i> LinkedIn
-                                                        </a>
-                                                    </div>
-                                                    <p class="text-muted mb-2">[[TODO: founder bio — background in US tax preparation, CA (ICAI) and EA credentials, and mission serving US CPA firms from Ahmedabad.]]</p>
-                                                    <p class="small text-muted mb-0"><strong>Credentials:</strong> CA (ICAI) Membership No. [[TODO: ICAI Membership No.]] &bull; IRS Enrolled Agent (EA) [[TODO: EA Enrollment Details]]</p>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                                        <!-- F15: 3-5 Team-Lead Cards (TODO placeholders with neutral initials avatars, no stock faces) -->
-                                        <div class="col-xl-6 col-lg-6 col-md-6">
-                                            <div class="p-4 rounded-3 border bg-white h-100 d-flex align-items-start gap-3">
-                                                <div class="team-avatar-sm flex-shrink-0">TL</div>
-                                                <div>
-                                                    <h4 class="h5 mb-1">[[TODO: Team Lead 1 Name]]</h4>
-                                                    <p class="mb-1 small fw-semibold" style="color:#28A09C;">Tax Lead &bull; US Individual &amp; Business</p>
-                                                    <p class="mb-0 small text-muted">Qualification: [[TODO: CA (ICAI) / EA]] &bull; Experience: [[TODO: X+ years]]</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-xl-6 col-lg-6 col-md-6">
-                                            <div class="p-4 rounded-3 border bg-white h-100 d-flex align-items-start gap-3">
-                                                <div class="team-avatar-sm flex-shrink-0">QC</div>
-                                                <div>
-                                                    <h4 class="h5 mb-1">[[TODO: Team Lead 2 Name]]</h4>
-                                                    <p class="mb-1 small fw-semibold" style="color:#28A09C;">Review &amp; QC Lead</p>
-                                                    <p class="mb-0 small text-muted">Qualification: [[TODO: CA (ICAI) / EA]] &bull; Experience: [[TODO: X+ years]]</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-xl-6 col-lg-6 col-md-6">
-                                            <div class="p-4 rounded-3 border bg-white h-100 d-flex align-items-start gap-3">
-                                                <div class="team-avatar-sm flex-shrink-0">BK</div>
-                                                <div>
-                                                    <h4 class="h5 mb-1">[[TODO: Team Lead 3 Name]]</h4>
-                                                    <p class="mb-1 small fw-semibold" style="color:#28A09C;">Bookkeeping &amp; Controller Lead</p>
-                                                    <p class="mb-0 small text-muted">Qualification: [[TODO: CA (ICAI) / B.Com]] &bull; Experience: [[TODO: X+ years]]</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-xl-6 col-lg-6 col-md-6">
-                                            <div class="p-4 rounded-3 border bg-white h-100 d-flex align-items-start gap-3">
-                                                <div class="team-avatar-sm flex-shrink-0">PR</div>
-                                                <div>
-                                                    <h4 class="h5 mb-1">[[TODO: Team Lead 4 Name]]</h4>
-                                                    <p class="mb-1 small fw-semibold" style="color:#28A09C;">Payroll &amp; Sales Tax Compliance Lead</p>
-                                                    <p class="mb-0 small text-muted">Qualification: [[TODO: CA / EA]] &bull; Experience: [[TODO: X+ years]]</p>
-                                                </div>
+                                            <div class="p-4 p-md-5 rounded-4 bg-white border shadow-sm">
+                                                <h3 class="mb-1" style="font-family: 'Inter', sans-serif; font-weight: 600; color: #083458;">Kamal Advani</h3>
+                                                <p class="mb-4" style="font-family: 'Public Sans', sans-serif; font-weight: 600; color: #28A09C; font-size: 15px;">Founder &amp; Managing Director, Accolliance</p>
+                                                <p style="font-family: 'Public Sans', sans-serif; color: #334155; font-size: 15.5px; line-height: 1.75;">Kamal Advani has spent nearly a decade in US taxation, and he has seen the work from both sides of the desk.</p>
+                                                <p style="font-family: 'Public Sans', sans-serif; color: #334155; font-size: 15.5px; line-height: 1.75;">He began as an accountant in Ahmedabad (India) and grew into a management role at a US KPO, leading operations teams that supported CPA and EA firms across the country. He has prepared and reviewed individual, S corporation, partnership, and fiduciary returns, handled multi-state filings and penalty abatement, and worked on international compliance matters.</p>
+                                                <p style="font-family: 'Public Sans', sans-serif; color: #334155; font-size: 15.5px; line-height: 1.75;">That close work with US practices taught him something. The firms were never short on knowledge. They were short on dependable capacity and review support, and the owners paid for it with their evenings. Kamal founded Accolliance in August 2026 to change that, and he stays closely involved in the work himself.</p>
+                                                <p style="font-family: 'Public Sans', sans-serif; color: #334155; font-size: 15.5px; line-height: 1.75;">He is an IRS Enrolled Agent with an accounting foundation from ICAI (India). Kamal treats a deadline the way a firm owner does: as a promise made to someone else's client. His approach is to work inside a firm's own processes, keep the client relationship with the firm, and be a partner in its growth.</p>
+                                                <p class="mb-0" style="font-family: 'Public Sans', sans-serif; color: #334155; font-size: 15.5px; line-height: 1.75;">Based in Ahmedabad (India), Kamal is the public face of Accolliance and works directly with firm owners who want room to grow without carrying the whole workload.</p>
                                             </div>
                                         </div>
                                     </div>
@@ -512,330 +331,67 @@
                         </div>
                     </section>
 
-                    <!-- TODO-CLIENT: Add verified client testimonials (name, title, firm name, city, firm size, service used, result, LinkedIn URL). Hidden until real testimonials are provided. -->
-                    <template id="testimonial-template">
-                        <section class="testimonial-section section-padding" aria-label="Client Testimonials">
-                            <div class="container">
-                                <div class="section-title text-center mb-5">
-                                    <h6 class="sub-title"><img src="assets/img/home-1/star.svg" alt="" loading="lazy"> CLIENT TESTIMONIALS</h6>
-                                    <h2 class="tx-title sec_title">What US CPA Firms Say <span>About Working With Us.</span></h2>
-                                </div>
-                                <div class="row g-4">
-                                    <div class="col-lg-4 col-md-6">
-                                        <div class="testimonial-card-ready p-4 rounded-3 border bg-white h-100">
-                                            <p class="testimonial-quote mb-4">"[[TODO: Client quote]]"</p>
-                                            <div class="testimonial-meta">
-                                                <h5 class="mb-1">[[TODO: Client Name]]</h5>
-                                                <p class="mb-1 text-muted small">[[TODO: Title]], [[TODO: Firm Name]] &bull; [[TODO: City]]</p>
-                                                <p class="mb-2 text-muted small">Firm size: [[TODO: Firm Size]] &bull; Service: [[TODO: Service Used]]</p>
-                                                <p class="mb-2 fw-semibold small" style="color:#28A09C;">Result: [[TODO: Measurable Result]]</p>
-                                                <a href="[[TODO: Client LinkedIn URL]]" target="_blank" rel="noopener" class="small text-decoration-underline">View on LinkedIn</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </section>
-                    </template>
 
-                    <!-- Faq Section Start -->
-                    <section class="faq-section-3 faq-about fix section-padding tp-panel-pin-area">
-                        <div class="container">
-                            <div class="row g-4">
-                                <div class="col-lg-4">
-                                     <div class="section-title tp-panel-pin">
-                                        <h6 class="sub-title wow fadeInUp">
-                                            <img src="assets/img/home-1/star.svg" alt="img" loading="lazy"> Answers For You.
-                                        </h6>
-                                        <h2 class="text-anim">
-                                            Frequently Asked Questions.
-                                       </h2>
-                                        <a href="/contact" class="mt-4 theme-btn wow fadeInUp" data-wow-delay=".5s">
-                                            <div class="btn_inner">
-                                                <div class="btn_icon">
-                                                <span>
-                                                <i class="fa-solid fa-arrow-up-right"></i>
-                                                <i class="fa-solid fa-arrow-up-right"></i>
-                                                </span>
-                                                </div>
-                                                <div class="btn_text">
-                                                <span>Contact Us</span>
-                                                </div>
-                                            </div>
-                                        </a>
-                                    </div>
-                                </div>
-                                <div class="col-lg-8">
-                                   <div class="faq-items-2 style-faq-2">
-                                        <ul class="accordion-box">
-                                            <!--Block-->
-                                            <li class="accordion block active-block wow fadeInUp">
-                                                <div class="acc-btn active">
-                                                    What services does Accolliance provide?
-                                                <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content current">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            We provide US tax preparation, tax review & quality control, bookkeeping & accounting, tax compliance support, and tax planning & advisory services to US CPA firms.
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block-->
-                                            <li class="accordion block wow fadeInUp" data-wow-delay=".2s">
-                                               <div class="acc-btn">
-                                                   How does Accolliance ensure quality and accuracy?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            Every return and workpaper goes through a multi-level review process by our CA (ICAI) and Enrolled Agent (EA) professionals, using structured QC checklists aligned with your firm's standards.
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block-->
-                                            <li class="accordion block wow fadeInUp" data-wow-delay=".4s">
-                                                <div class="acc-btn">
-                                                    Do you work with US CPA firms only?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            Yes, we specialize in supporting US-based CPA firms and accounting practices, helping them expand capacity and scale their practice with dedicated offshore teams.
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block-->
-                                            <li class="accordion block wow fadeInUp" data-wow-delay=".6s">
-                                                <div class="acc-btn">
-                                                    How do you handle software and data security?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            We log into your tax software and portals via secure Remote Access, with encrypted connections, strict NDAs, and documented security protocols to protect client confidentiality.
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block 5 (A14)-->
-                                            <li class="accordion block">
-                                                <div class="acc-btn">
-                                                    How much does it cost?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            We offer flexible per-return, hourly, and dedicated monthly staff pricing. Starting rates are listed on our <a href="/pricing">Pricing page</a> ([[TODO: confirm exact pricing]]).
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block 6 (A14)-->
-                                            <li class="accordion block">
-                                                <div class="acc-btn">
-                                                    Is there a minimum commitment?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            No long-term lock-in is required for small firms (1–10 people) or pilot engagements. You can start with our 14-hour pilot before committing to ongoing monthly or per-return work. [[TODO: confirm minimum commitment policy]]
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block 7 (A14)-->
-                                            <li class="accordion block">
-                                                <div class="acc-btn">
-                                                    What is your turnaround time?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            Standard turnaround is [[TODO: confirm turnaround time, e.g. 48–72 hours]] depending on return complexity and season volume, agreed upfront in your workflow SLA.
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block 8 (A14)-->
-                                            <li class="accordion block">
-                                                <div class="acc-btn">
-                                                    Who signs the return?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            Your firm's US CPA or EA always reviews and signs the return. We prepare and perform internal CA/EA quality control, and we never sign or file returns in your firm's name.
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block 9 (A14)-->
-                                            <li class="accordion block">
-                                                <div class="acc-btn">
-                                                    What happens if there is a mistake?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            If any preparation error is identified during your review, we prioritize and correct it promptly at no additional cost. [[TODO: confirm exact correction/SLA policy]]
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block 10 (A14)-->
-                                            <li class="accordion block">
-                                                <div class="acc-btn">
-                                                    Where is our client data kept?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            Your client data stays inside your US systems through a remote desktop connection provisioned and controlled by your firm. We enforce a strict no-local-storage and no-unauthorized-printing policy.
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block 11 (A14)-->
-                                            <li class="accordion block">
-                                                <div class="acc-btn">
-                                                    Do we need client consent to send data to India?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            Yes, under IRS Section 7216, US tax preparers must obtain written client consent before disclosing tax return information to an offshore preparer. We provide a free <a href="/resources">IRS Section 7216 client consent letter template</a> to make this straightforward.
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <!--Block 12 (A14)-->
-                                            <li class="accordion block">
-                                                <div class="acc-btn">
-                                                    Can we try before committing?
-                                                    <div class="icon fa-solid fa-plus"></div>
-                                                </div>
-                                                <div class="acc-content">
-                                                    <div class="content">
-                                                        <div class="text">
-                                                            Yes. Start with our <a href="/pilot">14-hour pilot engagement</a> ([[TODO: free / $X]]) so you can evaluate our workpapers, communication, and turnaround inside your own software before committing.
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- A14: FAQPage Schema (JSON-LD) -->
-                    <script type="application/ld+json">
-                    {
-                      "@context": "https://schema.org",
-                      "@type": "FAQPage",
-                      "mainEntity": [
-                        {"@type": "Question", "name": "What services does Accolliance provide?", "acceptedAnswer": {"@type": "Answer", "text": "We provide US tax preparation, tax review and quality control, bookkeeping and accounting, tax compliance support, sales tax compliance, payroll processing, CFO and controller services, and tax planning and advisory to US CPA firms."}},
-                        {"@type": "Question", "name": "How does Accolliance ensure quality and accuracy?", "acceptedAnswer": {"@type": "Answer", "text": "Every return and workpaper goes through a multi-level review process by our CA (ICAI) and Enrolled Agent (EA) professionals, using structured QC checklists aligned with your firm's standards."}},
-                        {"@type": "Question", "name": "Do you work with US CPA firms only?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we specialize in supporting US-based CPA firms and accounting practices, helping them expand capacity and scale their practice with dedicated offshore teams."}},
-                        {"@type": "Question", "name": "How do you handle software and data security?", "acceptedAnswer": {"@type": "Answer", "text": "We log into your tax software and portals via secure Remote Access, with encrypted connections, MFA, strict NDAs, and documented security protocols to protect client confidentiality."}},
-                        {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "We offer per-return, hourly, and dedicated monthly staff pricing models. See our Pricing page for starting rates and pilot details."}},
-                        {"@type": "Question", "name": "Is there a minimum commitment?", "acceptedAnswer": {"@type": "Answer", "text": "No long-term lock-in is required for small firms or our 14-hour pilot engagement."}},
-                        {"@type": "Question", "name": "What is your turnaround time?", "acceptedAnswer": {"@type": "Answer", "text": "Turnaround expectations are agreed upfront in your workflow SLA based on return complexity and volume."}},
-                        {"@type": "Question", "name": "Who signs the return?", "acceptedAnswer": {"@type": "Answer", "text": "Your firm's US CPA or EA always reviews and signs the return. We prepare and review workpapers; we never sign or file in your name."}},
-                        {"@type": "Question", "name": "What happens if there is a mistake?", "acceptedAnswer": {"@type": "Answer", "text": "Any preparation error identified during your review is prioritized and corrected promptly at no extra cost."}},
-                        {"@type": "Question", "name": "Where is our client data kept?", "acceptedAnswer": {"@type": "Answer", "text": "Client data remains inside your systems through remote desktop access provisioned by your firm, with no local storage."}},
-                        {"@type": "Question", "name": "Do we need client consent to send data to India?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, under IRS Section 7216, written client consent is required. Accolliance provides a free IRS Section 7216 client consent letter template."}},
-                        {"@type": "Question", "name": "Can we try before committing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, you can start with a 14-hour pilot engagement to test our workflow, quality, and communication before committing."}}
-                      ]
-                    }
-                    </script>
-
-                                        <footer class="footer-section">
+                    <footer class="footer-section">
                         <div class="footer-area">
                             <div class="container">
                                 <div class="footer-widget-wrapper">
-                                    <div class="row justify-content-between g-4">
-                                        <div class="col-xl-4 col-lg-5 col-md-6">
+                                    <div class="row justify-content-between">
+                                        <div class="col-xl-4 col-lg-5 col-md-6 ">
                                             <div class="footer-widget-items">
                                                 <div class="widget-head">
-                                                    <a href="/" class="footer-logo d-flex align-items-center gap-3" style="text-decoration:none;">
-                                                        <span class="logo-white-patch"><img src="assets/clientfile/Accolliance_Logo_Final.png" alt="Accolliance Logo" style="height: 60px; width: auto; object-fit: contain;"></span>
+                                                    <a href="index.html" class="footer-logo d-flex align-items-center gap-3" style="text-decoration:none;">
+                                                        <span class="logo-white-patch"><img src="assets/clientfile/Accolliance_Logo_Final.png" alt="Accolliance Logo" style="height: 65px; width: auto; object-fit: contain;"></span>
+                                                        
                                                     </a>
                                                 </div>
                                                 <div class="footer-content">
-                                                    <p style="color:rgba(255,255,255,0.88);font-style:italic;margin-bottom:10px;">"Precision You Can Rely On."</p>
-                                                    <p>Offshore tax and accounting back office in Ahmedabad, India. Our team of CAs (ICAI) and Enrolled Agents (EA) serves US CPA firms inside their own software.</p>
-                                                    <a href="/pilot" class="footer-btn">
-                                                        <span class="icon"><i class="fa-solid fa-arrow-up-right"></i></span>
-                                                        Start a 14-Hour Pilot
-                                                    </a>
+                                                    <p style="color:rgba(255,255,255,0.85);font-style:italic;margin-bottom:10px;">"Accolliance — Precision You Can Rely On."</p>
+                                                    <p>Your back-office extension — CA &amp; EA qualified professionals working inside your software and your workflow to deliver review-ready tax, bookkeeping, and compliance work.</p>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="col-xl-2 col-lg-3 col-md-6">
+                                        <div class="col-xl-2 col-lg-3 col-md-6 ">
                                             <div class="footer-widget-items">
                                                 <div class="widget-head">
-                                                    <h3>Explore</h3>
+                                                    <h3>Quick Links</h3>
                                                 </div>
-                                                <ul class="list-area">
-                                                    <li><a href="/about">About Us</a></li>
-                                                    <li><a href="/who-we-serve">Who We Serve</a></li>
-                                                    <li><a href="/pricing">Pricing</a></li>
-                                                    <li><a href="/security">Security</a></li>
-                                                    <li><a href="/software">Software</a></li>
-                                                    <li><a href="/case-studies">Case Studies</a></li>
-                                                    <li><a href="/resources">Resources</a></li>
-                                                    <li><a href="/careers">Careers</a></li>
-                                                    <li><a href="/pilot">Free Pilot</a></li>
+                                                                                                <ul class="gt-list-area">
+                                                    <li><a href="index.html">Home</a></li>
+                                                    <li><a href="about.html">About Us</a></li>
+                                                    <li><a href="service.html">Services</a></li>
+                                                    <li><a href="how-we-work.html">How We Work</a></li>
+                                                    <li><a href="faq.html">FAQ</a></li>
+                                                    <li><a href="pricing.html">Pricing</a></li>
+                                                    <li><a href="careers.html">Careers</a></li>
+                                                    <li><a href="contact.html">Contact Us</a></li>
                                                 </ul>
                                             </div>
                                         </div>
-                                        <div class="col-xl-3 col-lg-4 col-md-6">
+                                        <div class="col-xl-3 col-lg-4 col-md-6 ">
                                             <div class="footer-widget-items">
                                                 <div class="widget-head">
                                                     <h3>Our Services</h3>
                                                 </div>
-                                                <ul class="list-area">
-                                                    <li><a href="/us-tax-preparation">US Tax Preparation</a></li>
-                                                    <li><a href="/tax-review-qc">Tax Review &amp; QC</a></li>
-                                                    <li><a href="/bookkeeping-accounting">Bookkeeping &amp; Accounting</a></li>
-                                                    <li><a href="/tax-compliance">Tax Compliance Support</a></li>
-                                                    <li><a href="/sales-tax-compliance">Sales Tax Compliance</a></li>
-                                                    <li><a href="/payroll-processing">Payroll Processing</a></li>
-                                                    <li><a href="/cfo-controller-services">CFO &amp; Controller Services</a></li>
-                                                    <li><a href="/tax-planning-advisory">Tax Planning &amp; Advisory</a></li>
-                                                    <li><a href="/dedicated-staff">Dedicated Staff</a></li>
+                                                                                                <ul class="gt-list-area">
+                                                    <li><a href="us-tax-preparation.html">Tax Preparation</a></li>
+                                                    <li><a href="tax-review-qc.html">Tax Review &amp; Quality Control</a></li>
+                                                    <li><a href="bookkeeping-accounting.html">Bookkeeping &amp; Accounting</a></li>
+                                                    <li><a href="payroll-processing.html">Payroll</a></li>
+                                                    <li><a href="sales-tax-compliance.html">Sales Tax</a></li>
                                                 </ul>
                                             </div>
                                         </div>
-                                        <div class="col-xl-3 col-lg-6 col-md-6">
+                                        <div class="col-xl-3 col-lg-6 col-md-6 ">
                                             <div class="footer-widget-items">
                                                 <div class="widget-head">
                                                     <h3>Get in Touch</h3>
                                                 </div>
                                                 <ul class="contact-list">
-                                                    <li><strong>Legal Entity:</strong> [[TODO: Legal Company Name]]</li>
-                                                    <li><strong>Office:</strong> [[TODO: full office address]], Ahmedabad, Gujarat, India</li>
-                                                    <li><strong>US Phone:</strong> [[TODO: US number]]</li>
-                                                    <li><strong>India Phone:</strong> <a href="tel:+919687111175">+91 96871 11175</a></li>
-                                                    <li><strong>Email:</strong> <a href="mailto:info@accolliance.com">info@accolliance.com</a></li>
-                                                    <li><strong>Hours:</strong> Mon&ndash;Fri, 9:00am&ndash;6:00pm IST</li>
-                                                    <li><strong>Grievance Officer (DPDP):</strong> [[TODO: Grievance Officer Name &amp; Email]]</li>
+                                                    <li><strong>India Office:</strong> B-612, 6th Floor, Addor Aspire - 2, Opp. Old Passport Office, University Road, Ahmedabad - 380015</li>
+                                                    <li><a href="tel:+13022467751">US: +1 302-246-7751</a></li>
+                                                    <li><a href="tel:+919687111175">IN: +91 96871 11175</a></li>
+                                                    <li><a href="mailto:info@accolliance.com">info@accolliance.com</a></li>
                                                 </ul>
                                             </div>
                                         </div>
@@ -845,15 +401,12 @@
                             <div class="footer-bottom">
                                 <div class="container">
                                     <div class="footer-bottom-wrapper">
-                                        <p>&copy; 2026 Accolliance. All rights reserved.</p>
-                                        <div class="social-icon d-flex align-items-center">
-                                            <!-- TODO-CLIENT: Replace with official Accolliance LinkedIn company URL -->
-                                            <a href="[[TODO: LinkedIn URL]]" target="_blank" rel="noopener" aria-label="Accolliance LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                                        </div>
-                                        <ul class="footer-list">
-                                            <li><a href="/privacy-policy">Privacy Policy</a></li>
+                                        <p class="">
+                                            &copy; 2026 Accolliance. All rights reserved.</p>
+                                        <ul class="footer-list ">
+                                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
                                             <li>|</li>
-                                            <li><a href="/terms">Terms &amp; Conditions</a></li>
+                                            <li><a href="terms.html">Terms &amp; Conditions</a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -864,11 +417,44 @@
             </div>
         </div>
 
-                <script src="assets/js/jquery-3.7.1.min.js" defer></script>
-        <script src="assets/js/bootstrap.bundle.min.js" defer></script>
-        <script src="assets/js/jquery.nice-select.min.js" defer></script>
-        <script src="assets/js/jquery.meanmenu.min.js" defer></script>
-        <script src="assets/js/main.js" defer></script>
-        <script src="assets/js/accolliance-site.js" defer></script>
+        <!--<< All JS Plugins >>-->
+        <script src="assets/js/jquery-3.7.1.min.js"></script>
+        <!--<< Viewport Js >>-->
+        <script src="assets/js/viewport.jquery.js"></script>
+        <!--<< Bootstrap Js >>-->
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <!--<< Gsap Min Js >>-->
+        <script src="assets/js/gsap.min.js"></script>
+        <!--<< ScrollTrigger Min Js >>-->
+        <script src="assets/js/ScrollTrigger.min.js"></script>
+        <!--<< ScrollSmoother Min Js >>-->
+        <script src="assets/js/ScrollSmoother.min.js"></script>
+        <!--<< ScrollToPlugin Min Js >>-->
+        <script src="assets/js/ScrollToPlugin.min.js"></script>
+        <!--<< SplitText Min Js >>-->
+        <script src="assets/js/SplitText.min.js"></script>
+        <!--<< TextPlugin Min Js >>-->
+        <script src="assets/js/TextPlugin.js"></script>
+        <!--<< Chroma Min Js >>-->
+        <script src="assets/js/chroma.min.js"></script>
+        <!--<< nice-selec Js >>-->
+        <script src="assets/js/jquery.nice-select.min.js"></script>
+        <!--<< Waypoints Js >>-->
+        <script src="assets/js/jquery.waypoints.js"></script>
+        <!--<< Counterup Js >>-->
+        <script src="assets/js/jquery.counterup.min.js"></script>
+        <!--<< Swiper Slider Js >>-->
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <!--<< MeanMenu Js >>-->
+        <script src="assets/js/jquery.meanmenu.min.js"></script>
+        <!--<< Parallaxie Js >>-->
+        <script src="assets/js/parallaxie.js"></script>
+        <!--<< Magnific Popup Js >>-->
+        <script src="assets/js/jquery.magnific-popup.min.js"></script>
+        <!--<< Wow Animation Js >>-->
+        <script src="assets/js/.min.js"></script>
+        <!--<< Custom.js >>-->
+        <!--<< Main.js >>-->
+        <script src="assets/js/main.js"></script>
     </body>
 </html>

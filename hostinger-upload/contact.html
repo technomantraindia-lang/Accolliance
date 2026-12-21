@@ -10,16 +10,6 @@
         <meta name="description" content="Book a straightforward 30-minute consultation with Accolliance for CPA firm accounting and tax support.">
         <!-- ======== Page title ============ -->
         <title>Contact Us — Book a Free Consultation | Accolliance</title>
-        <link rel="canonical" href="https://accolliance.com/contact">
-        <meta property="og:type" content="website">
-        <meta property="og:title" content="Contact Us — Book a Free Consultation | Accolliance">
-        <meta property="og:description" content="Book a straightforward 30-minute consultation with Accolliance for CPA firm accounting and tax support.">
-        <meta property="og:url" content="https://accolliance.com/contact">
-        <!-- TODO-CLIENT: Replace with 1200x630 Open Graph preview image -->
-        <meta property="og:image" content="https://accolliance.com/assets/img/og-image-placeholder.png">
-        <meta name="twitter:card" content="summary_large_image">
-        <meta name="twitter:title" content="Contact Us — Book a Free Consultation | Accolliance">
-        <meta name="twitter:description" content="Book a straightforward 30-minute consultation with Accolliance for CPA firm accounting and tax support.">
         <!--<< Favcion >>-->
         <link rel="shortcut icon" href="assets/img/favicon.svg">
         <!--<< Bootstrap min.css >>-->
@@ -27,10 +17,13 @@
         <!--<< All Min Css >>-->
         <link rel="stylesheet" href="assets/css/all.min.css">
         <!--<< Animate.css >>-->
+        <link rel="stylesheet" href="assets/css/animate.css">
         <!--<< Magnific Popup.css >>-->
+        <link rel="stylesheet" href="assets/css/magnific-popup.css">
         <!--<< MeanMenu.css >>-->
         <link rel="stylesheet" href="assets/css/meanmenu.css">
         <!--<< Swiper Bundle.css >>-->
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
         <!--<< Nice Select.css >>-->
         <link rel="stylesheet" href="assets/css/nice-select.css">
         <!--<< Main.css >>-->
@@ -38,16 +31,7 @@
         <!--<< Dark Mode.css >>-->
         <link rel="stylesheet" href="assets/css/dark-mode.css">
         <!--<< RTL.css >>-->
-            <!-- Accolliance Custom CSS -->
-        <link rel="stylesheet" href="assets/css/accolliance-custom.css">
-        <!-- Google Analytics 4 (GA4) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-XXXXXXXXXX');
-        </script>
+        <link rel="stylesheet" href="assets/css/rtl.css">
     </head>
     <body>
 
@@ -55,73 +39,82 @@
                 </div>
             </div>
 
-                    <!-- Back To Top Start -->
-            <button id="back-top" class="back-to-top" aria-label="Back to top">
-                <i class="fa-regular fa-arrow-up"></i>
-            </button>
+        <!-- Back To Top Start -->
+        <button id="back-top" class="back-to-top">
+            <i class="fa-regular fa-arrow-up"></i>
+        </button>
 
-            <!-- Offcanvas Area Start -->
-            <div class="fix-area">
-                <div class="offcanvas__info">
-                    <div class="offcanvas__wrapper">
-                        <div class="offcanvas__content">
-                            <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
-                                <div class="offcanvas__logo">
-                                    <a href="/">
-                                        <img src="assets/clientfile/Accolliance_Logo_Final.png" alt="Accolliance - Precision You Can Rely On" style="height: 68px; width: auto; object-fit: contain;">
-                                    </a>
-                                </div>
-                                <div class="offcanvas__close">
-                                    <button aria-label="Close menu"><i class="fas fa-times"></i></button>
-                                </div>
-                            </div>
-                            <p class="text d-none d-xl-block">
-                                Accolliance is the dependable back office partner providing dedicated US tax preparation, bookkeeping, payroll, and controller support to US CPA firms.
-                            </p>
-                            <div class="mobile-menu fix mb-3"></div>
-                            <div class="offcanvas__contact">
-                                <h4>Contact Info</h4>
-                                <ul>
-                                    <li class="d-flex align-items-center">
-                                        <div class="offcanvas__contact-icon"><i class="fal fa-map-marker-alt"></i></div>
-                                        <div class="offcanvas__contact-text"><span>[[TODO: full office address]], Ahmedabad, Gujarat, India</span></div>
-                                    </li>
-                                    <li class="d-flex align-items-center">
-                                        <div class="offcanvas__contact-icon mr-15"><i class="fal fa-envelope"></i></div>
-                                        <div class="offcanvas__contact-text"><a href="mailto:info@accolliance.com">info@accolliance.com</a></div>
-                                    </li>
-                                    <li class="d-flex align-items-center">
-                                        <div class="offcanvas__contact-icon mr-15"><i class="fal fa-clock"></i></div>
-                                        <div class="offcanvas__contact-text"><span>Mon&ndash;Fri, 9:00am&ndash;6:00pm IST</span></div>
-                                    </li>
-                                    <li class="d-flex align-items-center">
-                                        <div class="offcanvas__contact-icon mr-15"><i class="far fa-phone"></i></div>
-                                        <div class="offcanvas__contact-text">
-                                            <a href="tel:+919687111175" class="d-block">IN: +91 96871 11175</a>
-                                            <span class="d-block">US: [[TODO: US number]]</span>
-                                        </div>
-                                    </li>
-                                </ul>
-                                <a href="/contact#book" data-track="book-call" class="theme-btn mt-4">
-                                    <div class="btn_inner">
-                                        <div class="btn_icon"><span><i class="fa-solid fa-calendar-check"></i><i class="fa-solid fa-calendar-check"></i></span></div>
-                                        <div class="btn_text"><span>Book a Call</span></div>
-                                    </div>
+
+        <!-- Offcanvas Area Start -->
+        <div class="fix-area">
+            <div class="offcanvas__info">
+                <div class="offcanvas__wrapper">
+                    <div class="offcanvas__content">
+                        <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
+                            <div class="offcanvas__logo">
+                                <a href="index.html">
+                                    <img src="assets/clientfile/Accolliance_Logo_Final.png" alt="Accolliance - Precision you can rely on" style="height: 78px; width: auto; object-fit: contain;">
                                 </a>
-                                <div class="social-icon d-flex align-items-center mt-3">
-                                    <!-- TODO-CLIENT: Replace with official Accolliance LinkedIn company URL -->
-                                    <a href="[[TODO: LinkedIn URL]]" target="_blank" rel="noopener" aria-label="Accolliance LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                                </div>
                             </div>
+                            <div class="offcanvas__close">
+                                <button>
+                                <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <p class="text d-none d-xl-block">
+                            Accolliance is a dependable accounting and tax support partner for US CPA firms. Book a 30-minute consult or send a quick message and we will reply within one business day.
+                        </p>
+                        <div class="mobile-menu fix mb-3"></div>
+                        <div class="offcanvas__contact">
+                            <h4>Contact Info</h4>
+                            <ul>
+                                <li class="d-flex align-items-center">
+                                    <div class="offcanvas__contact-icon">
+                                        <i class="fal fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="offcanvas__contact-text">
+                                        <a target="_blank" href="#">B-612, 6th Floor, Addor Aspire - 2, Opp. Old Passport Office, University Road, Ahmedabad - 380015</a>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center">
+                                    <div class="offcanvas__contact-icon mr-15">
+                                        <i class="fal fa-envelope"></i>
+                                    </div>
+                                    <div class="offcanvas__contact-text">
+                                        <a href="mailto:info@accolliance.com"><span class="mailto:info@accolliance.com">info@accolliance.com</span></a>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center">
+                                    <div class="offcanvas__contact-icon mr-15">
+                                        <i class="far fa-phone"></i>
+                                    </div>
+                                    <div class="offcanvas__contact-text">
+                                        <a href="tel:+91 96871 11175">+91 96871 11175</a>
+                                    </div>
+                                </li>
+                            </ul>
+                            <a href="contact.html" class="theme-btn mt-4">
+                                <div class="btn_inner">
+                                    <div class="btn_icon">
+                                    <span>
+                                    <i class="fa-solid fa-arrow-up-right"></i>
+                                    <i class="fa-solid fa-arrow-up-right"></i>
+                                    </span>
+                                    </div>
+                                    <div class="btn_text">
+                                    <span>Contact Us</span>
+                                    </div>
+                                </div>
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="offcanvas__overlay"></div>
+        </div>
+        <div class="offcanvas__overlay"></div>
 
-
-            <!-- Header Section Start -->
-            <header id="header-sticky" class="header-1">
+        <header id="header-sticky" class="header-1">
                 <div class="container">
                     <div class="mega-menu-wrapper">
                         <div class="header-main">
@@ -132,7 +125,7 @@
                                     <div class="main-menu">
                                         <nav id="mobile-menu">
                                             <ul>
-                                                <li class="active"><a href="index.html">Home</a></li>
+                                                <li><a href="index.html">Home</a></li>
                                                 <li><a href="about.html">About Us</a></li>
                                                 
                                                 <!-- Services Dropdown -->
@@ -142,16 +135,17 @@
                                                         <i class="fa-solid fa-chevron-down"></i>
                                                     </a>
                                                     <ul class="submenu">
-                                                        <li><a href="us-tax-preparation.html">US Tax Preparation</a></li>
-                                                        <li><a href="tax-review-qc.html">Tax Review & Quality Control</a></li>
-                                                        <li><a href="bookkeeping-accounting.html">Bookkeeping & Accounting</a></li>
-                                                        <li><a href="tax-compliance.html">Tax Compliance Support</a></li>
-                                                        <li><a href="tax-planning-advisory.html">Tax Planning & Advisory</a></li>
-                                                    </ul>
+                                                <li><a href="us-tax-preparation.html">Tax Preparation</a></li>
+                                                <li><a href="tax-review-qc.html">Tax Review &amp; Quality Control</a></li>
+                                                <li><a href="bookkeeping-accounting.html">Bookkeeping &amp; Accounting</a></li>
+                                                <li><a href="payroll-processing.html">Payroll</a></li>
+                                                <li><a href="sales-tax-compliance.html">Sales Tax</a></li>
+                                            </ul>
                                                 </li>
 
                                                 <li><a href="how-we-work.html">How We Work</a></li>
-                                                <li><a href="contact.html">Contact Us</a></li>
+                                                    <li><a href="faq.html">FAQ</a></li>
+                                                <li class="active"><a href="contact.html">Contact Us</a></li>
                                             </ul>
                                         </nav>
                                     </div>
@@ -186,6 +180,18 @@
                     </div>
                 </div>
             </header>
+<!-- Search Start -->
+        <div class="search-popup">
+            <div class="search-popup__overlay search-toggler"></div>
+            <div class="search-popup__content">
+                <form role="search" method="get" class="search-popup__form" action="#">
+                    <input type="text" id="search" name="search" placeholder="Search Here...">
+                    <button type="submit" aria-label="search submit" class="search-btn">
+                        <span><i class="fa-regular fa-magnifying-glass"></i></span>
+                    </button>
+                </form>
+            </div>
+        </div>
        
         <div id="smooth-wrapper">
             <div id="smooth-content">
@@ -195,11 +201,11 @@
                     <div class="container">
                         <div class="page-heading">
                             <div class="breadcrumb-sub-title">
-                                <h1 class="text-white wow fadeInUp" data-wow-delay=".3s">Contact Us</h1>
+                                <h1 class="text-white ">Contact Us</h1>
                             </div>
-                            <ul class="breadcrumb-items wow fadeInUp" data-wow-delay=".5s">
+                            <ul class="breadcrumb-items ">
                                 <li>
-                                    <a href="/">
+                                    <a href="index.html">
                                         <i class="fa-solid fa-house"></i> Home
                                     </a>
                                 </li>
@@ -218,8 +224,8 @@
                 <section class="contact-intro-section fix section-padding">
                     <div class="container">
                         <div class="section-title text-center">
-                            <h6 class="sub-title wow fadeInUp">
-                                <img src="assets/img/home-1/star.svg" alt="img" loading="lazy"> Let's Talk
+                            <h6 class="sub-title ">
+                                <img src="assets/img/home-1/star.svg" alt=""> Let's Talk
                             </h6>
                             <h2 class="text-anim">
                                 Have a Straightforward Conversation
@@ -227,12 +233,6 @@
                             <p class="mt-3 mx-auto" style="max-width:700px;">
                                 Let's talk about where you need help. Book a 30-minute consult or send a quick message and we'll reply within one business day.
                             </p>
-                            <a href="#contact-form" class="theme-btn mt-4">
-                                <span class="btn_inner">
-                                    <span class="btn_icon"><span><i class="fa-solid fa-calendar-check"></i><i class="fa-solid fa-calendar-check"></i></span></span>
-                                    <span class="btn_text"><span>Book a 30-minute consult</span></span>
-                                </span>
-                            </a>
                         </div>
                     </div>
                 </section>
@@ -240,19 +240,19 @@
                 <!-- Contact Info Section Start -->
                 <section class="contact-info-section fix section-padding pt-0">
                     <div class="container">
-                        <div class="row mb-5">
-                            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                        <div class="row mb-5 justify-content-center">
+                            <div class="col-xl-4 col-lg-6 col-md-6 ">
                                 <div class="contact-info-box">
                                     <div class="icon">
                                         <i class="fa-sharp fa-solid fa-location-dot"></i>
                                     </div>
                                     <div class="content">
                                         <h4>Our address</h4>
-                                        <p>[[TODO: full office address]]<br>Ahmedabad, Gujarat, India</p>
+                                        <p>B-612, 6th Floor, Addor Aspire - 2, Opp. Old Passport Office, University Road, Ahmedabad - 380015</p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="col-xl-4 col-lg-6 col-md-6 ">
                                 <div class="contact-info-box">
                                     <div class="icon">
                                       <i class="fa-solid fa-phone"></i>
@@ -260,22 +260,10 @@
                                     <div class="content">
                                         <h4>Contact number</h4>
                                         <p>
-                                            <a class="d-block" href="tel:+919687111175">India: +91 96871 11175</a>
-                                            <span class="d-block">US: [[TODO: US number]]</span>
+                                            <a class="d-block" href="tel:+13022467751">US: +1 302-246-7751</a>
+                                            <a class="d-block" href="tel:+919687111175">IN: +91 96871 11175</a>
                                             <a href="mailto:info@accolliance.com">Email: info@accolliance.com</a>
                                         </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".7s">
-                                <div class="contact-info-box">
-                                    <div class="icon">
-                                        <i class="fa-regular fa-clock"></i>
-                                    </div>
-                                    <div class="content">
-                                        <h4>Open hours</h4>
-                                        <p>Mon &ndash; Fri: 9:00am &ndash; 6:00pm IST</p>
-                                        <p>Mon &ndash; Fri: 11:30pm &ndash; 8:30am US Eastern (ET) <small class="text-muted">(varies with DST)</small></p>
                                     </div>
                                 </div>
                             </div>
@@ -288,138 +276,84 @@
                     <div class="container">
                         <div class="contact-wrapper">
                             <div class="row g-4">
-                                <div class="col-lg-5">
-                                    <!-- A15: Booking Calendar / Book a Call -->
-                                    <div id="book" class="p-4 rounded-3 border bg-light mb-4">
-                                        <h3 class="h4 mb-2" style="color:#083458;">Book a 30-Minute Consultation</h3>
-                                        <p class="small text-muted mb-3">Prefer to pick a time directly? Choose a slot on our calendar to discuss your firm's tax or bookkeeping workflow.</p>
-                                        <!-- TODO-CLIENT: Replace with live Calendly inline embed URL -->
-                                        <div class="p-4 rounded-3 bg-white border text-center">
-                                            <i class="fa-solid fa-calendar-check fs-2 mb-2" style="color:#28A09C;"></i>
-                                            <p class="small text-muted mb-3">Calendly booking calendar placeholder (<code>[[TODO: Calendly URL]]</code>)</p>
-                                            <a href="#contact-form" data-track="book-call" class="theme-btn">
-                                                <span class="btn_inner">
-                                                    <span class="btn_icon"><span><i class="fa-solid fa-calendar-check"></i><i class="fa-solid fa-calendar-check"></i></span></span>
-                                                    <span class="btn_text"><span>Book a Call</span></span>
-                                                </span>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <!-- F16: Exact office address text (generic Ahmedabad map removed until exact pin is available) -->
-                                    <div class="p-4 rounded-3 border bg-white">
-                                        <h4 class="h5 mb-2" style="color:#083458;"><i class="fa-solid fa-location-dot me-2" style="color:#28A09C;"></i>Ahmedabad Office</h4>
-                                        <p class="mb-2 text-muted">[[TODO: full office address]]<br>Ahmedabad, Gujarat, India</p>
-                                        <p class="small text-muted mb-0"><!-- TODO-CLIENT: Add exact Google Maps embed pin once full office address is confirmed -->Exact Google Maps pin will be added once the full office address is confirmed.</p>
+                                <div class="col-lg-6">
+                                    <div class="contact-map">
+                                        <img src="assets/images/workflow-workspace.png" alt="Organized accounting desk workspace" style="width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:12px;">
                                     </div>
                                 </div>
-                                <div class="col-lg-7">
-                                    <div class="contact-box-items">
-                                        <h2 class="text-anim">Send Us A Message.</h2>
+                                <div class="col-lg-6">
+                                    <div class="contact-box-items">   
+                                        <h2 class="text-anim">Send Us A Message.</h2>          
                                         <form action="contact-handler.php" method="POST" id="contact-form" class="contact-form-box">
-                                            <!-- Anti-spam honeypot & load timestamp -->
-                                            <div class="hp-field" aria-hidden="true">
-                                                <label for="website">Website</label>
-                                                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
-                                            </div>
-                                            <input type="hidden" id="form_loaded_at" name="form_loaded_at" value="">
-
-                                            <div class="row g-3 align-items-center">
-                                                <div class="col-md-6">
+                                            <div class="row g-4 align-items-center">
+                                                <div class="col-lg-6 col-md-6 ">
                                                     <div class="form-clt">
-                                                        <input type="text" name="name" placeholder="Name *" required maxlength="120">
+                                                        <input type="text" name="name" placeholder="Name *" required>
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6">
+                                                <div class="col-lg-6 col-md-6 ">
                                                     <div class="form-clt">
-                                                        <input type="email" name="email" placeholder="Work Email *" required maxlength="160">
+                                                        <input type="email" name="email" placeholder="Email address *" required>
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6">
+                                                <div class="col-lg-6 col-md-6 ">
                                                     <div class="form-clt">
-                                                        <input type="text" name="firm" placeholder="Firm Name *" required maxlength="160">
+                                                        <input type="text" name="firm" placeholder="Firm *" required>
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6">
+                                                 <div class="col-lg-6 col-md-6 ">
                                                     <div class="form-clt">
-                                                        <input type="tel" name="phone" placeholder="Phone (optional)" maxlength="40">
+                                                        <input type="tel" name="phone" placeholder="Phone (optional)">
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6">
+                                                <div class="col-lg-6 col-md-6 ">
                                                     <div class="form-clt">
-                                                        <select class="form-select" name="firm_size" aria-label="Firm size">
-                                                            <option value="">Firm size (staff)</option>
-                                                            <option value="1-5">1&ndash;5</option>
-                                                            <option value="6-10">6&ndash;10</option>
-                                                            <option value="11-25">11&ndash;25</option>
-                                                            <option value="26-50">26&ndash;50</option>
-                                                            <option value="50+">50+</option>
-                                                        </select>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <div class="form-clt">
-                                                        <select class="form-select" name="returns_per_year" aria-label="Returns per year">
-                                                            <option value="">Returns per year</option>
-                                                            <option value="Under 250">Under 250</option>
-                                                            <option value="250-500">250&ndash;500</option>
-                                                            <option value="500-1,500">500&ndash;1,500</option>
-                                                            <option value="1,500-5,000">1,500&ndash;5,000</option>
-                                                            <option value="5,000+">5,000+</option>
-                                                        </select>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <div class="form-clt">
-                                                        <select class="form-select" name="service" aria-label="Services of interest">
-                                                            <option value="">Services of interest</option>
-                                                            <option value="14-Hour Pilot">14-Hour Pilot</option>
-                                                            <option value="US Tax Preparation">US Tax Preparation</option>
-                                                            <option value="Tax Review & Quality Control">Tax Review &amp; Quality Control</option>
-                                                            <option value="Bookkeeping & Accounting">Bookkeeping &amp; Accounting</option>
-                                                            <option value="Tax Compliance Support">Tax Compliance Support</option>
-                                                            <option value="Sales Tax Compliance">Sales Tax Compliance</option>
-                                                            <option value="Payroll Processing">Payroll Processing</option>
-                                                            <option value="CFO & Controller Services">CFO &amp; Controller Services</option>
-                                                            <option value="Tax Planning & Advisory">Tax Planning &amp; Advisory</option>
-                                                            <option value="Dedicated Staff">Dedicated Staff / Monthly Hours</option>
-                                                        </select>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <div class="form-clt">
-                                                        <input type="text" name="start_date" placeholder="Preferred start date (e.g. Immediate / Jan 2027)" maxlength="80">
-                                                    </div>
-                                                </div>
-                                                <div class="col-12">
-                                                    <div class="p-3 rounded-3 border bg-light">
-                                                        <label class="form-label fw-semibold small mb-2 d-block">Tax &amp; Accounting Software Used</label>
-                                                        <div class="d-flex flex-wrap gap-3 small">
-                                                            <label class="form-check-label"><input class="form-check-input me-1" type="checkbox" name="software[]" value="UltraTax CS"> UltraTax CS</label>
-                                                            <label class="form-check-label"><input class="form-check-input me-1" type="checkbox" name="software[]" value="Lacerte"> Lacerte</label>
-                                                            <label class="form-check-label"><input class="form-check-input me-1" type="checkbox" name="software[]" value="Drake"> Drake</label>
-                                                            <label class="form-check-label"><input class="form-check-input me-1" type="checkbox" name="software[]" value="ProSeries"> ProSeries</label>
-                                                            <label class="form-check-label"><input class="form-check-input me-1" type="checkbox" name="software[]" value="CCH Axcess"> CCH Axcess</label>
-                                                            <label class="form-check-label"><input class="form-check-input me-1" type="checkbox" name="software[]" value="QuickBooks"> QuickBooks</label>
-                                                            <label class="form-check-label"><input class="form-check-input me-1" type="checkbox" name="software[]" value="Xero"> Xero</label>
-                                                            <label class="form-check-label"><input class="form-check-input me-1" type="checkbox" name="software[]" value="Other"> Other</label>
+                                                        <div class="form">
+                                                            <select class="single-select w-100" name="service">
+                                                                <option>Services of interest</option>
+                                                                <option>US Tax Preparation</option>
+                                                                <option>Tax Review & Quality Control</option>
+                                                                <option>Bookkeeping & Accounting</option>
+                                                                <option>Tax Compliance Support</option>
+                                                                <option>Tax Planning & Advisory</option>
+                                                                <option>Payroll & Sales Tax Support</option>
+                                                                <option>Dedicated Staff / Monthly Hours</option>
+                                                                <option>Start a 14-Hour Pilot</option>
+                                                            </select>
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <div class="col-12">
+                                                <div class="col-lg-12 ">
                                                     <div class="form-clt">
-                                                        <textarea name="message" placeholder="Short note about your needs" rows="4"></textarea>
+                                                        <textarea name="message" placeholder="Short note about your needs"></textarea>
                                                     </div>
                                                 </div>
-                                                <div class="col-12">
-                                                    <div class="form-check">
-                                                        <input class="form-check-input" type="checkbox" id="consent" name="consent" value="1" required>
-                                                        <label class="form-check-label small" for="consent">
-                                                            I agree to the <a href="/privacy-policy" class="text-decoration-underline">Privacy Policy</a> and consent to Accolliance contacting me regarding this enquiry. *
+                                                <div class="col-lg-12">
+                                                    <div class="d-flex flex-column gap-2" style="font-size: 13.5px; color: #334155; line-height: 1.55;">
+                                                        <label class="d-flex align-items-start gap-2" style="cursor: pointer;">
+                                                            <input type="checkbox" name="sms_privacy_ack" value="1" required style="margin-top: 4px; accent-color: #083458; width: 16px; height: 16px; flex-shrink: 0;">
+                                                            <span>Mobile Opt in, SMS Consent, and phone numbers collected for SMS communication purposes will not be shared with any third party or affiliates for marketing purposes.</span>
+                                                        </label>
+                                                        <label class="d-flex align-items-start gap-2" style="cursor: pointer;">
+                                                            <input type="checkbox" name="sms_consent" value="1" style="margin-top: 4px; accent-color: #28A09C; width: 16px; height: 16px; flex-shrink: 0;">
+                                                            <span>By checking this box, you agree to receive SMS messages from Accolliance related to conversational purposes. You may reply STOP to opt out at any time. Reply HELP to +1 302-246-7751 for assistance. Messages and data rates may apply. Message frequency will vary. Learn more on our <a href="privacy-policy.html" style="color: #28A09C; text-decoration: underline;">Privacy Policy</a>.</span>
                                                         </label>
                                                     </div>
                                                 </div>
-                                                <div class="col-12">
-                                                    <button type="submit" class="theme-btn">
+                                                <div class="col-lg-12">
+                                                    <div class="d-inline-flex align-items-center justify-content-between gap-4 px-3 py-2 rounded border bg-light" style="min-width: 260px;">
+                                                        <label class="d-flex align-items-center gap-2 mb-0" style="cursor: pointer; font-size: 14px; color: #1e293b; font-weight: 500;">
+                                                            <input type="checkbox" name="human_check" value="1" required style="width: 20px; height: 20px; accent-color: #28A09C;">
+                                                            <span>I'm not a robot</span>
+                                                        </label>
+                                                        <span class="text-muted" style="font-size: 11px; text-align: center; line-height: 1.2;">
+                                                            <i class="fa-solid fa-shield-check d-block fs-5" style="color: #28A09C;"></i>
+                                                            Verified
+                                                        </span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-12 ">
+                                                    <button type="submit" class="theme-btn ">
                                                         <span class="btn_inner">
                                                             <span class="btn_icon">
                                                             <span>
@@ -442,77 +376,66 @@
                     </div>
                 </section>
 
-                                        <footer class="footer-section">
+                    <footer class="footer-section">
                         <div class="footer-area">
                             <div class="container">
                                 <div class="footer-widget-wrapper">
-                                    <div class="row justify-content-between g-4">
-                                        <div class="col-xl-4 col-lg-5 col-md-6">
+                                    <div class="row justify-content-between">
+                                        <div class="col-xl-4 col-lg-5 col-md-6 ">
                                             <div class="footer-widget-items">
                                                 <div class="widget-head">
-                                                    <a href="/" class="footer-logo d-flex align-items-center gap-3" style="text-decoration:none;">
-                                                        <span class="logo-white-patch"><img src="assets/clientfile/Accolliance_Logo_Final.png" alt="Accolliance Logo" style="height: 60px; width: auto; object-fit: contain;"></span>
+                                                    <a href="index.html" class="footer-logo d-flex align-items-center gap-3" style="text-decoration:none;">
+                                                        <span class="logo-white-patch"><img src="assets/clientfile/Accolliance_Logo_Final.png" alt="Accolliance Logo" style="height: 65px; width: auto; object-fit: contain;"></span>
+                                                        
                                                     </a>
                                                 </div>
                                                 <div class="footer-content">
-                                                    <p style="color:rgba(255,255,255,0.88);font-style:italic;margin-bottom:10px;">"Precision You Can Rely On."</p>
-                                                    <p>Offshore tax and accounting back office in Ahmedabad, India. Our team of CAs (ICAI) and Enrolled Agents (EA) serves US CPA firms inside their own software.</p>
-                                                    <a href="/pilot" class="footer-btn">
-                                                        <span class="icon"><i class="fa-solid fa-arrow-up-right"></i></span>
-                                                        Start a 14-Hour Pilot
-                                                    </a>
+                                                    <p style="color:rgba(255,255,255,0.85);font-style:italic;margin-bottom:10px;">"Accolliance — Precision You Can Rely On."</p>
+                                                    <p>Your back-office extension — CA &amp; EA qualified professionals working inside your software and your workflow to deliver review-ready tax, bookkeeping, and compliance work.</p>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="col-xl-2 col-lg-3 col-md-6">
+                                        <div class="col-xl-2 col-lg-3 col-md-6 ">
                                             <div class="footer-widget-items">
                                                 <div class="widget-head">
-                                                    <h3>Explore</h3>
+                                                    <h3>Quick Links</h3>
                                                 </div>
-                                                <ul class="list-area">
-                                                    <li><a href="/about">About Us</a></li>
-                                                    <li><a href="/who-we-serve">Who We Serve</a></li>
-                                                    <li><a href="/pricing">Pricing</a></li>
-                                                    <li><a href="/security">Security</a></li>
-                                                    <li><a href="/software">Software</a></li>
-                                                    <li><a href="/case-studies">Case Studies</a></li>
-                                                    <li><a href="/resources">Resources</a></li>
-                                                    <li><a href="/careers">Careers</a></li>
-                                                    <li><a href="/pilot">Free Pilot</a></li>
+                                                                                                <ul class="gt-list-area">
+                                                    <li><a href="index.html">Home</a></li>
+                                                    <li><a href="about.html">About Us</a></li>
+                                                    <li><a href="service.html">Services</a></li>
+                                                    <li><a href="how-we-work.html">How We Work</a></li>
+                                                    <li><a href="faq.html">FAQ</a></li>
+                                                    <li><a href="pricing.html">Pricing</a></li>
+                                                    <li><a href="careers.html">Careers</a></li>
+                                                    <li><a href="contact.html">Contact Us</a></li>
                                                 </ul>
                                             </div>
                                         </div>
-                                        <div class="col-xl-3 col-lg-4 col-md-6">
+                                        <div class="col-xl-3 col-lg-4 col-md-6 ">
                                             <div class="footer-widget-items">
                                                 <div class="widget-head">
                                                     <h3>Our Services</h3>
                                                 </div>
-                                                <ul class="list-area">
-                                                    <li><a href="/us-tax-preparation">US Tax Preparation</a></li>
-                                                    <li><a href="/tax-review-qc">Tax Review &amp; QC</a></li>
-                                                    <li><a href="/bookkeeping-accounting">Bookkeeping &amp; Accounting</a></li>
-                                                    <li><a href="/tax-compliance">Tax Compliance Support</a></li>
-                                                    <li><a href="/sales-tax-compliance">Sales Tax Compliance</a></li>
-                                                    <li><a href="/payroll-processing">Payroll Processing</a></li>
-                                                    <li><a href="/cfo-controller-services">CFO &amp; Controller Services</a></li>
-                                                    <li><a href="/tax-planning-advisory">Tax Planning &amp; Advisory</a></li>
-                                                    <li><a href="/dedicated-staff">Dedicated Staff</a></li>
+                                                                                                <ul class="gt-list-area">
+                                                    <li><a href="us-tax-preparation.html">Tax Preparation</a></li>
+                                                    <li><a href="tax-review-qc.html">Tax Review &amp; Quality Control</a></li>
+                                                    <li><a href="bookkeeping-accounting.html">Bookkeeping &amp; Accounting</a></li>
+                                                    <li><a href="payroll-processing.html">Payroll</a></li>
+                                                    <li><a href="sales-tax-compliance.html">Sales Tax</a></li>
                                                 </ul>
                                             </div>
                                         </div>
-                                        <div class="col-xl-3 col-lg-6 col-md-6">
+                                        <div class="col-xl-3 col-lg-6 col-md-6 ">
                                             <div class="footer-widget-items">
                                                 <div class="widget-head">
                                                     <h3>Get in Touch</h3>
                                                 </div>
                                                 <ul class="contact-list">
-                                                    <li><strong>Legal Entity:</strong> [[TODO: Legal Company Name]]</li>
-                                                    <li><strong>Office:</strong> [[TODO: full office address]], Ahmedabad, Gujarat, India</li>
-                                                    <li><strong>US Phone:</strong> [[TODO: US number]]</li>
-                                                    <li><strong>India Phone:</strong> <a href="tel:+919687111175">+91 96871 11175</a></li>
-                                                    <li><strong>Email:</strong> <a href="mailto:info@accolliance.com">info@accolliance.com</a></li>
-                                                    <li><strong>Hours:</strong> Mon&ndash;Fri, 9:00am&ndash;6:00pm IST</li>
-                                                    <li><strong>Grievance Officer (DPDP):</strong> [[TODO: Grievance Officer Name &amp; Email]]</li>
+                                                    <li><strong>India Office:</strong> B-612, 6th Floor, Addor Aspire - 2, Opp. Old Passport Office, University Road, Ahmedabad - 380015</li>
+                                                    <li><a href="tel:+13022467751">US: +1 302-246-7751</a></li>
+                                                    <li><a href="tel:+919687111175">IN: +91 96871 11175</a></li>
+                                                    <li><a href="mailto:info@accolliance.com">info@accolliance.com</a></li>
                                                 </ul>
                                             </div>
                                         </div>
@@ -522,15 +445,12 @@
                             <div class="footer-bottom">
                                 <div class="container">
                                     <div class="footer-bottom-wrapper">
-                                        <p>&copy; 2026 Accolliance. All rights reserved.</p>
-                                        <div class="social-icon d-flex align-items-center">
-                                            <!-- TODO-CLIENT: Replace with official Accolliance LinkedIn company URL -->
-                                            <a href="[[TODO: LinkedIn URL]]" target="_blank" rel="noopener" aria-label="Accolliance LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                                        </div>
-                                        <ul class="footer-list">
-                                            <li><a href="/privacy-policy">Privacy Policy</a></li>
+                                        <p class="">
+                                            &copy; 2026 Accolliance. All rights reserved.</p>
+                                        <ul class="footer-list ">
+                                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
                                             <li>|</li>
-                                            <li><a href="/terms">Terms &amp; Conditions</a></li>
+                                            <li><a href="terms.html">Terms &amp; Conditions</a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -546,11 +466,46 @@
        
 
         
-                <script src="assets/js/jquery-3.7.1.min.js" defer></script>
-        <script src="assets/js/bootstrap.bundle.min.js" defer></script>
-        <script src="assets/js/jquery.nice-select.min.js" defer></script>
-        <script src="assets/js/jquery.meanmenu.min.js" defer></script>
-        <script src="assets/js/main.js" defer></script>
-        <script src="assets/js/accolliance-site.js" defer></script>
+        <!--<< All JS Plugins >>-->
+        <script src="assets/js/jquery-3.7.1.min.js"></script>
+        <!--<< Viewport Js >>-->
+        <script src="assets/js/viewport.jquery.js"></script>
+        <!--<< Bootstrap Js >>-->
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <!--<< Gsap Min Js >>-->
+        <script src="assets/js/gsap.min.js"></script>
+        <!--<< ScrollTrigger Min Js >>-->
+        <script src="assets/js/ScrollTrigger.min.js"></script>
+        <!--<< ScrollSmoother Min Js >>-->
+        <script src="assets/js/ScrollSmoother.min.js"></script>
+        <!--<< ScrollToPlugin Min Js >>-->
+        <script src="assets/js/ScrollToPlugin.min.js"></script>
+        <!--<< SplitText Min Js >>-->
+        <script src="assets/js/SplitText.min.js"></script>
+        <!--<< TextPlugin Min Js >>-->
+        <script src="assets/js/TextPlugin.js"></script>
+         <!--<< Chroma Min Js >>-->
+        <script src="assets/js/chroma.min.js"></script>
+        <!--<< nice-selec Js >>-->
+        <script src="assets/js/jquery.nice-select.min.js"></script>
+        <!--<< Waypoints Js >>-->
+        <script src="assets/js/jquery.waypoints.js"></script>
+        <!--<< Counterup Js >>-->
+        <script src="assets/js/jquery.counterup.min.js"></script>
+        <!--<< Swiper Slider Js >>-->
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <!--<< MeanMenu Js >>-->
+        <script src="assets/js/jquery.meanmenu.min.js"></script>
+        <!--<< Parallaxie Js >>-->
+        <script src="assets/js/parallaxie.js"></script>
+        <!--<< Magnific Popup Js >>-->
+        <script src="assets/js/jquery.magnific-popup.min.js"></script>
+        <!--<< Wow Animation Js >>-->
+        <script src="assets/js/.min.js"></script>
+        <!--<< Ajax Mail Js >>-->
+        <script src="assets/js/ajax-mail.js"></script>
+        <!--<< Main.js >>-->
+        <!--<< Main.js >>-->
+        <script src="assets/js/main.js"></script>
     </body>
 </html>

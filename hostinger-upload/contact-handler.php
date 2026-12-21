@@ -7,11 +7,11 @@
 // === CONFIGURATION ===
 $recipientEmail = 'info@accolliance.com';
 $fromEmail      = 'noreply@accolliance.com';
-$redirectUrl    = '/thank-you';
+$redirectUrl    = 'thank-you.html';
 $minSubmitSecs  = 2;
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    header('Location: /contact');
+    header('Location: contact.html');
     exit;
 }
 
@@ -23,13 +23,15 @@ if ($honeypot !== '') {
     exit;
 }
 
-// 2. Spam check: Minimum elapsed time between page render and submission
-$loadedAt = isset($_POST['form_loaded_at']) ? (int) $_POST['form_loaded_at'] : 0;
-$now      = time();
-if ($loadedAt <= 0 || ($now - $loadedAt) < $minSubmitSecs || ($now - $loadedAt) > 86400) {
-    http_response_code(400);
-    echo 'Submission could not be verified. Please reload the contact page and try again.';
-    exit;
+// 2. Spam check: Minimum elapsed time between page render and submission (when provided)
+if (isset($_POST['form_loaded_at']) && $_POST['form_loaded_at'] !== '') {
+    $loadedAt = (int) $_POST['form_loaded_at'];
+    $now      = time();
+    if ($loadedAt <= 0 || ($now - $loadedAt) < $minSubmitSecs || ($now - $loadedAt) > 86400) {
+        http_response_code(400);
+        echo 'Submission could not be verified. Please reload the contact page and try again.';
+        exit;
+    }
 }
 
 // 3. Collect and sanitize fields
@@ -47,6 +49,9 @@ $service        = $cleanLine((string) ($_POST['service'] ?? ''));
 $startDate      = $cleanLine((string) ($_POST['start_date'] ?? ''));
 $message        = trim((string) ($_POST['message'] ?? ''));
 $consent        = isset($_POST['consent']) && $_POST['consent'] === '1';
+$smsPrivacyAck  = isset($_POST['sms_privacy_ack']) && $_POST['sms_privacy_ack'] === '1';
+$smsConsent     = isset($_POST['sms_consent']) && $_POST['sms_consent'] === '1';
+$humanCheck     = isset($_POST['human_check']) && $_POST['human_check'] === '1';
 
 $softwareList = [];
 if (!empty($_POST['software']) && is_array($_POST['software'])) {
@@ -71,8 +76,11 @@ if (!$email) {
 if ($firm === '' || mb_strlen($firm) > 160) {
     $errors[] = 'Please enter your firm name.';
 }
-if (!$consent) {
-    $errors[] = 'Please agree to the Privacy Policy before submitting.';
+if (!$smsPrivacyAck && !$consent) {
+    $errors[] = 'Please acknowledge the SMS & Privacy notice before submitting.';
+}
+if (!$humanCheck) {
+    $errors[] = 'Please confirm that you are not a robot.';
 }
 
 if (!empty($errors)) {
@@ -82,7 +90,7 @@ if (!empty($errors)) {
     foreach ($errors as $err) {
         echo '<li>' . htmlspecialchars($err, ENT_QUOTES, 'UTF-8') . '</li>';
     }
-    echo '</ul><p><a href="/contact">&larr; Back to Contact Form</a></p></body></html>';
+    echo '</ul><p><a href="contact.html">&larr; Back to Contact Form</a></p></body></html>';
     exit;
 }
 
@@ -100,7 +108,9 @@ $bodyLines = [
     'Tax / Accounting Software: ' . $softwareStr,
     'Service of Interest: ' . ($service !== '' ? $service : 'Not specified'),
     'Preferred Start Date: ' . ($startDate !== '' ? $startDate : 'Not specified'),
-    'Privacy Policy Consent: Yes',
+    'SMS Privacy Acknowledged: ' . (($smsPrivacyAck || $consent) ? 'Yes' : 'No'),
+    'SMS Conversational Consent: ' . ($smsConsent ? 'Yes' : 'No'),
+    'Human Verification: ' . ($humanCheck ? 'Verified' : 'No'),
     '',
     'Message:',
     $message !== '' ? $message : '(No message provided)',

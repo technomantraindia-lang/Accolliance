@@ -92,38 +92,44 @@
        Video & Image Popup Js Start
     ================================ */
 
-      $(".img-popup").magnificPopup({
-        type: "image",
-        gallery: {
-          enabled: true,
-        },
-      });
+      if ($.fn.magnificPopup) {
+        $(".img-popup").magnificPopup({
+          type: "image",
+          gallery: {
+            enabled: true,
+          },
+        });
 
-      $(".video-popup").magnificPopup({
-        type: "iframe",
-        callbacks: {},
-      });
+        $(".video-popup").magnificPopup({
+          type: "iframe",
+          callbacks: {},
+        });
+      }
   
       /* ================================
        Counterup Js Start
     ================================ */
 
-      $(".count").counterUp({
-        delay: 15,
-        time: 4000,
-      });
+      if ($.fn.counterUp) {
+        $(".count").counterUp({
+          delay: 15,
+          time: 4000,
+        });
+      }
   
       /* ================================
        Wow Animation Js Start
     ================================ */
 
-      new WOW().init();
+      if (typeof WOW !== "undefined") {
+        new WOW().init();
+      }
   
       /* ================================
        Nice Select Js Start
     ================================ */
 
-    if ($('.single-select').length) {
+    if ($('.single-select').length && $.fn.niceSelect) {
         $('.single-select').niceSelect();
     }
 
@@ -727,7 +733,7 @@
     /* ================================
        Smooth Scroller And Title Animation Js Start
     ================================ */
-    if ($('#smooth-wrapper').length && $('#smooth-content').length) {
+    if ($('#smooth-wrapper').length && $('#smooth-content').length && typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined" && typeof ScrollSmoother !== "undefined") {
         gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText);
 
         gsap.config({

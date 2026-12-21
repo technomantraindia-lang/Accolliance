@@ -207,3 +207,50 @@ html.js .reveal-on-scroll.is-visible {
   height: 1px !important;
   overflow: hidden !important;
 }
+
+/* Disable custom template cursor */
+.mouseCursor,
+.cursor-outer,
+.cursor-inner {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* How We Work Step Card Animations */
+@keyframes howStepFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.how-step-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+  animation: howStepFadeIn 0.55s ease both;
+}
+
+.how-step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(8, 52, 88, 0.14) !important;
+}
+
+.how-step-card .rounded-circle {
+  transition: transform 0.3s ease;
+}
+
+.how-step-card:hover .rounded-circle {
+  transform: scale(1.08);
+}
+
+.col-lg-6:nth-child(1) .how-step-card { animation-delay: 0.05s; }
+.col-lg-6:nth-child(2) .how-step-card { animation-delay: 0.12s; }
+.col-lg-6:nth-child(3) .how-step-card { animation-delay: 0.19s; }
+.col-lg-6:nth-child(4) .how-step-card { animation-delay: 0.26s; }
+.col-lg-6:nth-child(5) .how-step-card { animation-delay: 0.33s; }
+.col-lg-6:nth-child(6) .how-step-card { animation-delay: 0.40s; }

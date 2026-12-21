@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90" width="220" height="90">
+  <g transform="translate(110,45)">
+    <circle cx="-62" cy="-2" r="13" fill="none" stroke="#FF8000" stroke-width="3" stroke-dasharray="6 3"/>
+    <text x="12" y="4" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#083458">UltraTax CS</text>
+  </g>
+</svg>
