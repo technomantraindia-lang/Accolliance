@@ -1,8 +1,10 @@
 <?php
 /**
  * Accolliance Contact Form Handler
- * Validates submission, blocks automated spam, sends email, and redirects to thank-you page.
+ * Validates submission, blocks automated spam, stores in SQLite database, sends email, and redirects to thank-you page.
  */
+
+require_once __DIR__ . '/includes/db.php';
 
 // === CONFIGURATION ===
 $recipientEmail = 'info@accolliance.com';
@@ -46,6 +48,9 @@ $phone          = $cleanLine((string) ($_POST['phone'] ?? ''));
 $firmSize       = $cleanLine((string) ($_POST['firm_size'] ?? ''));
 $returnsPerYear = $cleanLine((string) ($_POST['returns_per_year'] ?? ''));
 $service        = $cleanLine((string) ($_POST['service'] ?? ''));
+if (strcasecmp($service, 'Services of interest') === 0) {
+    $service = '';
+}
 $startDate      = $cleanLine((string) ($_POST['start_date'] ?? ''));
 $message        = trim((string) ($_POST['message'] ?? ''));
 $consent        = isset($_POST['consent']) && $_POST['consent'] === '1';
@@ -94,7 +99,33 @@ if (!empty($errors)) {
     exit;
 }
 
-// 5. Build and send email
+// 5. Save enquiry to SQLite database
+$submittedAt = gmdate('Y-m-d H:i:s');
+$clientIp    = (string) ($_SERVER['REMOTE_ADDR'] ?? '');
+try {
+    $pdo  = accolliance_get_db();
+    $stmt = $pdo->prepare(
+        'INSERT INTO enquiries (name, email, firm, phone, service, message, consent, human_check, status, ip_address, created_at)
+         VALUES (:name, :email, :firm, :phone, :service, :message, :consent, :human_check, :status, :ip_address, :created_at)'
+    );
+    $stmt->execute([
+        ':name'        => $name,
+        ':email'       => $email,
+        ':firm'        => $firm,
+        ':phone'       => $phone,
+        ':service'     => ($service !== '' ? $service : 'Not specified'),
+        ':message'     => $message,
+        ':consent'     => ($consent || $smsPrivacyAck) ? 1 : 0,
+        ':human_check' => $humanCheck ? 1 : 0,
+        ':status'      => 'New',
+        ':ip_address'  => $clientIp,
+        ':created_at'  => $submittedAt,
+    ]);
+} catch (Throwable $e) {
+    error_log('Accolliance DB insert error: ' . $e->getMessage());
+}
+
+// 6. Build and send email
 $subject = '[Accolliance Enquiry] ' . $firm . ' - ' . $name;
 $bodyLines = [
     'New enquiry from the Accolliance website:',
