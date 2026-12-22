@@ -254,3 +254,8 @@ html.js .reveal-on-scroll.is-visible {
 .col-lg-6:nth-child(4) .how-step-card { animation-delay: 0.26s; }
 .col-lg-6:nth-child(5) .how-step-card { animation-delay: 0.33s; }
 .col-lg-6:nth-child(6) .how-step-card { animation-delay: 0.40s; }
+/* Ensure clean spacing between consecutive prose paragraphs */
+.payroll-detail-article p:not(:last-child),
+.section-padding .col-lg-9 p:not(:last-child) {
+  margin-bottom: 14px;
+}
